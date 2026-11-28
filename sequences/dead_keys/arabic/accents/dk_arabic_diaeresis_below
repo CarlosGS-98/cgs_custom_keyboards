@@ -1,0 +1,64 @@
+# Arabic Abjad | Diaeresis Below Rules
+# [AUTHOR]: Carlos González Sanz
+
+# Basic precomposed letter combinations
+<dead_belowdiaeresis> <Arabic_hah>          : "ڃ"
+<dead_belowdiaeresis> <Arabic_dal>          : "ڍ"
+<dead_belowdiaeresis> <Arabic_sad>          : "ڝ"
+<dead_belowdiaeresis> <U06A1>               : "ݠ"
+<dead_belowdiaeresis> <Arabic_gaf>          : "ڲ"
+<dead_belowdiaeresis> <Arabic_noon>         : "ݧ"
+<dead_belowdiaeresis> <Farsi_yeh>           : "ي"   # Yāʾ
+<dead_belowdiaeresis> <minus> <Farsi_yeh>   : "ࢬ"   # Rohingya Yē
+
+
+# Doubly stacked diaeresis below combinations
+<dead_belowdiaeresis> <2> <U066E>       : "ڀ"   # Bhe
+<dead_belowdiaeresis> <2> <Arabic_hah>  : "ڇ"   # Sindhi Che
+
+
+# Vertical diaeresis below combinations
+<dead_belowdiaeresis> <bar> <Arabic_beh>    : "ٻ"   # B̤ē
+<dead_belowdiaeresis> <bar> <Arabic_hah>    : "ڄ"   # Sindhi J̄e
+<dead_belowdiaeresis> <bar> <Arabic_gaf>    : "ڳ"   # Gueh
+<dead_belowdiaeresis> <bar> <Arabic_keheh>  : "ࢍ"
+<dead_belowdiaeresis> <bar> <Arabic_yeh>    : "ې"   # Pashto/Uyghur E
+
+
+# Other precomposed diaeresis below combinations (Unidirectional)
+<dead_belowdiaeresis> <dead_diaeresis> <dead_belowdot> <U066E>                          : "ݓ"
+<dead_belowdiaeresis> <dead_diaeresis> <dead_abovedot> <dead_belowdot> <Arabic_seen>    : "ڜ"
+<dead_belowdiaeresis> <dead_diaeresis> <dead_belowdot> <dead_abovedot> <Arabic_seen>    : "ڜ"
+<dead_belowdiaeresis> <dead_caron> <Arabic_jeem>                                        : "ࣁ"
+<dead_belowdiaeresis> <dead_caron> <dead_belowdot> <Arabic_hah>                         : "ࣁ"
+<dead_belowdiaeresis> <dead_abovedot> <Arabic_alefmaksura>                              : "ࢩ"
+<dead_belowdiaeresis> <dead_abovedot> <U066E>                                           : "ݔ"
+<dead_belowdiaeresis> <dead_abovedot> <dead_diaeresis> <dead_belowdot> <Arabic_seen>    : "ڜ"
+<dead_belowdiaeresis> <dead_abovedot> <dead_belowdot> <Arabic_tcheh>                    : "ڿ"
+<dead_belowdiaeresis> <dead_abovedot> <dead_belowdot> <dead_diaeresis> <Arabic_seen>    : "ڜ"
+<dead_belowdiaeresis> <dead_abovedot> <Arabic_noon_ghunna>                              : "ݧ"
+<dead_belowdiaeresis> <dead_abovedot> <Farsi_yeh>                                       : "ࢩ"
+<dead_belowdiaeresis> <dead_belowdot> <U066E>                                           : "پ"   # Pe
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_beh>                                      : "ݓ"
+<dead_belowdiaeresis> <dead_belowdot> <dead_diaeresis> <U066E>                          : "ݓ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_jeem>                                     : "ࣆ"
+<dead_belowdiaeresis> <dead_belowdot> <dead_abovedot> <Arabic_tcheh>                    : "ڿ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_hah>                                      : "چ"   # Če
+<dead_belowdiaeresis> <dead_belowdot> <dead_caron> <Arabic_hah>                         : "ࣁ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_dal>                                      : "ࢮ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_seen>                                     : "ڛ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_sheen>                                    : "ڜ"
+<dead_belowdiaeresis> <dead_belowdot> <dead_diaeresis> <dead_abovedot> <Arabic_seen>    : "ڜ"
+<dead_belowdiaeresis> <dead_belowdot> <dead_abovedot> <dead_diaeresis> <Arabic_seen>    : "ڜ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_sad>                                      : "ࢯ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_tah>                                      : "ࢌ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_ain>                                      : "ࢳ"
+<dead_belowdiaeresis> <dead_belowdot> <U06A1>                                           : "ڥ"   # Maghrebi Ve
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_kaf>                                      : "ڮ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_keheh>                                    : "ؼ"   # Keheh + Triple Dot Below
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_lam>                                      : "ڸ"
+<dead_belowdiaeresis> <dead_belowdot> <Arabic_yeh>                                      : "ۑ"
+
+##################
+# [END OF RULES] #
+##################
