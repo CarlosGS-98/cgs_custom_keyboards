@@ -1,0 +1,40 @@
+# Arabic Abjad | Triple Dot Below Rules
+# [AUTHOR]: Carlos González Sanz
+
+# Basic precomposed letter combinations
+<UFBB9> <U066E>                 : "پ"   # Pe
+<UFBB9> <Arabic_hah>            : "چ"   # Če
+<UFBB9> <Arabic_khah>           : "ڿ"
+<UFBB9> <Arabic_dal>            : "ࢮ"
+<UFBB9> <Arabic_seen>           : "ڛ"
+<UFBB9> <Arabic_sad>            : "ࢯ"
+<UFBB9> <Arabic_tah>            : "ࢌ"
+<UFBB9> <Arabic_ain>            : "ࢳ"
+<UFBB9> <U06A1>                 : "ڥ"   # Maghrebi Ve
+<UFBB9> <Arabic_kaf>            : "ڮ"
+<UFBB9> <Arabic_keheh>          : "ؼ"
+<UFBB9> <Arabic_lam>            : "ڸ"
+<UFBB9> <Arabic_yeh>            : "ۑ"
+
+
+# Upwards triple dot below combinations
+<UFBB9> <minus> <U066E>         : "ݒ"
+<UFBB9> <minus> <Arabic_teh>    : "ݓ"
+<UFBB9> <minus> <Arabic_hah>    : "ݘ"
+<UFBB9> <minus> <U06A1>         : "ݡ"
+<UFBB9> <minus> <Arabic_keheh>  : "ݤ"
+
+
+# Other precomposed triple dot below combinations (Unidirectional)
+<UFBB9> <dead_diaeresis> <U066E>                        : "ݓ"
+<UFBB9> <dead_belowdot> <U066E>                         : "ڀ"   # Bhe
+<UFBB9> <dead_caron> <U066E>                            : "ࢾ"
+<UFBB9> <dead_belowdot> <Arabic_hah>                    : "ڇ"   # Sindhi Che
+<UFBB9> <dead_abovedot> <Arabic_hah>                    : "ڿ"
+<UFBB9> <dead_diaeresis> <dead_abovedot> <Arabic_seen>  : "ڜ"
+<UFBB9> <dead_abovedot> <dead_diaeresis> <Arabic_seen>  : "ڜ"
+<UFBB9> <dead_belowdot> <Arabic_yeh>                    : "𐻇"
+
+##################
+# [END OF RULES] #
+##################

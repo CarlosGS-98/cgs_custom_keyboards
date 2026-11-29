@@ -45,6 +45,7 @@
 <dead_belowdot> <UFBB9> <U066E>                                                         : "ڀ"   # Bhe
 <dead_belowdot> <dead_belowdiaeresis> <Arabic_teh>                                      : "ݓ"
 <dead_belowdot> <dead_diaeresis> <Arabic_hah>                                           : "ࢢ"
+<dead_belowdot> <dead_belowdiaeresis> <Arabic_hah>                                      : "چ"   # Če
 <dead_belowdot> <dead_belowdiaeresis> <Arabic_jeem>                                     : "ࣆ"
 <dead_belowdot> <dead_abovedot> <dead_belowdiaeresis> <Arabic_tcheh>                    : "ڿ"
 <dead_belowdot> <dead_belowdiaeresis> <dead_abovedot> <Arabic_tcheh>                    : "ڿ"
