@@ -1,0 +1,256 @@
+# Arabic Abjad | Letter Fusion Rules
+# [AUTHOR]: Carlos González Sanz
+
+# Basic precomposed letter combinations
+# [Main source]: https://en.wikipedia.org/wiki/Arabic_script_in_Unicode
+#
+<U1DCF> <Arabic_alef> <Arabic_2>                                        : "ݳ"   # Burushaski [a]
+<U1DCF> <Arabic_alef> <U06F2>                                           : "ݳ"   # Burushaski [a]
+<U1DCF> <Arabic_alef> <plus> <Arabic_2>                                 : "ݳ"   # Burushaski [a]
+<U1DCF> <Arabic_alef> <Arabic_3>                                        : "ݴ"   # Áa (Burushaski [ˈaː])
+<U1DCF> <Arabic_alef> <U06F3>                                           : "ݴ"   # Áa (Burushaski [ˈaː])
+<U1DCF> <Arabic_alef> <plus> <Arabic_3>                                 : "ݴ"   # Áa (Burushaski [ˈaː])
+<U1DCF> <Arabic_alef> <Arabic_fatha>                                    : "ࡰ"
+<U1DCF> <Arabic_alef> <Arabic_kasra>                                    : "ࡴ"
+<U1DCF> <Arabic_alef> <Arabic_alef>                                     : "آ"   # ʾAlif Maddah (/ʔaː/)
+<U1DCF> <Arabic_alef> <Arabic_sad>                                      : "ٱ"   # ʾAlif Waṣla
+<U1DCF> <Arabic_alef> <Arabic_hamza>                                    : "أ"   # ʾAlif + Hamza Above
+<U1DCF> <Arabic_alef> <plus> <Arabic_hamza>                             : "ࢂ"   # Left Hamza + ʾAlif
+<U1DCF> <Arabic_alef> <underscore> <Arabic_hamza>                       : "إ"   # ʾAlif + Hamza Below
+<U1DCF> <Arabic_alef> <dead_tilde> <Arabic_hamza>                       : "ٲ"   # ʾAlif + Wavy Hamza Above
+<U1DCF> <Arabic_alef> <dead_tilde> <underscore> <Arabic_hamza>          : "ٳ"   # ʾAlif + Wavy Hamza Below
+<U1DCF> <Arabic_alef> <minus>                                           : "ࡳ"
+<U1DCF> <Arabic_alef> <period>                                          : "ࡶ"
+<U1DCF> <Arabic_alef> <periodcentered>                                  : "ࡸ"
+<U1DCF> <Arabic_alef> <underscore> <period>                             : "ࡹ"
+<U1DCF> <Arabic_beh> <Arabic_meem>                                      : "ࢶ"   # Chimwiini [ᵐb]
+<U1DCF> <Arabic_beh> <Arabic_hamza>                                     : "ࢡ"
+<U1DCF> <Arabic_peh> <Arabic_meem>                                      : "ࢷ"   # Chimwiini [ᵐp]
+<U1DCF> <U066E> <Arabic_tah>                                            : "ٹ"   # Ṭe (Urdu [ʈ])
+<U1DCF> <U066E> <dead_caron> <Arabic_tah>                               : "ࣀ"   # Khowar [ʈʼ]
+<U1DCF> <Arabic_teh> <Arabic_teh>                                       : "ࢸ"   # # Chimwiini [ʈ]
+<U1DCF> <Arabic_teh> <Arabic_tah>                                       : "ٹ"   # Ṭe (Urdu [ʈ])
+<U1DCF> <Arabic_teh> <dead_caron> <Arabic_tah>                          : "ࣀ"   # Khowar [ʈʼ]
+<U1DCF> <Arabic_hah> <Arabic_tah>                                       : "ݲ"   # J̣īm (Torwali [ɖ͡ʐ])
+<U1DCF> <Arabic_hah> <underscore> <Arabic_tah>                          : "ݮ"   # Ḍẓe (Khowar [ɖ͡ʐ])
+<U1DCF> <dead_belowdiaeresis> <U076E>                                   : "ݯ"   # C̣e (Khowar [dʐ])
+<U1DCF> <dead_belowdiaeresis> <Arabic_hah> <underscore> <Arabic_tah>    : "ݯ"   # C̣e (Khowar [dʐ])
+<U1DCF> <Arabic_hah> <underscore> <Arabic_4>                            : "ݼ"   # Śhe (Burushaski [t͡sʰ])
+<U1DCF> <Arabic_hah> <underscore> <U06F4>                               : "ݼ"   # Śhe (Burushaski [t͡sʰ])
+<U1DCF> <Arabic_hah> <minus> <Arabic_4>                                 : "ݼ"   # Śhe (Burushaski [t͡sʰ])
+<U1DCF> <Arabic_hah> <Arabic_hamza>                                     : "ځ"
+<U1DCF> <Arabic_dal> <Arabic_tah>                                       : "ڈ"   # Ḍāl (Urdu [ɖ])
+<U1DCF> <U068A> <Arabic_tah>                                            : "ڋ"
+<U1DCF> <dead_belowdot> <Arabic_dal> <Arabic_tah>                       : "ڋ"
+<U1DCF> <U10EC2> <Arabic_tah>                                           : "ݙ"
+<U1DCF> <dead_belowdiaeresis> <bar> <Arabic_dal> <Arabic_tah>           : "ݙ"
+<U1DCF> <dead_belowdot> <Arabic_2> <Arabic_dal> <Arabic_tah>            : "ݙ"
+<U1DCF> <Arabic_ra> <Arabic_tah>                                        : "ڑ"   # Ṛe/Aṛ (Urdu [ɽ])
+<U1DCF> <U0697> <Arabic_tah>                                            : "ݱ"   # Ẓhe (Khowar [ʐ])
+<U1DCF> <dead_diaeresis> <Arabic_ra> <Arabic_tah>                       : "ݱ"   # Ẓhe (Khowar [ʐ])
+<U1DCF> <Arabic_ra> <Arabic_noon>                                       : "ࢹ"   # Chimwiini [ɳ]
+<U1DCF> <Arabic_ra> <Arabic_hamza>                                      : "ݬ"
+<U1DCF> <Arabic_seen> <Arabic_4>                                        : "ݽ"   # Ṣīn (Burushaski [ʂ])
+<U1DCF> <Arabic_seen> <U06F4>                                           : "ݽ"   # Ṣīn (Burushaski [ʂ])
+<U1DCF> <Arabic_seen> <plus> <Arabic_4>                                 : "ݽ"   # Ṣīn (Burushaski [ʂ])
+<U1DCF> <dead_diaeresis> <Arabic_seen> <Arabic_tah>                     : "ݰ"   # Ṣīn (Khowar [ʃ ~ ʂ])
+<U1DCF> <Arabic_gaf> <Arabic_hamza>                                     : "ࣈ"    # Graf (Balti [ɕ])
+<U1DCF> <Arabic_lam> <Arabic_tah>                                       : "ࣇ"   # Aḷām (Punjabi [ɭ])
+<U1DCF> <Arabic_noon> <Arabic_tah>                                      : "ݨ"
+<U1DCF> <Arabic_noon_ghunna> <Arabic_tah>                               : "ڻ"   # Ṇe (Marwari/Sindhi [ɳ])
+<U1DCF> <Arabic_ha> <Arabic_hamza>                                      : "ۀ"
+<U1DCF> <Arabic_heh_goal> <Arabic_tehmarbuta>                           : "ۃ"
+<U1DCF> <Arabic_heh_goal> <Arabic_hamza>                                : "ۂ"
+<U1DCF> <Arabic_waw> <Arabic_2>                                         : "ݸ"   # Burushaski [o]
+<U1DCF> <Arabic_waw> <U06F2>                                            : "ݸ"   # Burushaski [o]
+<U1DCF> <Arabic_waw> <plus> <Arabic_2>                                  : "ݸ"   # Burushaski [o]
+<U1DCF> <Arabic_waw> <Arabic_3>                                         : "ݹ"   # Óo (Burushaski [ˈoː])
+<U1DCF> <Arabic_waw> <U06F3>                                            : "ݹ"   # Óo (Burushaski [ˈoː])
+<U1DCF> <Arabic_waw> <plus> <Arabic_3>                                  : "ݹ"   # Óo (Burushaski [ˈoː])
+<U1DCF> <Arabic_waw> <Arabic_damma>                                     : "ۇ"   # Kazakh/Uyghur U
+<U1DCF> <Arabic_waw> <Arabic_alef>                                      : "ۈ"   # Shughni Yu ([ɵ])
+<U1DCF> <Arabic_waw> <Arabic_superscript_alef>                          : "ۈ"   # Shughni Yu ([ɵ])
+<U1DCF> <Arabic_waw> <Arabic_hamza>                                     : "ؤ"
+<U1DCF> <Arabic_yeh> <Arabic_noon>                                      : "ࢺ"   # Chimwiini [ɲ]
+<U1DCF> <Arabic_yeh> <Arabic_hamza>                                     : "ئ"
+<U1DCF> <Arabic_yeh> <minus>                                            : "ۍ"   # Ẍeźina Ye (ښځينه يې)
+<U1DCF> <Farsi_yeh> <Arabic_2>                                          : "ݵ"   # Burushaski [i]
+<U1DCF> <Farsi_yeh> <U06F2>                                             : "ݵ"   # Burushaski [i]
+<U1DCF> <Farsi_yeh> <plus> <Arabic_2>                                   : "ݵ"   # Burushaski [i]
+<U1DCF> <Farsi_yeh> <Arabic_3>                                          : "ݶ"   # Íi (Burushaski [ˈiː])
+<U1DCF> <Farsi_yeh> <U06F3>                                             : "ݶ"   # Íi (Burushaski [ˈiː])
+<U1DCF> <Farsi_yeh> <plus> <Arabic_3>                                   : "ݶ"   # Íi (Burushaski [ˈiː])
+<U1DCF> <Farsi_yeh> <underscore> <Arabic_4>                             : "ݷ"   # Ỵ (Burushaski [ɻ])
+<U1DCF> <Farsi_yeh> <underscore> <U06F4>                                : "ݷ"   # Ỵ (Burushaski [ɻ])
+<U1DCF> <Farsi_yeh> <minus> <Arabic_4>                                  : "ݷ"   # Ỵ (Burushaski [ɻ])
+<U1DCF> <Farsi_yeh> <Arabic_hamza>                                      : "ࢨ"
+<U1DCF> <U06D2> <Arabic_2>                                              : "ݺ"   # Burushaski [e]
+<U1DCF> <U06D2> <U06F2>                                                 : "ݺ"   # Burushaski [e]
+<U1DCF> <U06D2> <plus> <Arabic_2>                                       : "ݺ"   # Burushaski [e]
+<U1DCF> <U06D2> <Arabic_3>                                              : "ݻ"   # Ée (Burushaski [ˈeː])
+<U1DCF> <U06D2> <U06F3>                                                 : "ݻ"   # Ée (Burushaski [ˈeː])
+<U1DCF> <U06D2> <plus> <Arabic_3>                                       : "ݻ"   # Ée (Burushaski [ˈeː])
+<U1DCF> <U06D2> <Arabic_hamza>                                          : "ۓ"
+<U1DCF> <Arabic_hamza> <U06C7>                                          : "ٷ"   # High Hamza + Kazakh/Uyghur U
+<U1DCF> <Arabic_hamza> <Arabic_damma> <Arabic_waw>                      : "ٷ"
+<U1DCF> <Arabic_hamza> <Arabic_alef>                                    : "ٵ"   # High Hamza + ʾAlif
+<U1DCF> <Arabic_hamza> <plus> <Arabic_alef>                             : "ࢁ"   # Right Hamza + ʾAlif
+<U1DCF> <Arabic_hamza> <Arabic_alefmaksura>                             : "ٸ"   # High Hamza + ʾAlif Maqṣurāh = Kazakh İ
+<U1DCF> <Arabic_hamza> <Arabic_waw>                                     : "ٶ"   # High Hamza + Wāw
+<U1DCF> <Arabic_fatha> <Arabic_alef>                                    : "ࡱ"
+<U1DCF> <Arabic_fatha> <dead_abovering> <Arabic_alef>                   : "ࡾ"
+<U1DCF> <Arabic_fatha> <dead_abovedot> <Arabic_alef>                    : "ࡻ"
+<U1DCF> <Arabic_fatha> <Arabic_noon>                                    : "ً"    # Fatḥahan
+<U1DCF> <Arabic_fatha> <Arabic_fatha>                                   : "ࣧ"
+<U1DCF> <Arabic_fathahan> <Arabic_noon>                                 : "ࣧ"
+<U1DCF> <Arabic_fathahan> <Arabic_fathahan>                             : "ࣰ"
+<U1DCF> <Arabic_kasra> <Arabic_alef>                                    : "ࡵ"
+<U1DCF> <Arabic_kasra> <dead_abovering> <Arabic_alef>                   : "ࢀ"
+<U1DCF> <Arabic_kasra> <dead_abovedot> <Arabic_alef>                    : "ࡽ"
+<U1DCF> <Arabic_kasra> <Arabic_noon>                                    : "ٍ"    # Kasratan
+<U1DCF> <Arabic_kasra> <Arabic_kasra>                                   : "ࣧ"
+<U1DCF> <Arabic_kasratan> <Arabic_noon>                                 : "ࣩ"
+<U1DCF> <Arabic_kasratan> <Arabic_kasratan>                             : "ࣲ"
+<U1DCF> <Arabic_damma> <Arabic_noon>                                    : "ٌ"    # Ḍammatan
+<U1DCF> <Arabic_damma> <Arabic_damma>                                   : "ࣥ"
+<U1DCF> <Arabic_dammatan> <Arabic_noon>                                 : "ࣨ"
+<U1DCF> <Arabic_dammatan> <Arabic_dammatan>                             : "ࣱ"
+<U1DCF> <minus> <Arabic_alef>                                           : "ࡲ"
+<U1DCF> <minus> <dead_abovering> <Arabic_alef>                          : "ࡿ"
+<U1DCF> <minus> <dead_abovedot> <Arabic_alef>                           : "ࡼ"
+<U1DCF> <period> <Arabic_alef>                                          : "ࡶ"
+<U1DCF> <periodcentered> <Arabic_alef>                                  : "ࡷ"
+<U1DCF> <underscore> <period> <Arabic_alef>                             : "ࡹ"
+
+
+# Extended Arabic-Indic Numerals
+<U1DCF> <Arabic_0> <Arabic_0>   : "۰"   # Extended Arabic-Indic 0
+<U1DCF> <Arabic_0> <plus>       : "۰"   # Extended Arabic-Indic 0
+<U1DCF> <Arabic_1> <Arabic_1>   : "۱"   # Extended Arabic-Indic 1
+<U1DCF> <Arabic_1> <plus>       : "۱"   # Extended Arabic-Indic 1
+<U1DCF> <Arabic_2> <Arabic_2>   : "۲"   # Extended Arabic-Indic 2
+<U1DCF> <Arabic_2> <plus>       : "۲"   # Extended Arabic-Indic 2
+<U1DCF> <Arabic_3> <Arabic_3>   : "۳"   # Extended Arabic-Indic 3
+<U1DCF> <Arabic_3> <plus>       : "۳"   # Extended Arabic-Indic 3
+<U1DCF> <Arabic_4> <Arabic_4>   : "۴"   # Extended Arabic-Indic 4
+<U1DCF> <Arabic_4> <plus>       : "۴"   # Extended Arabic-Indic 4
+<U1DCF> <Arabic_5> <Arabic_5>   : "۵"   # Extended Arabic-Indic 5
+<U1DCF> <Arabic_5> <plus>       : "۵"   # Extended Arabic-Indic 5
+<U1DCF> <Arabic_6> <Arabic_6>   : "۶"   # Extended Arabic-Indic 6
+<U1DCF> <Arabic_6> <plus>       : "۶"   # Extended Arabic-Indic 6
+<U1DCF> <Arabic_7> <Arabic_7>   : "۷"   # Extended Arabic-Indic 7
+<U1DCF> <Arabic_7> <plus>       : "۷"   # Extended Arabic-Indic 7
+<U1DCF> <Arabic_8> <Arabic_8>   : "۸"   # Extended Arabic-Indic 8
+<U1DCF> <Arabic_8> <plus>       : "۸"   # Extended Arabic-Indic 8
+<U1DCF> <Arabic_9> <Arabic_9>   : "۹"   # Extended Arabic-Indic 9
+<U1DCF> <Arabic_9> <plus>       : "۹"   # Extended Arabic-Indic 9
+<U1DCF> <plus> <Arabic_0>       : "۰"   # Extended Arabic-Indic 0
+<U1DCF> <plus> <Arabic_1>       : "۱"   # Extended Arabic-Indic 1
+<U1DCF> <plus> <Arabic_2>       : "۲"   # Extended Arabic-Indic 2
+<U1DCF> <plus> <Arabic_3>       : "۳"   # Extended Arabic-Indic 3
+<U1DCF> <plus> <Arabic_4>       : "۴"   # Extended Arabic-Indic 4
+<U1DCF> <plus> <Arabic_5>       : "۵"   # Extended Arabic-Indic 5
+<U1DCF> <plus> <Arabic_6>       : "۶"   # Extended Arabic-Indic 6
+<U1DCF> <plus> <Arabic_7>       : "۷"   # Extended Arabic-Indic 7
+<U1DCF> <plus> <Arabic_8>       : "۸"   # Extended Arabic-Indic 8
+<U1DCF> <plus> <Arabic_9>       : "۹"   # Extended Arabic-Indic 9
+
+
+# Fractions (Arabized Polish Notation)
+# [Main source]: https://www.blueseal.eu/uc/unicodelistfractions.html
+#
+<U1DCF> <slash> <Arabic_0> <Arabic_0>               : "%"
+<U1DCF> <slash> <Arabic_0> <Arabic_3>               : "↉"
+<U1DCF> <slash> <Arabic_1> <space>                  : "⅟"
+<U1DCF> <slash> <Arabic_1> <Arabic_2>               : "½"
+<U1DCF> <slash> <Arabic_1> <Arabic_3>               : "⅓"
+<U1DCF> <slash> <Arabic_1> <Arabic_4>               : "¼"
+<U1DCF> <slash> <Arabic_1> <Arabic_5>               : "⅕"
+<U1DCF> <slash> <Arabic_1> <Arabic_6>               : "⅙"
+<U1DCF> <slash> <Arabic_1> <Arabic_7>               : "⅐"
+<U1DCF> <slash> <Arabic_1> <Arabic_8>               : "⅛"
+<U1DCF> <slash> <Arabic_1> <Arabic_9>               : "⅑"
+<U1DCF> <slash> <Arabic_1> <Arabic_1> <Arabic_0>    : "⅒"
+<U1DCF> <slash> <Arabic_2> <Arabic_3>               : "⅔"
+<U1DCF> <slash> <Arabic_2> <Arabic_5>               : "⅖"
+<U1DCF> <slash> <Arabic_3> <Arabic_4>               : "¾"
+<U1DCF> <slash> <Arabic_3> <Arabic_5>               : "⅗"
+<U1DCF> <slash> <Arabic_3> <Arabic_8>               : "⅜"
+<U1DCF> <slash> <Arabic_4> <Arabic_5>               : "⅘"
+<U1DCF> <slash> <Arabic_5> <Arabic_6>               : "⅚"
+<U1DCF> <slash> <Arabic_5> <Arabic_8>               : "⅝"
+<U1DCF> <slash> <Arabic_7> <Arabic_8>               : "⅞"
+
+
+# Fractions (Arabized Infix Notation)
+# [Main source]: https://www.blueseal.eu/uc/unicodelistfractions.html
+#
+<U1DCF> <Arabic_0> <slash> <Arabic_0> <space>       : "%"
+<U1DCF> <Arabic_0> <slash> <Arabic_3>               : "↉"
+<U1DCF> <Arabic_1> <slash> <Arabic_2>               : "½"
+<U1DCF> <Arabic_1> <slash> <Arabic_3>               : "⅓"
+<U1DCF> <Arabic_1> <slash> <Arabic_4>               : "¼"
+<U1DCF> <Arabic_1> <slash> <Arabic_5>               : "⅕"
+<U1DCF> <Arabic_1> <slash> <Arabic_6>               : "⅙"
+<U1DCF> <Arabic_1> <slash> <Arabic_7>               : "⅐"
+<U1DCF> <Arabic_1> <slash> <Arabic_8>               : "⅛"
+<U1DCF> <Arabic_1> <slash> <Arabic_9>               : "⅑"
+<U1DCF> <Arabic_1> <slash> <Arabic_1> <Arabic_0>    : "⅒"
+<U1DCF> <Arabic_2> <slash> <Arabic_3>               : "⅔"
+<U1DCF> <Arabic_2> <slash> <Arabic_5>               : "⅖"
+<U1DCF> <Arabic_3> <slash> <Arabic_4>               : "¾"
+<U1DCF> <Arabic_3> <slash> <Arabic_5>               : "⅗"
+<U1DCF> <Arabic_3> <slash> <Arabic_8>               : "⅜"
+<U1DCF> <Arabic_4> <slash> <Arabic_5>               : "⅘"
+<U1DCF> <Arabic_5> <slash> <Arabic_6>               : "⅚"
+<U1DCF> <Arabic_5> <slash> <Arabic_8>               : "⅝"
+<U1DCF> <Arabic_7> <slash> <Arabic_8>               : "⅞"
+
+
+# Fractions (Arabized Reverse Polish Notation)
+# [Main source]: https://www.blueseal.eu/uc/unicodelistfractions.html
+#
+<U1DCF> <Arabic_0> <Arabic_0> <slash>               : "%"
+<U1DCF> <Arabic_0> <Arabic_3> <slash>               : "↉"
+<U1DCF> <Arabic_1> <slash> <space>                  : "⅟"
+<U1DCF> <Arabic_1> <Arabic_2> <slash>               : "½"
+<U1DCF> <Arabic_1> <Arabic_3> <slash>               : "⅓"
+<U1DCF> <Arabic_1> <Arabic_4> <slash>               : "¼"
+<U1DCF> <Arabic_1> <Arabic_5> <slash>               : "⅕"
+<U1DCF> <Arabic_1> <Arabic_6> <slash>               : "⅙"
+<U1DCF> <Arabic_1> <Arabic_7> <slash>               : "⅐"
+<U1DCF> <Arabic_1> <Arabic_8> <slash>               : "⅛"
+<U1DCF> <Arabic_1> <Arabic_9> <slash>               : "⅑"
+<U1DCF> <Arabic_1> <Arabic_1> <Arabic_0> <slash>    : "⅒"
+<U1DCF> <Arabic_2> <Arabic_3> <slash>               : "⅔"
+<U1DCF> <Arabic_2> <Arabic_5> <slash>               : "⅖"
+<U1DCF> <Arabic_3> <Arabic_4> <slash>               : "¾"
+<U1DCF> <Arabic_3> <Arabic_5> <slash>               : "⅗"
+<U1DCF> <Arabic_3> <Arabic_8> <slash>               : "⅜"
+<U1DCF> <Arabic_4> <Arabic_5> <slash>               : "⅘"
+<U1DCF> <Arabic_5> <Arabic_6> <slash>               : "⅚"
+<U1DCF> <Arabic_5> <Arabic_8> <slash>               : "⅝"
+<U1DCF> <Arabic_7> <Arabic_8> <slash>               : "⅞"
+
+
+# Percentage Signs (Non-Alphabetical Arabic)
+<U1DCF> <Arabic_0> <Arabic_0> <Arabic_0> <slash>            : "‰"
+<U1DCF> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <slash> : "‱"
+<U1DCF> <Arabic_0> <slash> <Arabic_0> <Arabic_0> <space>    : "‰"
+<U1DCF> <Arabic_0> <slash> <Arabic_0> <Arabic_0> <Arabic_0> : "‱"
+
+
+# Special Fraction-Like Symbols
+<U1DCF> <Arabic_alef> <Arabic_seen> <slash>     : "℁"
+<U1DCF> <Arabic_fatha> <Arabic_seen> <slash>    : "℁"
+<U1DCF> <Arabic_alef> <slash> <Arabic_seen>     : "℁"
+<U1DCF> <Arabic_fatha> <slash> <Arabic_seen>    : "℁"
+<U1DCF> <U0685> <Arabic_tehmarbuta> <slash>     : "℅"
+<U1DCF> <U0685> <slash> <Arabic_tehmarbuta>     : "℅"
+<U1DCF> <slash> <Arabic_alef> <Arabic_seen>     : "℁"
+<U1DCF> <slash> <Arabic_fatha> <Arabic_seen>    : "℁"
+<U1DCF> <slash> <U0685> <Arabic_tehmarbuta>     : "℅"
+
+##################
+# [END OF RULES] #
+##################

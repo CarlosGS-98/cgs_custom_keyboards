@@ -31,14 +31,15 @@
 
 
 # Doubly stacked dot above combinations
-<dead_abovedot> <2> <U066E>         : "ٺ"   # Ṭhē
-<dead_abovedot> <2> <Arabic_hah>    : "ڂ"
-<dead_abovedot> <2> <Arabic_ra>     : "ݫ"
-<dead_abovedot> <2> <Arabic_seen>   : "ݭ"
-<dead_abovedot> <2> <Arabic_ain>    : "ݟ"
+<dead_abovedot> <Arabic_2> <U066E>          : "ٺ"   # Ṭhē
+<dead_abovedot> <Arabic_2> <Arabic_hah>     : "ڂ"
+<dead_abovedot> <Arabic_2> <Arabic_ra>      : "ݫ"
+<dead_abovedot> <Arabic_2> <Arabic_seen>    : "ݭ"
+<dead_abovedot> <Arabic_2> <Arabic_ain>     : "ݟ"
 
 
 # Other precomposed dot above combinations (Unidirectional)
+<dead_abovedot> <dead_belowdot> <Arabic_fatha>                                          : "ٞ"
 <dead_abovedot> <dead_circumflex> <Arabic_ra>                                           : "ࢲ"   # Zāyn + Inverted V
 <dead_abovedot> <dead_diaeresis> <U066E>                                                : "ٽ"
 <dead_abovedot> <dead_diaeresis> <dead_belowdot> <U066E>                                : "ݑ"

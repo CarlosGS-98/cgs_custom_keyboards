@@ -7,6 +7,7 @@
 <dead_hamza> <dead_circumflex> <Arabic_beh>                 : "ࢡ"
 <dead_hamza> <dead_circumflex> <Arabic_hah>                 : "ځ"
 <dead_hamza> <dead_circumflex> <Arabic_ra>                  : "ݬ"
+<dead_hamza> <dead_circumflex> <Arabic_gaf>                 : "ࣈ"    # Graf | [Technical Mapping]
 <dead_hamza> <dead_circumflex> <Arabic_ha>                  : "ۀ"
 <dead_hamza> <dead_circumflex> <Arabic_waw>                 : "ؤ"
 <dead_hamza> <dead_circumflex> <Arabic_yeh>                 : "ئ"

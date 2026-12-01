@@ -10,17 +10,19 @@
 <dead_belowdiaeresis> <Arabic_noon>         : "ݧ"
 <dead_belowdiaeresis> <Farsi_yeh>           : "ي"   # Yāʾ
 <dead_belowdiaeresis> <minus> <Farsi_yeh>   : "ࢬ"   # Rohingya Yē
+<dead_belowdiaeresis> <Arabic_tatweel>      : "ࢅ"
 
 
 # Doubly stacked diaeresis below combinations
-<dead_belowdiaeresis> <2> <U066E>       : "ڀ"   # Bhe
-<dead_belowdiaeresis> <2> <Arabic_hah>  : "ڇ"   # Sindhi Che
-<dead_belowdiaeresis> <2> <Arabic_yeh>  : "𐻇"
+<dead_belowdiaeresis> <Arabic_2> <U066E>        : "ڀ"   # Bhe
+<dead_belowdiaeresis> <Arabic_2> <Arabic_hah>   : "ڇ"   # Sindhi Che
+<dead_belowdiaeresis> <Arabic_2> <Arabic_yeh>   : "𐻇"
 
 
 # Vertical diaeresis below combinations
 <dead_belowdiaeresis> <bar> <Arabic_beh>    : "ٻ"   # B̤ē
 <dead_belowdiaeresis> <bar> <Arabic_hah>    : "ڄ"   # Sindhi J̄e
+<dead_belowdiaeresis> <bar> <Arabic_dal>    : "𐻂"
 <dead_belowdiaeresis> <bar> <Arabic_gaf>    : "ڳ"   # Gueh
 <dead_belowdiaeresis> <bar> <Arabic_keheh>  : "ࢍ"
 <dead_belowdiaeresis> <bar> <Arabic_yeh>    : "ې"   # Pashto/Uyghur E

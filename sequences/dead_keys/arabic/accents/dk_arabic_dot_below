@@ -20,14 +20,14 @@
 
 
 # Doubly stacked dot below combinations
-<dead_belowdot> <2> <Arabic_jeem>   : "ڄ"   # Sindhi J̄e
-<dead_belowdot> <2> <Arabic_dal>    : "𐻂"
-<dead_belowdot> <2> <Arabic_tah>    : "𐻃"
-<dead_belowdot> <2> <Arabic_kaf>    : "𐻄"
-<dead_belowdot> <2> <Arabic_gaf>    : "ڳ"   # Gueh
-<dead_belowdot> <2> <Arabic_keheh>  : "ࢍ"
-<dead_belowdot> <2> <U06D2>         : "𐻅"
-<dead_belowdot> <2> <Arabic_yeh>    : "ې"   # Pashto/Uyghur E
+<dead_belowdot> <Arabic_2> <Arabic_jeem>    : "ڄ"   # Sindhi J̄e
+<dead_belowdot> <Arabic_2> <Arabic_dal>     : "𐻂"
+<dead_belowdot> <Arabic_2> <Arabic_tah>     : "𐻃"
+<dead_belowdot> <Arabic_2> <Arabic_kaf>     : "𐻄"
+<dead_belowdot> <Arabic_2> <Arabic_gaf>     : "ڳ"   # Gueh
+<dead_belowdot> <Arabic_2> <Arabic_keheh>   : "ࢍ"
+<dead_belowdot> <Arabic_2> <U06D2>          : "𐻅"
+<dead_belowdot> <Arabic_2> <Arabic_yeh>     : "ې"   # Pashto/Uyghur E
 
 
 # Horizontal dot below combinations
@@ -35,6 +35,7 @@
 
 
 # Other precomposed dot below combinations (Unidirectional)
+<dead_belowdot> <dead_abovedot> <Arabic_fatha>                                          : "ٞ"
 <dead_belowdot> <dead_diaeresis> <dead_belowdiaeresis> <U066E>                          : "ݓ"
 <dead_belowdot> <dead_diaeresis> <dead_abovedot> <U066E>                                : "ݑ"
 <dead_belowdot> <dead_belowdiaeresis> <U066E>                                           : "ݒ"

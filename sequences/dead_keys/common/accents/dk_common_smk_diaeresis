@@ -11,11 +11,15 @@
 <dead_diaeresis> <dead_diaeresis>   : "¨"   # Regular spacing diaeresis
 <dead_diaeresis> <less>             : "̤"    # Combining diaeresis below
 <dead_diaeresis> <greater>          : "̤"    # Combining diaeresis below
+<dead_diaeresis> <2>                : "﮺"    # Arabic 4 dots above
+<dead_diaeresis> <Arabic_2>         : "﮺"    # Arabic 4 dots above
 <dead_diaeresis> <3>                : "⃛"    # Combining 3 dots above
 <dead_diaeresis> <4>                : "⃜"    # Combining 4 dots above
 
 
 # Rules from "<dead_belowdiaeresis>"
+<dead_diaeresis> <minus> <2>        : "﮻"    # Arabic 4 dots below
+<dead_diaeresis> <minus> <Arabic_2> : "﮻"    # Arabic 4 dots below
 <dead_diaeresis> <minus> <space>    : "̤"    # Combining diaeresis below
 
 ##################

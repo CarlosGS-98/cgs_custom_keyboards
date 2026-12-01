@@ -14,10 +14,15 @@
 
 
 # Arabic extensions
-<dead_abovedot> <at> <space>                    : "﮲"    # Arabic dot above
-<dead_abovedot> <at> <1>                        : "࣪"    # Arabic tone one dot above
-<dead_abovedot> <at> <period> <space>           : "ࢇ"    # Arabic baseline round dot
-<dead_abovedot> <at> <periodcentered> <space>   : "࢈"    # Arabic raised round dot
+<dead_abovedot> <at> <space>                                : "﮲"    # Arabic dot above
+<dead_abovedot> <at> <1>                                    : "࣪"    # Rohingya tone Hārbāy above ([˥])
+<dead_abovedot> <at> <Arabic_1>                             : "࣪"    # Rohingya tone Hārbāy above ([˥])
+<dead_abovedot> <at> <2>                                    : "࣫"    # Rohingya tone Ṭelā above ([˥˩])
+<dead_abovedot> <at> <Arabic_2>                             : "࣫"    # Rohingya tone Ṭelā above ([˥˩])
+<dead_abovedot> <at> <8>                                    : "࣬"    # Rohingya tone Ṭāna above ([˩˥])
+<dead_abovedot> <at> <Arabic_8>                             : "࣬"    # Rohingya tone Ṭāna above ([˩˥])
+<dead_abovedot> <at> <periodcentered> <space>               : "࢈"    # Arabic raised round dot
+<dead_abovedot> <at> <periodcentered> <asterisk> <space>    : "࣎"    # Arabic large round dot above
 
 ##################
 # [END OF RULES] #
