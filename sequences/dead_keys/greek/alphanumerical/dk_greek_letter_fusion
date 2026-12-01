@@ -10,6 +10,10 @@
 <U1DCF> <Greek_omicron> <Greek_upsilon>             : "ȣ"  # Ou
 <U1DCF> <Greek_SIGMA> <Greek_TAU>                   : "Ϛ"  # Stigma
 <U1DCF> <Greek_sigma> <Greek_tau>                   : "ϛ"  # Stigma
+<U1DCF> <underscore> <Greek_ALPHA>                  : "ª"   # Feminine ordinal
+<U1DCF> <underscore> <Greek_alpha>                  : "ª"   # Feminine ordinal
+<U1DCF> <underscore> <Greek_OMICRON>                : "º"   # Masculine ordinal
+<U1DCF> <underscore> <Greek_omicron>                : "º"   # Masculine ordinal
 
 
 # Special Fraction-Like Symbols

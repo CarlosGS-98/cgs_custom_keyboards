@@ -124,6 +124,10 @@
 <U1DCF> <period> <Cyrillic_o>                   : "ꙩ"   # Monocular O
 <U1DCF> <plus> <Cyrillic_O>                     : "Ꚛ"   # Crossed O
 <U1DCF> <plus> <Cyrillic_o>                     : "ꚛ"   # Crossed O
+<U1DCF> <underscore> <Cyrillic_A>               : "ª"   # Feminine ordinal
+<U1DCF> <underscore> <Cyrillic_a>               : "ª"   # Feminine ordinal
+<U1DCF> <underscore> <Cyrillic_O>               : "º"   # Masculine ordinal
+<U1DCF> <underscore> <Cyrillic_o>               : "º"   # Masculine ordinal
 
 ##################
 # [END OF RULES] #

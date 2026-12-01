@@ -57,6 +57,7 @@
 
 
 # Miscellaneous Punctuation
+<U25CC> <0> <period>                        : "◌"    # Dotted circle
 <U203B> <1> <apostrophe>                    : "‵"   # Reversed prime
 <U203B> <1> <period>                        : "․"   # One-dot leader
 <U203B> <2> <apostrophe>                    : "‶"   # Reversed double prime
@@ -149,6 +150,7 @@
 <U203B> <minus> <plus>                      : "⸶"   # Dagger with left guard
 <U203B> <parenleft> <asterisk>              : "⁌"   # Black leftwards bullet
 <U203B> <parenleft> <bar> <parenright>      : "⁐"   # Close up
+<U25CC> <period> <0>                        : "◌"    # Dotted circle
 <U203B> <period> <1>                        : "․"   # One-dot leader
 <U203B> <period> <2>                        : "‥"   # Two-dot leader
 <U203B> <period> <3>                        : "…"   # Horizontal ellipsis

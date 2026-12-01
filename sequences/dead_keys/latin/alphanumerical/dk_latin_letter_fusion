@@ -162,6 +162,10 @@
 <U1DCF> <v> <Z>                         : "ꟃ"   # W Anglicana
 <U1DCF> <U01F7> <U01F7>                 : "꟔"   # Ƿ (Wynn) * 2
 <U1DCF> <U01BF> <U01BF>                 : "ꟕ"   # ƿ (Wynn) * 2
+<U1DCF> <underscore> <A>                : "ª"   # Feminine ordinal
+<U1DCF> <underscore> <a>                : "ª"   # Feminine ordinal
+<U1DCF> <underscore> <O>                : "º"   # Masculine ordinal
+<U1DCF> <underscore> <o>                : "º"   # Masculine ordinal
 
 
 # Special Fraction-Like Symbols
