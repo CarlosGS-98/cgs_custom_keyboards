@@ -1,0 +1,41 @@
+# Arabic Abjad | Miscellaneous Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+
+# From the "Miscellaneous Technical" Block (Alphabetical)
+<U232C> <Arabic_alef> <U0685>                                                       : "⏦"   # AC Current
+<U232C> <Arabic_fatha> <U0685>                                                      : "⏦"   # AC Current
+<U232C> <asciicircum> <Arabic_teh>                                                  : "⏉"   # Downwards dentistry symbol
+<U232C> <bar> <Arabic_hah> <greater>                                                : "⌦"  # Erase to the right
+<U232C> <bracketleft> <Arabic_tehmarbuta>                                           : "⎄"   # Compose Key Symbol
+<U232C> <dead_circumflex> <Arabic_teh>                                              : "⏉"   # Downwards dentistry symbol
+<U232C> <dead_longsolidusoverlay> <Arabic_tehmarbuta>                               : "⌀"   # Diameter sign
+<U232C> <Arabic_shadda> <Arabic_noon> <Arabic_teh> <Arabic_shadda> <Arabic_ra>      : "⏎"   # Enter Symbol
+<U232C> <Arabic_gaf> <Arabic_noon> <Arabic_dal>                                     : "⏚"   # Electrical ground symbol
+<U232C> <Arabic_kasra> <Arabic_noon> <Arabic_teh> <Arabic_ra> <Arabic_tehmarbuta>   : "⏎"   # Enter Symbol
+<U232C> <less> <Arabic_hah> <bar>                                                   : "⌫"  # Erase to the left
+<U232C> <less> <Arabic_ha> <greater>                                                : "⌂"   # House
+<U232C> <Arabic_meem> <space>                                                       : "µ"   # Micro Sign
+<U232C> <Arabic_meem> <Arabic_ha> <Arabic_tehmarbuta>                               : "℧"   # Mho (Inverted Ohm) Symbol
+<U232C> <Arabic_meem> <Arabic_kasra> <Arabic_kaf> <Arabic_ra> <Arabic_tehmarbuta>   : "µ"   # Micro Sign
+<U232C> <Arabic_tehmarbuta> <Arabic_ha> <Arabic_meem>                               : "Ω"   # Ohm Symbol
+<U232C> <Arabic_seen> <Arabic_shadda> <U0685>                                       : "⌔"   # Sector
+<U232C> <Arabic_seen> <Arabic_shadda> <Arabic_gaf>                                  : "⌓"   # Segment
+<U232C> <Arabic_teh> <asciicircum>                                                  : "⏉"   # Downwards dentistry symbol
+<U232C> <Arabic_teh> <dead_circumflex>                                              : "⏉"   # Downwards dentistry symbol
+<U232C> <Arabic_teh> <Arabic_shadda> <Arabic_lam>                                   : "⌕"   # Telephone recorder
+
+
+# From the "Miscellaneous Technical" Block (Non-Alphabetical Arabic)
+<U232C> <Arabic_0> <less> <Arabic_0>        : "⎌"   # Undo symbol
+<U232C> <Arabic_0> <slash>                  : "⌀"   # Diameter sign
+<U232C> <bar> <Arabic_0> <bar>              : "⌭"   # Cilindricity
+<U232C> <bar> <Arabic_4> <bar>              : "⏘"   # Metrical tetraseme
+<U232C> <bar> <Arabic_5> <bar>              : "⏙"   # Metrical pentaseme
+<U232C> <braceleft> <Arabic_0> <braceright> : "⏣"   # Benzene ring with circle
+<U232C> <bracketleft> <Arabic_0>            : "⎄"   # Compose Key Symbol
+<U232C> <equal> <Arabic_0> <equal>          : "⌚"  # Watch
+<U232C> <slash> <Arabic_0>                  : "⌀"   # Diameter sign
+
+##################
+# [END OF RULES] #
+##################
