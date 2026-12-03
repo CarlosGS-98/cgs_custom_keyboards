@@ -1,0 +1,25 @@
+# Arabic Abjad | Letter Flip Rules
+# [AUTHOR]: Carlos González Sanz
+
+# Basic precomposed letter combinations
+# [Main source]: https://en.wikipedia.org/wiki/Arabic_script_in_Unicode
+#       
+<U21BA> <Arabic_damma>  : "ٗ"    # Inverted Ḍammah
+<U21BA> <U0657>         : "ٝ"    # Reversed Ḍammah
+
+
+# Reversed Digits (Non-Alphabetical Arabic)
+<U21BA> <Arabic_2>  : "↊"   # Turned digit Two   | Duodecimal 10
+<U21BA> <Arabic_3>  : "↋"   # Turned digit Three | Duodecimal 11
+
+
+# Reversed Punctuation (Non-Alphabetical Arabic)
+<U21BA> <Arabic_comma>                      : "،"   # Comma
+<U21BA> <Arabic_fullstop>                   : "·"   # Ano Teleia
+<U21BA> <Arabic_question_mark>              : "?"   # Question mark
+<U21BA> <underscore> <Arabic_question_mark> : "¿"   # Inverted question mark
+<U21BA> <Arabic_semicolon>                  : ";"   # Semicolon
+
+##################
+# [END OF RULES] #
+##################
