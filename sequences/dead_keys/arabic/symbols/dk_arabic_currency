@@ -1,0 +1,127 @@
+# Arabic Abjad | Currency Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+
+# Precomposed currency letter combinations (Alphabetical)
+# [Main source]: https://en.wikipedia.org/wiki/Currency_symbol
+#
+<dead_currency> <Arabic_alef> <equal>                                                                           : "₳"   # Austral
+<dead_currency> <Arabic_fatha> <equal>                                                                          : "₳"   # Austral
+<dead_currency> <Arabic_alef> <Arabic_feh>                                                                      : "؋"   # Afghani
+<dead_currency> <Arabic_fatha> <Arabic_feh>                                                                     : "؋"   # Afghani
+<dead_currency> <Arabic_alef> <Arabic_seen>                                                                     : "𐆚"   # Roman As
+<dead_currency> <Arabic_fatha> <Arabic_seen>                                                                    : "𐆚"   # Roman As
+<dead_currency> <Arabic_beh> <Arabic_alef>                                                                      : "৹"   # Bengali Ānā
+<dead_currency> <Arabic_beh> <bar>                                                                              : "฿"   # Baht
+<dead_currency> <Arabic_beh> <equal>                                                                            : "₿"   # Bitcoin
+<dead_currency> <Arabic_beh> <Arabic_gaf>                                                                       : "৻"   # Bengali Gaṇḍā
+<dead_currency> <Arabic_beh> <Arabic_ra>                                                                        : "৲"   # Bengali Rupee mark
+<dead_currency> <bar> <Arabic_beh>                                                                              : "฿"   # Baht
+<dead_currency> <bar> <U0685>                                                                                   : "₵"   # Cedi
+<dead_currency> <bar> <UFBB6> <Arabic_hah>                                                                      : "₵"   # Cedi
+<dead_currency> <bar> <underscore> <U0685>                                                                      : "¢"   # Cent sign
+<dead_currency> <bar> <underscore> <UFBB6> <Arabic_hah>                                                         : "¢"   # Cent sign
+<dead_currency> <bar> <Arabic_gaf>                                                                              : "₲"   # Guaraní
+<dead_currency> <bar> <Arabic_meem>                                                                             : "₥"   # Mill sign
+<dead_currency> <bar> <Arabic_seen>                                                                             : "$"   # Dollar/Peso sign
+<dead_currency> <U0685> <bar>                                                                                   : "₵"   # Cedi
+<dead_currency> <underscore> <U0685> <bar>                                                                      : "¢"   # Cent sign
+<dead_currency> <U0685> <Arabic_shadda>                                                                         : "₠"   # European Currency Sign
+<dead_currency> <U0685> <equal>                                                                                 : "₡"   # Colón
+<dead_currency> <U0685> <Arabic_ra>                                                                             : "₢"   # Cruzeiro
+<dead_currency> <Arabic_dal> <equal>                                                                            : "⃃"   # UAE Dirham
+<dead_currency> <Arabic_thal> <equal>                                                                           : "֏"   # Dram
+<dead_currency> <Arabic_dal> <Arabic_meem>                                                                      : "ℳ︁"  # Mark
+<dead_currency> <Arabic_dal> <minus>                                                                            : "₫"   # Đồng
+<dead_currency> <Arabic_dal> <Arabic_tehmarbuta> <Arabic_ra> <Arabic_tehmarbuta> <Arabic_meem> <Arabic_shadda>  : "߾"   # N'Ko Dorome sign
+<dead_currency> <Arabic_dal> <Arabic_ra>                                                                        : "₯"   # Dracma
+<dead_currency> <Arabic_dal> <underscore>                                                                       : "₫"   # Đồng
+<dead_currency> <Arabic_shadda> <equal>                                                                         : "€"   # Euro sign
+<dead_currency> <equal> <Arabic_alef>                                                                           : "₳"   # Austral
+<dead_currency> <equal> <Arabic_fatha>                                                                          : "₳"   # Austral
+<dead_currency> <equal> <Arabic_beh>                                                                            : "₿"   # Bitcoin
+<dead_currency> <equal> <U066E>                                                                                 : "₿"   # Bitcoin
+<dead_currency> <equal> <U0685>                                                                                 : "₡"   # Colón
+<dead_currency> <equal> <Arabic_dal>                                                                            : "⃃"   # UAE Dirham
+<dead_currency> <equal> <Arabic_thal>                                                                           : "֏"   # Dram
+<dead_currency> <equal> <Arabic_shadda>                                                                         : "€"   # Euro sign
+<dead_currency> <equal> <Arabic_gaf>                                                                            : "₴"   # Hryvnia
+<dead_currency> <equal> <Arabic_lam>                                                                            : "₾"   # Lari
+<dead_currency> <equal> <underscore> <Arabic_lam>                                                               : "₺"   # Turkish Lira
+<dead_currency> <equal> <Arabic_noon>                                                                           : "₦"   # Naira
+<dead_currency> <equal> <Arabic_peh>                                                                            : "₱"   # Philippine Peso
+<dead_currency> <equal> <Arabic_ra>                                                                             : "₹"   # Indian Rupee
+<dead_currency> <equal> <Arabic_seen>                                                                           : "₷"  # Spesmilo
+<dead_currency> <equal> <Arabic_teh>                                                                            : "₮"   # Tögrög
+<dead_currency> <equal> <Arabic_yeh>                                                                            : "¥"   # Yen/Yuan sign
+<dead_currency> <Arabic_feh> <minus>                                                                            : "₣"   # Franc sign
+<dead_currency> <Arabic_gaf> <bar>                                                                              : "₲"   # Guaraní
+<dead_currency> <Arabic_gaf> <equal>                                                                            : "₴"   # Hryvnia
+<dead_currency> <Arabic_ha> <minus>                                                                             : "𐆙"   # Roman Dupondius
+<dead_currency> <Arabic_ha> <Arabic_seen>                                                                       : "𐆘"  # Roman Sertertius
+<dead_currency> <Arabic_kasra> <minus>                                                                          : "𐆚"   # Roman As
+<dead_currency> <Arabic_kasra> <Arabic_kasra> <minus>                                                           : "𐆙"   # Roman Dupondius
+<dead_currency> <Arabic_kasra> <Arabic_kasra> <Arabic_seen>                                                     : "𐆘"  # Roman Sertertius
+<dead_currency> <Arabic_kasra> <Arabic_teh>                                                                     : "₤"   # Italian Lira
+<dead_currency> <Arabic_kaf> <minus>                                                                            : "₭"   # Kip
+<dead_currency> <Arabic_lam> <equal>                                                                            : "₾"   # Lari
+<dead_currency> <underscore> <Arabic_lam> <equal>                                                               : "₺"   # Turkish Lira
+<dead_currency> <Arabic_lam> <minus>                                                                            : "£"   # Sterling
+<dead_currency> <Arabic_lam> <Arabic_teh>                                                                       : "₶"   # Livre Tournois
+<dead_currency> <Arabic_meem> <bar>                                                                             : "₥"   # Mill sign
+<dead_currency> <Arabic_meem> <minus>                                                                           : "₼"   # Manat
+<dead_currency> <minus> <Arabic_dal>                                                                            : "₫"   # Đồng
+<dead_currency> <minus> <Arabic_thal>                                                                           : "₫"   # Đồng
+<dead_currency> <minus> <Arabic_feh>                                                                            : "₣"   # Franc sign
+<dead_currency> <minus> <Arabic_feh>                                                                            : "₣"   # Franc sign
+<dead_currency> <minus> <Arabic_ha>                                                                             : "𐆙"   # Roman Dupondius
+<dead_currency> <minus> <Arabic_kasra>                                                                          : "𐆚"   # Roman As
+<dead_currency> <minus> <Arabic_kaf>                                                                            : "₭"   # Kip
+<dead_currency> <minus> <Arabic_lam>                                                                            : "£"   # Sterling
+<dead_currency> <minus> <Arabic_meem>                                                                           : "₼"   # Manat
+<dead_currency> <minus> <Arabic_ra>                                                                             : "₽"   # Ruble sign
+<dead_currency> <minus> <Arabic_seen>                                                                           : "⃀"   # Som
+<dead_currency> <minus> <Arabic_teh>                                                                            : "₸"   # Tenge
+<dead_currency> <minus> <Arabic_veh>                                                                            : "𐆗"   # Roman Quinarius
+<dead_currency> <minus> <Arabic_waw>                                                                            : "₩"   # Won sign
+<dead_currency> <minus> <Arabic_hah>                                                                            : "𐆖"   # Roman Denarius
+<dead_currency> <Arabic_noon> <equal>                                                                           : "₦"   # Naira
+<dead_currency> <Arabic_noon> <Arabic_meem>                                                                     : "₻"   # Nordic Mark
+<dead_currency> <Arabic_tehmarbuta> <Arabic_meem> <Arabic_alef> <Arabic_noon> <Arabic_kasra>                    : "⃄"   # Omani Rial
+<dead_currency> <Arabic_peh> <equal>                                                                            : "₱"   # Philippine Peso
+<dead_currency> <Arabic_peh> <Arabic_feh>                                                                       : "₰"   # Pfennig
+<dead_currency> <period> <Arabic_waw>                                                                           : "؋"   # Afghani
+<dead_currency> <Arabic_ra> <Arabic_1>                                                                          : "రూ"   # Indian Rupee (Telugu script)
+<dead_currency> <Arabic_ra> <Arabic_2>                                                                          : "௹"   # Indian Rupee (Tamil script)
+<dead_currency> <Arabic_ra> <Arabic_3>                                                                          : "૱"   # Indian Rupee (Gujarati script)
+<dead_currency> <Arabic_ra> <Arabic_4>                                                                          : "ರ"   # Indian Rupee (Kannada script)
+<dead_currency> <Arabic_ra> <Arabic_5>                                                                          : "රු"   # Sri Lankan Rupee (Sinhala script)
+<dead_currency> <Arabic_ra> <Arabic_6>                                                                          : "꠸"    # Indian Rupee (North Indic)
+<dead_currency> <Arabic_ra> <Arabic_kasra> <Arabic_alef> <Arabic_lam>                                           : "﷼"   # Iranian Rial
+<dead_currency> <Arabic_ra> <Arabic_kasra> <Arabic_shadda> <Arabic_lam>                                         : "៛"    # Cambodian Riel
+<dead_currency> <Arabic_ra> <Arabic_kasra> <Arabic_yeh> <Arabic_alef> <Arabic_lam>                              : "⃁"   # Saudi Riyal
+<dead_currency> <Arabic_ra> <equal>                                                                             : "₹"    # Indian Rupee
+<dead_currency> <Arabic_ra> <Arabic_kasra> <Arabic_seen>                                                        : "𞲰"    # Indic Siyaq Rupee mark
+<dead_currency> <Arabic_ra> <minus>                                                                             : "₽"    # Ruble sign
+<dead_currency> <Arabic_ra> <Arabic_seen>                                                                       : "₨"   # Rupee sign
+<dead_currency> <Arabic_ra> <Arabic_waw>                                                                        : "𞋿"    # Wancho
+<dead_currency> <Arabic_seen> <bar>                                                                             : "$"   # Dollar/Peso sign
+<dead_currency> <Arabic_seen> <equal>                                                                           : "₷"  # Spesmilo
+<dead_currency> <Arabic_seen> <Arabic_ha>                                                                       : "₪"   # New Shekel
+<dead_currency> <Arabic_seen> <minus>                                                                           : "⃀"   # Som
+<dead_currency> <Arabic_teh> <Arabic_alef> <Arabic_meem> <Arabic_alef> <Arabic_noon>                            : "߿"   # N'Ko Taman sign
+<dead_currency> <Arabic_teh> <equal>                                                                            : "₮"   # Tögrög
+<dead_currency> <Arabic_teh> <Arabic_kaf>                                                                       : "৳"   # Taka
+<dead_currency> <Arabic_teh> <minus>                                                                            : "₸"   # Tenge
+<dead_currency> <underscore> <Arabic_dal>                                                                       : "₫"   # Đồng
+<dead_currency> <Arabic_veh> <minus>                                                                            : "𐆗"   # Roman Quinarius
+<dead_currency> <Arabic_waw> <minus>                                                                            : "₩"   # Won sign
+<dead_currency> <Arabic_waw> <period>                                                                           : "؋"   # Afghani
+<dead_currency> <Arabic_waw> <Arabic_ra>                                                                        : "𞋿"   # Wancho
+<dead_currency> <Arabic_hah> <minus>                                                                            : "𐆖"   # Roman Denarius
+<dead_currency> <Arabic_yeh> <Arabic_shadda> <Arabic_noon>                                                      : "円"  # CJK Yen sign
+<dead_currency> <Arabic_yeh> <equal>                                                                            : "¥"   # Yen/Yuan sign
+<dead_currency> <Arabic_yeh> <Arabic_damma> <Arabic_alef> <Arabic_noon>                                         : "元"  # CJK Yuan sign
+
+##################
+# [END OF RULES] #
+##################
