@@ -418,14 +418,14 @@ xkb_symbols "jcuken" {
     // │ ◌   │ ! 𐤀‎ │ "  ‎ │ ·   │ $ ۴‎ │ ٪‎ ؎‎ │ & ۽‎ │ /   │ ( ↻ │ )   │ =   │ ؟‎ ء‎ │ ◌ٔ   ┃ ⌫       ┃
     // │ ◌ْ \ │ ١‎ | │ ٢‎ @ │ ٣‎ # │ ٤‎ ◌̃ │ ٥‎  ᷏ │ ٦‎ ¬ │ ٧‎ ؍‎ │ ٨‎ ∝ │ ٩‎ ؏‎ │ ‎٠ ↺ │ '‎ ء‎ │ ◌ٔ   ┃Backspace┃
     // ┢━━━━━┷━┱───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┴─┬───┺━┳━━━━━━━┫
-    // ┃       ┃ خ‎   │ ځ‎   │ ◌ٌ ◌ٝ │ ك‎ ڪ‎ │ ◌ٙ ¤ │ ں‎ ݣ‎ │ گ‎ غ‎ │ ز‎ ژ‎ │ ح‎   │ ا‎ ع‎ │ ◌̤ ◌̤̣ │ * ٭‎ ┃ Enter ┃
-    // ┃ Tab ↹ ┃ خ‎   │ څ‎   │ ◌ُ ◌ٗ │ ك‎ ک‎ │ ◌ّ ؋‎ │ ن‎ ڭ‎ │ گ‎ غ‎ │ ز‎ ژ‎ │ ح‎   │ ا‎ ع‎ │ ◌̣ [ │ + ] ┃   ⏎   ┃
+    // ┃       ┃ خ‎   │ ځ‎   │ ◌ٌ ◌ٝ │ ك‎ ڪ‎ │ ◌ٙ ¤ │ ں‎ ݣ‎ │ گ‎ غ‎ │ ذ‎ ض‎ │ ح‎   │ ا‎ ع‎ │ ◌̤ ◌̤̣ │ * ٭‎ ┃ Enter ┃
+    // ┃ Tab ↹ ┃ خ‎   │ څ‎   │ ◌ُ ◌ٗ │ ك‎ ک‎ │ ◌ّ ؋‎ │ ن‎ ڭ‎ │ گ‎ غ‎ │ د‎ ض‎ │ ح‎   │ ا‎ ع‎ │ ◌̣ [ │ + ] ┃   ⏎   ┃
     // ┣━━━━━━━┻┱────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┺┓      ┃
-    // ┃ Caps   ┃ ف‎ ڡ‎ │ ◌ٍ   │ ڤ‎   │ ◌ً ◌ٖ │ ٮ‎   │ ر‎   │ ة‎   │ ل‎   │ ص‎ ج‎ │ ٯ‎ ◌̌ │ ◌̈ ◌̋ │ ڽ‎   ┃      ┃
-    // ┃  Lock  ┃ ف‎ ڡ‎ │ ◌ِ ى‎ │ ڤ‎ ◌̊ │ ◌َ ◌ٰ │ پ‎ ◌𐻹‎ │ ر‎   │ ة‎   │ ل‎   │ ص‎ ج‎ │ ق‎ ◌̂ │ ◌́ { │ ڽ‎ } ┃      ┃
+    // ┃ Caps   ┃ ف‎ ڡ‎ │ ◌ٍ   │ ڤ‎   │ ◌ً ◌ٖ │ پ‎   │ ر‎   │ ة‎   │ ل‎   │ ژ‎ ج‎ │ ٯ‎ ◌̌ │ ◌̈ ◌̋ │ ہ‎   ┃      ┃
+    // ┃  Lock  ┃ ف‎ ڡ‎ │ ◌ِ ى‎ │ ڤ‎ ◌̊ │ ◌َ ◌ٰ │ پ‎ ◌𐻹‎ │ ر‎   │ ة‎   │ ل‎   │ ز‎ ج‎ │ ق‎ ◌̂ │ ◌́ { │ ه‎ } │      ┃
     // ┣━━━━━━┳━┻───┬─┴───┬─┴───┬─┴───┬─┴───┬─┴───┬─┴───┬─┴───┬─┴───┬─┴───┬─┴───┲━┻━━━━━┻━━━━━━┫
-    // ┃      ┃ > ە‎ │ ي‎ ی‎ │ چ‎ ڜ‎ │ س‎ ش‎ │ م‎   │ ے‎ ݐ‎ │ ث‎ ظ‎ │ ٮ‎ ⌬ │ ؛‎ ۔‎ │ : ۔‎ │ _ ـ‎ ┃              ┃
-    // ┃Shift ┃ < ە‎ │ ي‎ ی‎ │ چ‎ ڜ‎ │ س‎ ش‎ │ م‎   │ ے‎ ݐ‎ │ ت‎ ط‎ │ ب‎ ※ │ ،‎ , │ . ؞‎ │ - ◌̵ ┃ Shift ⇧      ┃
+    // ┃      ┃ > ە‎ │ ے‎ ݐ‎ │ چ‎ ڜ‎ │ ش‎ ص‎ │ م‎   │ و‎   │ ث‎ ظ‎ │ ٮ‎ ⌬ │ ؛‎ ۔‎ │ : ۔‎ │ _ ـ‎ ┃              ┃
+    // ┃Shift ┃ < ە‎ │ ي‎ ی‎ │ چ‎ ڜ‎ │ س‎ ص‎ │ م‎   │ و‎   │ ت‎ ط‎ │ ب‎ ※ │ ،‎ , │ . ؞‎ │ - ◌̵ ┃ Shift ⇧      ┃
     // ┣━━━━━━┻┳━━━━┷━━┳━━┷━━━━┱┴─────┴─────┴─────┴─────┴─────┴────┲┷━━━━━┷┳━━━━┻━━┳━━━━━━━┳━━━┛
     // ┃       ┃       ┃       ┃                                   ┃       ┃       ┃ ⎄     ┃
     // ┃ Ctrl  ┃ Meta  ┃  Alt  ┃                Space              ┃AltGr ⇮┃ Menu  ┃ Ctrl  ┃
@@ -445,7 +445,7 @@ xkb_symbols "jcuken" {
     key <AD05>	{ [     Arabic_shadda,  U0659,                  U060B,                      dead_currency   ] };    // U+0659 = Zwarakay (Pashto [ə]); U+060B = Afghani Sign
     key <AD06>	{ [       Arabic_noon,  Arabic_noon_ghunna,     U06AD,                      U0763           ] };    // U+06AD = Ngaf; U+0763 = Maghrebi Gāf
     key <AD07>	{ [        Arabic_gaf,  Arabic_gaf,             Arabic_ghain,               Arabic_ghain    ] };
-    key <AD08>	{ [       Arabic_zain,  Arabic_zain,            Arabic_jeh,                 Arabic_jeh      ] };
+    key <AD08>	{ [        Arabic_dal,  Arabic_thal,            Arabic_dad,                 Arabic_dad      ] };
     key <AD09>	{ [        Arabic_hah,  Arabic_hah              ] };
     key <AD10>	{ [       Arabic_alef,  Arabic_alef,            Arabic_ain,                 Arabic_ain      ] };
 
@@ -457,15 +457,15 @@ xkb_symbols "jcuken" {
     key <AC06>	{ [         Arabic_ra,  Arabic_ra               ] };
     key <AC07>	{ [ Arabic_tehmarbuta,  Arabic_tehmarbuta       ] };
     key <AC08>	{ [        Arabic_lam,  Arabic_lam              ] };
-    key <AC09>	{ [        Arabic_sad,  Arabic_sad,             Arabic_jeem,                Arabic_jeem     ] };
+    key <AC09>	{ [       Arabic_zain,  Arabic_jeh,             Arabic_jeem,                Arabic_jeem     ] };
     key <AC10>	{ [        Arabic_qaf,  U066F,                  dead_circumflex,            dead_caron      ] };    // U+066F = Dotless Qāf
-    key <BKSL>	{ [             U06BD,  U06BD,                  braceright                  ] };                    // U+06BD = Jawi Nya
+    key <BKSL>	{ [         Arabic_ha,  Arabic_heh_goal,        braceright                  ] };
 
-    key <AB01>	{ [        Arabic_yeh,  Arabic_yeh,             Farsi_yeh,                  Farsi_yeh       ] };
+    key <AB01>	{ [        Arabic_yeh,  U06D2,                  Farsi_yeh,                  U0750           ] };    // U+06D2 = Baṛī Ye; U+0750 = Fula/Fulfulde [ˀj]
     key <AB02>	{ [      Arabic_tcheh,  Arabic_tcheh,           U069C,                      U069C           ] };    // U+069C = Maghrebi Če
-    key <AB03>	{ [       Arabic_seen,  Arabic_seen,            Arabic_sheen,               Arabic_sheen    ] };
+    key <AB03>	{ [       Arabic_seen,  Arabic_sheen,           Arabic_sad,                 Arabic_sad      ] };
     key <AB04>	{ [       Arabic_meem,  Arabic_meem             ] };
-    key <AB05>	{ [             U06D2,  U06D2,                  U0750,                      U0750           ] };    // U+06D2 = Baṛī Ye; U+0750 = Fula/Fulfulde [ˀj]
+    key <AB05>	{ [        Arabic_waw,  Arabic_waw              ] };
     key <AB06>	{ [        Arabic_teh,  Arabic_theh,            Arabic_tah,                 Arabic_zah      ] };
     key <AB07>	{ [        Arabic_beh,  U066E,                  U203B,                      U232C           ] };    // U+203B = "Punctuation Marks" Dead Key; U+232C = "Miscellaneous Symbols" Dead Key
 };
