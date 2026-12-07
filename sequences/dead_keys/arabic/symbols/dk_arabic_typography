@@ -1,0 +1,146 @@
+# Arabic Abjad | Punctuation Marks Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# [Main source]: https://en.wikipedia.org/wiki/Punctuation
+#
+
+# Control Character Pictures (Adapted to the Arabic Abjad)
+#
+# [NOTE]: Every character in this section
+# is enclosed inside a pair of single square brackets.
+#
+# [Main source]: https://en.wikipedia.org/wiki/Control_Pictures
+#
+<U203B> <bracketleft> <numbersign> <Arabic_1> <bracketright>                            : "␧"   # Delete Square (Checkerboard Form)
+<U203B> <bracketleft> <numbersign> <Arabic_2> <bracketright>                            : "␨"   # Delete Square (Rectangular Checkerboard Form)
+<U203B> <bracketleft> <numbersign> <Arabic_3> <bracketright>                            : "␩"   # Delete Square (Medium Shade Form)
+<U203B> <bracketleft> <slash> <Arabic_3> <bracketright>                                 : "␥"   # Delete (Form 2)
+<U203B> <bracketleft> <slash> <slash> <slash> <bracketright>                            : "␥"   # Delete (Form 2)
+<U203B> <bracketleft> <U21BA> <Arabic_question_mark> <bracketright>                     : "␦"   # Substitute (Form 2)
+<U203B> <bracketleft> <Arabic_alef> <U0685> <Arabic_kaf> <bracketright>                 : "␆"   # Acknowledge
+<U203B> <bracketleft> <Arabic_fatha> <U0685> <Arabic_kaf> <bracketright>                : "␆"   # Acknowledge
+<U203B> <bracketleft> <Arabic_beh> <minus> <bracketright>                               : "␢"   # Blank Symbol
+<U203B> <bracketleft> <Arabic_beh> <Arabic_shaddal> <Arabic_lam> <bracketright>         : "␇"   # Bell
+<U203B> <bracketleft> <Arabic_beh> <Arabic_seen> <bracketright>                         : "␈"   # Backspace
+<U203B> <bracketleft> <U0685> <Arabic_alef> <Arabic_noon> <bracketright>                : "␘"   # Cancel
+<U203B> <bracketleft> <U0685> <Arabic_fatha> <Arabic_noon> <bracketright>               : "␘"   # Cancel
+<U203B> <bracketleft> <U0685> <Arabic_ra> <bracketright>                                : "␍"   # Carriage Return
+<U203B> <bracketleft> <Arabic_dal> <U0685> <Arabic_1> <bracketright>                    : "␑"   # Device Control One
+<U203B> <bracketleft> <Arabic_dal> <U0685> <Arabic_2> <bracketright>                    : "␒"   # Device Control Two
+<U203B> <bracketleft> <Arabic_dal> <U0685> <Arabic_3> <bracketright>                    : "␓"   # Device Control Three
+<U203B> <bracketleft> <Arabic_dal> <U0685> <Arabic_4> <bracketright>                    : "␔"   # Device Control Four
+<U203B> <bracketleft> <Arabic_dal> <Arabic_shaddal> <Arabic_lam> <bracketright>         : "␡"   # Delete
+<U203B> <bracketleft> <Arabic_dal> <Arabic_lam> <Arabic_shaddal> <bracketright>         : "␐"   # Data Link Escape
+<U203B> <bracketleft> <Arabic_shaddal> <Arabic_meem> <bracketright>                     : "␙"   # End Of Medium
+<U203B> <bracketleft> <Arabic_shaddal> <Arabic_noon> <Arabic_qaf> <bracketright>        : "␅"   # Enquiry
+<U203B> <bracketleft> <Arabic_shaddal> <Arabic_tehmarbuta> <Arabic_teh> <bracketright>  : "␄"   # End Of Transmission
+<U203B> <bracketleft> <Arabic_shaddal> <Arabic_seen> <U0685> <bracketright>             : "␛"   # Escape
+<U203B> <bracketleft> <Arabic_shaddal> <Arabic_teh> <Arabic_beh> <bracketright>         : "␗"   # End Of Transmission Block
+<U203B> <bracketleft> <Arabic_shaddal> <Arabic_teh> <Arabic_hah> <bracketright>         : "␃"   # End Of Text
+<U203B> <bracketleft> <Arabic_feh> <Arabic_feh> <bracketright>                          : "␌"   # Form Feed
+<U203B> <bracketleft> <Arabic_feh> <Arabic_seen> <bracketright>                         : "␜"   # File Separator
+<U203B> <bracketleft> <Arabic_gaf> <Arabic_seen> <bracketright>                         : "␝"   # Group Separator
+<U203B> <bracketleft> <Arabic_ha> <Arabic_teh> <bracketright>                           : "␉"   # Horizontal Tab
+<U203B> <bracketleft> <Arabic_lam> <Arabic_feh> <bracketright>                          : "␊"   # Line Feed
+<U203B> <bracketleft> <minus> <Arabic_beh> <bracketright>                               : "␢"   # Blank Symbol
+<U203B> <bracketleft> <Arabic_noon> <Arabic_alef> <U0685> <Arabic_kaf> <bracketright>   : "␕"   # Negative Acknowledge
+<U203B> <bracketleft> <Arabic_noon> <Arabic_fatha> <U0685> <Arabic_kaf> <bracketright>  : "␕"   # Negative Acknowledge
+<U203B> <bracketleft> <Arabic_noon> <Arabic_lam> <bracketright>                         : "␤"   # Newline
+<U203B> <bracketleft> <Arabic_noon> <Arabic_damma> <Arabic_lam> <bracketright>          : "␀"   # Null
+<U203B> <bracketleft> <Arabic_ra> <Arabic_seen> <bracketright>                          : "␞"   # Record Separator
+<U203B> <bracketleft> <Arabic_seen> <Arabic_kasra> <bracketright>                       : "␏"   # Shift In
+<U203B> <bracketleft> <Arabic_seen> <Arabic_tehmarbuta> <bracketright>                  : "␎"   # Shift Out
+<U203B> <bracketleft> <Arabic_seen> <Arabic_tehmarbuta> <Arabic_ha> <bracketright>      : "␁"   # Start Of Heading
+<U203B> <bracketleft> <Arabic_seen> <Arabic_peh> <bracketright>                         : "␠"   # Space
+<U203B> <bracketleft> <Arabic_seen> <Arabic_damma> <Arabic_beh> <bracketright>          : "␚"   # Substitute
+<U203B> <bracketleft> <Arabic_seen> <Arabic_teh> <Arabic_hah> <bracketright>            : "␂"   # Start Of Text
+<U203B> <bracketleft> <Arabic_seen> <Arabic_yeh> <Arabic_noon> <bracketright>           : "␖"   # Synchronous Idle
+<U203B> <bracketleft> <Arabic_damma> <Arabic_seen> <bracketright>                       : "␟"   # Unit Separator
+<U203B> <bracketleft> <Arabic_veh> <Arabic_teh> <bracketright>                          : "␋"   # Vertical Tab
+
+
+# Dashes
+<U203B> <Arabic_2> <minus>      : "⸺"   # 2-Em dash
+<U203B> <Arabic_3> <minus>      : "⸻"   # 3-Em dash
+<U203B> <Arabic_feh> <minus>    : "‒"   # Figure dash
+<U203B> <minus> <Arabic_2>      : "⸺"   # 2-Em dash
+<U203B> <minus> <Arabic_3>      : "⸻"   # 3-Em dash
+<U203B> <minus> <Arabic_feh>    : "‒"   # Figure dash
+
+
+# Enclosed Latin Letters
+<U203B> <Arabic_tehmarbuta> <U0685>                             : "©"   # Copyright symbol
+<U203B> <Arabic_tehmarbuta> <UFBB9> <Arabic_hah>                : "©"   # Copyright symbol
+<U203B> <Arabic_tehmarbuta> <Arabic_peh>                        : "℗"   # Sound copyright symbol
+<U203B> <Arabic_tehmarbuta> <underscore> <U0685>                : "🄯"   # Copyleft symbol
+<U203B> <Arabic_tehmarbuta> <underscore> <UFBB9> <Arabic_hah>   : "🄯"   # Copyleft symbol
+<U203B> <Arabic_tehmarbuta> <Arabic_ra>                         : "®"   # Registered trademark symbol
+<U203B> <parenleft> <U0685> <parenright>                        : "©"   # Copyright symbol
+<U203B> <parenleft> <UFBB9> <Arabic_hah> <parenright>           : "©"   # Copyright symbol
+<U203B> <parenleft> <Arabic_peh> <parenright>                   : "℗"   # Sound copyright symbol
+<U203B> <parenleft> <Arabic_ra> <parenright>                    : "®"   # Registered trademark symbol
+
+
+# Miscellaneous Punctuation
+<U203B> <Arabic_1> <apostrophe>         : "‵"   # Reversed prime
+<U203B> <Arabic_1> <period>             : "․"   # One-dot leader
+<U203B> <Arabic_2> <apostrophe>         : "‶"   # Reversed double prime
+<U203B> <Arabic_2> <period>             : "‥"   # Two-dot leader
+<U203B> <Arabic_3> <apostrophe>         : "‷"   # Reversed triple prime
+<U203B> <Arabic_3> <asterisk>           : "⁂"  # Asterism
+<U203B> <Arabic_3> <colon>              : "⁝"   # Tricolon
+<U203B> <Arabic_3> <period>             : "…"   # Horizontal ellipsis
+<U203B> <Arabic_3> <plus>               : "⹋"   # Triple dagger
+<U203B> <Arabic_4> <apostrophe>         : "⁗"  # Quadruple prime
+<U203B> <Arabic_4> <colon>              : "⁞"   # Quatricolon
+<U203B> <Arabic_4> <period>             : "⁘"   # Four-dot punctuation
+<U203B> <Arabic_5> <period>             : "⁙"   # Five-dot punctuation
+<U203B> <Arabic_6> <colon>              : "⸽"   # Sexticolon
+<U203B> <Arabic_7> <ampersand>          : "⁊"   # Tironian sign Et
+<U203B> <ampersand> <Arabic_7>          : "⁊"   # Tironian sign Et
+<U203B> <Arabic_peh> <space>            : "⹍"   # Paragraphus mark
+<U203B> <Arabic_teh> <Arabic_meem>      : "™"   # Trademark
+<U203B> <Arabic_hah> <colon>            : "※"   # Reference mark
+<U203B> <Arabic_seen> <Arabic_meem>     : "℠"   # Service mark
+<U203B> <Arabic_seen> <Arabic_seen>     : "§"   # Section sign
+<U203B> <apostrophe> <Arabic_1>         : "′"   # Prime
+<U203B> <apostrophe> <Arabic_2>         : "″"   # Double prime
+<U203B> <apostrophe> <Arabic_3>         : "‴"   # Triple prime
+<U203B> <apostrophe> <Arabic_4>         : "⁗"  # Quadruple prime
+<U203B> <asterisk> <Arabic_3>           : "⁂"  # Asterism
+<U203B> <colon> <Arabic_3>              : "⁝"   # Tricolon
+<U203B> <colon> <Arabic_4>              : "⁞"   # Quatricolon
+<U203B> <colon> <Arabic_6>              : "⸽"   # Sexticolon
+<U203B> <colon> <Arabic_hah>            : "※"   # Reference mark
+<U203B> <equal> <U0685>                 : "⸿"   # Capitulum
+<U203B> <equal> <UFBB9> <Arabic_hah>    : "⸿"   # Capitulum
+<U203B> <period> <Arabic_1>             : "․"   # One-dot leader
+<U203B> <period> <Arabic_2>             : "‥"   # Two-dot leader
+<U203B> <period> <Arabic_3>             : "…"   # Horizontal ellipsis
+<U203B> <period> <Arabic_4>             : "⁘"   # Four-dot punctuation
+<U203B> <period> <Arabic_5>             : "⁙"   # Five-dot punctuation
+<U203B> <plus> <Arabic_3>               : "⹋"   # Triple dagger
+<U203B> <U0685> <equal>                 : "⸿"   # Capitulum
+<U203B> <UFBB9> <Arabic_hah> <equal>    : "⸿"   # Capitulum
+
+
+# OCR-A + MICR Controls/Codes (Non-Alphabetical Arabic)
+#
+# [NOTE]: Every character in this section
+# is preceded by "$" and terminated with
+# a single regular space (" ").
+#
+# [Main source]: https://en.wikipedia.org/wiki/Optical_Character_Recognition_(Unicode_block)
+#
+<U203B> <dollar> <period> <Arabic_3> <space>    : "⑉"   # MICR Dash Symbol
+
+
+# Parentheses & Brackets
+<U203B> <greater> <U0685>               : "⸧"   # Right sideways U-Fence
+<U203B> <greater> <UFBB9> <Arabic_hah>  : "⸧"   # Right sideways U-Fence
+<U203B> <less> <U0685>                  : "⸦"   # Left sideways U-Fence
+<U203B> <less> <UFBB9> <Arabic_hah>     : "⸦"   # Left sideways U-Fence
+
+##################
+# [END OF RULES] #
+##################
