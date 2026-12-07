@@ -1,0 +1,93 @@
+# Arabic Abjad | Arrows Rules
+# [AUTHOR]: Carlos González Sanz
+
+# Functional Arrows
+<U21BB> <U0685> <Arabic_alef> <Arabic_peh> <Arabic_seen> <space>                                    : "⇬"   # Caps Lock Arrow Key
+<U21BB> <UFBB9> <Arabic_hah> <Arabic_alef> <Arabic_peh> <Arabic_seen> <space>                       : "⇬"   # Caps Lock Arrow Key
+<U21BB> <U0685> <Arabic_fatha> <Arabic_peh> <Arabic_seen> <space>                                   : "⇬"   # Caps Lock Arrow Key
+<U21BB> <UFBB9> <Arabic_hah> <Arabic_fatha> <Arabic_peh> <Arabic_seen> <space>                      : "⇬"   # Caps Lock Arrow Key
+<U21BB> <Arabic_dal> <Arabic_damma> <Arabic_peh> <space>                                            : "⇮"
+<U21BB> <underscore> <Arabic_dal> <Arabic_damma> <Arabic_peh> <space>                               : "⇰"
+<U21BB> <Arabic_meem> <Arabic_alef> <Arabic_yeh> <dead_acute> <Arabic_damma> <Arabic_seen> <space>  : "⇬"   # Caps Lock Arrow Key
+<U21BB> <Arabic_meem> <Arabic_fatha> <Arabic_yeh> <dead_acute> <Arabic_damma> <Arabic_seen> <space> : "⇬"   # Caps Lock Arrow Key
+<U21BB> <Arabic_noon> <Arabic_damma> <Arabic_meem> <space>                                          : "⇭"   # Num Lock Arrow Key
+<U21BB> <Arabic_seen> <Arabic_ha> <Arabic_kasra> <Arabic_feh> <Arabic_teh> <space>                  : "⇫"   # Shift Arrow Key + Pedestal
+<U21BB> <underscore> <Arabic_seen> <Arabic_ha> <Arabic_kasra> <Arabic_feh> <Arabic_teh> <space>     : "⇪"   # Shift Arrow Key
+
+
+# Harpoons
+<U21BB> <minus> <asterisk> <Arabic_veh> <space> : "⇃"   # Downwards harpoon with leftwards barb
+<U21BB> <plus> <asterisk> <Arabic_veh> <space>  : "⇂"   # Downwards harpoon with rightwards barb
+<U21BB> <Arabic_veh> <asterisk> <plus> <space>  : "⇂"   # Downwards harpoon with rightwards barb
+<U21BB> <Arabic_veh> <asterisk> <minus> <space> : "⇃"   # Downwards harpoon with leftwards barb
+
+
+# Multiple Arrows
+<U21BB> <Arabic_2> <less> <minus> <space>                   : "⇇"   # Leftwards paired arrows
+<U21BB> <Arabic_2> <minus> <greater> <space>                : "⇉"   # Rightwards paired arrows
+<U21BB> <asciicircum> <bar> <Arabic_2> <space>              : "⇈"   # Upwards paired arrows
+<U21BB> <dead_circumflex> <bar> <Arabic_2> <space>          : "⇈"   # Upwards paired arrows
+<U21BB> <asciicircum> <bar> <bar> <Arabic_veh> <space>      : "⇅"   # Upwards-downwards arrow
+<U21BB> <dead_circumflex> <bar> <bar> <Arabic_veh> <space>  : "⇅"   # Upwards-downwards arrow
+<U21BB> <Arabic_veh> <bar> <Arabic_2> <space>               : "⇊"   # Downwards paired arrows
+<U21BB> <Arabic_veh> <bar> <Arabic_veh> <bar> <space>       : "⇊"   # Downwards paired arrows
+<U21BB> <less> <minus> <Arabic_2> <space>                   : "⇇"   # Leftwards paired arrows
+<U21BB> <minus> <greater> <Arabic_2> <space>                : "⇉"   # Rightwards paired arrows
+<U21BB> <minus> <greater> <Arabic_3> <space>                : "⇶"   # Three rightward arrows
+<U21BB> <underscore> <bar> <Arabic_2> <space>               : "⇊"   # Downwards paired arrows
+
+
+# Thick Arrows
+<U21BB> <Arabic_3> <greater> <space>                                        : "⇛"   # Rightwards triple arrow
+<U21BB> <asciicircum> <equal> <Arabic_veh> <space>                          : "⇕"   # Upwards-downwards double arrow
+<U21BB> <bar> <bar> <Arabic_veh> <space>                                    : "⇓"    # Downwards double arrow
+<U21BB> <bracketleft> <asciicircum> <Arabic_veh> <bracketright> <space>     : "⇧"   # Upwards white arrow
+<U21BB> <bracketleft> <dead_circumflex> <Arabic_veh> <bracketright> <space> : "⇧"   # Upwards white arrow
+<U21BB> <bracketleft> <Arabic_veh> <bracketright> <space>                   : "⇩"   # Downwards white arrow
+<U21BB> <dead_circumflex> <equal> <Arabic_veh> <space>                      : "⇕"   # Upwards-downwards double arrow
+<U21BB> <equal> <Arabic_veh> <space>                                        : "⇘"   # Southeast double arrow
+<U21BB> <Arabic_veh> <bar> <bar> <space>                                    : "⇓"    # Downwards double arrow
+<U21BB> <Arabic_veh> <equal> <space>                                        : "⇙"   # Southwest double arrow
+<U21BB> <Arabic_veh> <equal> <asciicircum> <space>                          : "⇕"   # Upwards-downwards double arrow
+<U21BB> <Arabic_veh> <equal> <Arabic_veh> <space>                           : "⇕"   # Upwards-downwards double 
+<U21BB> <less> <Arabic_3> <space>                                           : "⇚"   # Leftwards triple arrow
+
+
+# Thin Arrows
+<U21BB> <Arabic_0> <greater> <space>                                : "↻"   # Clockwise Open Circle Arrow
+<U21BB> <Arabic_0> <minus> <greater> <space>                        : "↬"   # Rightwards arrow with loop
+<U21BB> <asciicircum> <bar> <Arabic_veh> <space>                    : "↕"   # Up-down arrow
+<U21BB> <asciicircum> <bar> <Arabic_veh> <Arabic_veh> <space>       : "↨"   # Up-down arrow with base
+<U21BB> <asterisk> <Arabic_veh> <space>                             : "↯"   # Electrical arrow
+<U21BB> <bar> <equal> <Arabic_veh> <space>                          : "⇟"   # Page Down
+<U21BB> <bar> <Arabic_veh> <space>                                  : "↓"   # Downwards arrow
+<U21BB> <bar> <Arabic_veh> <greater> <space>                        : "↳"   # Downwards-rightwards arrow
+<U21BB> <bar> <Arabic_veh> <Arabic_veh> <space>                     : "↡"   # Downwards two-headed arrow
+<U21BB> <dead_circumflex> <bar> <Arabic_veh> <space>                : "↕"   # Up-down arrow
+<U21BB> <dead_circumflex> <bar> <Arabic_veh> <Arabic_veh> <space>   : "↨"   # Up-down arrow with base
+<U21BB> <dead_circumflex> <Arabic_veh> <space>                      : "↥"   # Upwards arrow from bar
+<U21BB> <less> <Arabic_veh> <bar> <space>                           : "↲"   # Downwards-leftwards arrow
+<U21BB> <less> <Arabic_veh> <minus> <space>                         : "↜"  # Leftwards wave arrow
+<U21BB> <less> <Arabic_0> <space>                                   : "↺"   # Anticlockwise Open Circle Arrow
+<U21BB> <less> <minus> <Arabic_0> <space>                           : "↫"   # Leftwards arrow with loop
+<U21BB> <minus> <bar> <Arabic_veh> <space>                          : "↴"   # Rightwards-downwards arrow with corner
+<U21BB> <minus> <Arabic_veh> <space>                                : "↘"   # Southeast arrow
+<U21BB> <minus> <Arabic_veh> <greater> <space>                      : "↝"  # Rightwards wave arrow
+<U21BB> <period> <Arabic_veh> <space>                               : "⇣"   # Downwards dashed arrow
+<U21BB> <Arabic_veh> <asciicircum> <space>                          : "↧"   # Downwards arrow from bar
+<U21BB> <Arabic_veh> <asterisk> <space>                             : "↯"   # Electrical arrow
+<U21BB> <Arabic_veh> <bar> <space>                                  : "↓"   # Downwards arrow
+<U21BB> <Arabic_veh> <bar> <asciicircum> <space>                    : "↕"   # Up-down arrow
+<U21BB> <Arabic_veh> <bar> <dead_circumflex> <space>                : "↕"   # Up-down arrow
+<U21BB> <Arabic_veh> <bar> <minus> <space>                          : "↵"   # Downwards-leftwards arrow with corner
+<U21BB> <Arabic_veh> <dead_circumflex> <space>                      : "↧"   # Downwards arrow from bar
+<U21BB> <Arabic_veh> <equal> <bar> <space>                          : "⇟"   # Page Down
+<U21BB> <Arabic_veh> <minus> <space>                                : "↙"   # Southwest arrow
+<U21BB> <Arabic_veh> <period> <space>                               : "⇣"   # Downwards dashed arrow
+<U21BB> <Arabic_veh> <Arabic_veh> <bar> <space>                     : "↡"   # Downwards two-headed arrow
+<U21BB> <Arabic_veh> <Arabic_veh> <bar> <asciicircum> <space>       : "↨"   # Up-down arrow with base
+<U21BB> <Arabic_veh> <Arabic_veh> <bar> <dead_circumflex> <space>   : "↨"   # Up-down arrow with base
+
+##################
+# [END OF RULES] #
+##################
