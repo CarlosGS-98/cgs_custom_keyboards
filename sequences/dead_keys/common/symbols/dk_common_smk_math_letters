@@ -12,7 +12,7 @@
 # the general intention this specific dead key has.
 #
 # [NOTE]: This file is part of the "Logic + Math Symbols" Dead Key,
-# which has been separated to  better maintain
+# which has been separated into multiple files to better maintain
 # different aspects pertaining to this extensive dead key.
 #
 # [Main source]: https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode

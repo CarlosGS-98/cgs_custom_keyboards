@@ -1,0 +1,80 @@
+# Arabic Abjad | Math Number Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# [NOTE]: The specific formatting of each character
+# is determined by the following Perl-like regular expression
+# applied to a LaTeX keyword (\{}):
+#
+# > regexp(Arabic[Numeric]) = \\[ف م س ش]?[٠-٩]?[\*_|]?\s
+#
+# Where:
+#   -> "ف"              = Fraktur
+#   -> "م"              = Monospace
+#   -> "س"              = Script/Calligraphy
+#   -> "ش"              = Sans-serif
+#   -> {[٠-٩]}          = Any numerical Arabic character enclosed in curly braces
+#   -> "*"              = Final Bold (inspired by Markdown)
+#   -> "_"              = Final Italic (inspired by Markdown)
+#   -> "|"              = Double-Struck (aka Blackboard Bold)
+#
+# Any of these rules can be preceded by any dead key keysym if needed
+# (and gets listed on any specific writing system file related to this diacritic).
+#
+# [Main source]: https://en.wikipedia.org/wiki/Mathematical_Alphanumeric_Symbols
+#
+<U221D> <backslash> <Arabic_0> <asterisk> <space>                   : "𝟎"   # Bold 0
+<U221D> <backslash> <Arabic_0> <bar> <space>                        : "𝟘"   # Double-Struck 0
+<U221D> <backslash> <Arabic_1> <asterisk> <space>                   : "𝟏"   # Bold 1
+<U221D> <backslash> <Arabic_1> <bar> <space>                        : "𝟙"   # Double-Struck 1
+<U221D> <backslash> <Arabic_2> <asterisk> <space>                   : "𝟐"   # Bold 2
+<U221D> <backslash> <Arabic_2> <bar> <space>                        : "𝟚"   # Double-Struck 2
+<U221D> <backslash> <Arabic_3> <asterisk> <space>                   : "𝟑"   # Bold 3
+<U221D> <backslash> <Arabic_3> <bar> <space>                        : "𝟛"   # Double-Struck 3
+<U221D> <backslash> <Arabic_4> <asterisk> <space>                   : "𝟒"   # Bold 4
+<U221D> <backslash> <Arabic_4> <bar> <space>                        : "𝟜"   # Double-Struck 4
+<U221D> <backslash> <Arabic_5> <asterisk> <space>                   : "𝟓"   # Bold 5
+<U221D> <backslash> <Arabic_5> <bar> <space>                        : "𝟝"   # Double-Struck 5
+<U221D> <backslash> <Arabic_6> <asterisk> <space>                   : "𝟔"   # Bold 6
+<U221D> <backslash> <Arabic_6> <bar> <space>                        : "𝟞"   # Double-Struck 6
+<U221D> <backslash> <Arabic_7> <asterisk> <space>                   : "𝟕"   # Bold 7
+<U221D> <backslash> <Arabic_7> <bar> <space>                        : "𝟟"   # Double-Struck 7
+<U221D> <backslash> <Arabic_8> <asterisk> <space>                   : "𝟖"   # Bold 8
+<U221D> <backslash> <Arabic_8> <bar> <space>                        : "𝟠"   # Double-Struck 8
+<U221D> <backslash> <Arabic_9> <asterisk> <space>                   : "𝟗"   # Bold 9
+<U221D> <backslash> <Arabic_9> <bar> <space>                        : "𝟡"   # Double-Struck 9
+<U221D> <backslash> <Arabic_semicolon> <space>                      : "⨾"   # Z-Notation Relational Composition
+<U221D> <backslash> <Arabic_semicolon> <bar> <space>                : "⨟"   # Z-Notation Schema Composition
+<U221D> <backslash> <Arabic_sheen> <Arabic_0> <space>               : "𝟢"   # Sans-serif 0
+<U221D> <backslash> <Arabic_sheen> <Arabic_0> <asterisk> <space>    : "𝟬"   # Bold sans-serif 0
+<U221D> <backslash> <Arabic_sheen> <Arabic_1> <space>               : "𝟣"   # Sans-serif 1
+<U221D> <backslash> <Arabic_sheen> <Arabic_1> <asterisk> <space>    : "𝟭"   # Bold sans-serif 1
+<U221D> <backslash> <Arabic_sheen> <Arabic_2> <space>               : "𝟤"   # Sans-serif 2
+<U221D> <backslash> <Arabic_sheen> <Arabic_2> <asterisk> <space>    : "𝟮"   # Bold sans-serif 2
+<U221D> <backslash> <Arabic_sheen> <Arabic_3> <space>               : "𝟥"   # Sans-serif 3
+<U221D> <backslash> <Arabic_sheen> <Arabic_3> <asterisk> <space>    : "𝟯"   # Bold sans-serif 3
+<U221D> <backslash> <Arabic_sheen> <Arabic_4> <space>               : "𝟦"   # Sans-serif 4
+<U221D> <backslash> <Arabic_sheen> <Arabic_4> <asterisk> <space>    : "𝟰"   # Bold sans-serif 4
+<U221D> <backslash> <Arabic_sheen> <Arabic_5> <space>               : "𝟧"   # Sans-serif 5
+<U221D> <backslash> <Arabic_sheen> <Arabic_5> <asterisk> <space>    : "𝟱"   # Bold sans-serif 5
+<U221D> <backslash> <Arabic_sheen> <Arabic_6> <space>               : "𝟨"   # Sans-serif 6
+<U221D> <backslash> <Arabic_sheen> <Arabic_6> <asterisk> <space>    : "𝟲"   # Bold sans-serif 6
+<U221D> <backslash> <Arabic_sheen> <Arabic_7> <space>               : "𝟩"   # Sans-serif 7
+<U221D> <backslash> <Arabic_sheen> <Arabic_7> <asterisk> <space>    : "𝟳"   # Bold sans-serif 7
+<U221D> <backslash> <Arabic_sheen> <Arabic_8> <space>               : "𝟪"   # Sans-serif 8
+<U221D> <backslash> <Arabic_sheen> <Arabic_8> <asterisk> <space>    : "𝟴"   # Bold sans-serif 8
+<U221D> <backslash> <Arabic_sheen> <Arabic_9> <space>               : "𝟫"   # Sans-serif 9
+<U221D> <backslash> <Arabic_sheen> <Arabic_9> <asterisk> <space>    : "𝟵"   # Bold sans-serif 9
+<U221D> <backslash> <Arabic_meem> <Arabic_0> <space>                : "𝟶"   # Monospace 0
+<U221D> <backslash> <Arabic_meem> <Arabic_1> <space>                : "𝟷"   # Monospace 1
+<U221D> <backslash> <Arabic_meem> <Arabic_2> <space>                : "𝟸"   # Monospace 2
+<U221D> <backslash> <Arabic_meem> <Arabic_3> <space>                : "𝟹"   # Monospace 3
+<U221D> <backslash> <Arabic_meem> <Arabic_4> <space>                : "𝟺"   # Monospace 4
+<U221D> <backslash> <Arabic_meem> <Arabic_5> <space>                : "𝟻"   # Monospace 5
+<U221D> <backslash> <Arabic_meem> <Arabic_6> <space>                : "𝟼"   # Monospace 6
+<U221D> <backslash> <Arabic_meem> <Arabic_7> <space>                : "𝟽"   # Monospace 7
+<U221D> <backslash> <Arabic_meem> <Arabic_8> <space>                : "𝟾"   # Monospace 8
+<U221D> <backslash> <Arabic_meem> <Arabic_9> <space>                : "𝟿"   # Monospace 9
+
+##################
+# [END OF RULES] #
+##################
