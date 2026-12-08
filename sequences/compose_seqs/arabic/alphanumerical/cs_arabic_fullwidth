@@ -1,0 +1,45 @@
+# Latin Alphabet | Halfwidth & Fullwidth Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing fullwidth characters
+# > with Arabic letters by using "$" (<dollar>) in conjunction
+# > with the Compose Key (<Multi_key>).
+#
+# [Main source]: https://en.wikipedia.org/wiki/Halfwidth_and_Fullwidth_Forms_(Unicode_block)
+#
+
+# Fullwidth ASCII + JIS Characters (Non-Alphabetical Arabic)
+<Multi_key> <dollar> <Arabic_percent> <space>           : "％"
+<Multi_key> <dollar> <Arabic_0> <space>                 : "０"
+<Multi_key> <dollar> <Arabic_1> <space>                 : "１"
+<Multi_key> <dollar> <Arabic_2> <space>                 : "２"
+<Multi_key> <dollar> <Arabic_3> <space>                 : "３"
+<Multi_key> <dollar> <Arabic_4> <space>                 : "４"
+<Multi_key> <dollar> <Arabic_5> <space>                 : "５"
+<Multi_key> <dollar> <Arabic_6> <space>                 : "６"
+<Multi_key> <dollar> <Arabic_7> <space>                 : "７"
+<Multi_key> <dollar> <Arabic_8> <space>                 : "８"
+<Multi_key> <dollar> <Arabic_9> <space>                 : "９"
+<Multi_key> <dollar> <Arabic_semicolon> <space>         : "；"
+<Multi_key> <dollar> <Arabic_question_mark> <space>     : "？"
+<Multi_key> <dollar> <apostrophe> <Left> <space>        : "｀"
+<Multi_key> <dollar> <parenleft> <Arabic_2> <space>     : "｟"
+<Multi_key> <dollar> <parenright> <Arabic_2> <space>    : "｠"
+
+
+# Fullwidth ISO-8859-1 Characters + Currency Symbols (Alphabetical)
+<Multi_key> <dollar> <dead_currency> <bar> <U0685>              : "￠"
+<Multi_key> <dollar> <dead_currency> <bar> <UFBB9> <Arabic_hah> : "￠"
+<Multi_key> <dollar> <dead_currency> <U0685> <bar>              : "￠"
+<Multi_key> <dollar> <dead_currency> <UFBB9> <Arabic_hah> <bar> : "￠"
+<Multi_key> <dollar> <dead_currency> <minus> <Arabic_lam>       : "￡"
+<Multi_key> <dollar> <dead_currency> <Arabic_lam> <minus>       : "￡"
+<Multi_key> <dollar> <dead_currency> <minus> <Arabic_waw>       : "￦"
+<Multi_key> <dollar> <dead_currency> <Arabic_waw> <minus>       : "￦"
+<Multi_key> <dollar> <dead_currency> <equal> <Arabic_yeh>       : "￥"
+<Multi_key> <dollar> <dead_currency> <Arabic_yeh> <equal>       : "￥"
+
+##################
+# [END OF RULES] #
+##################
