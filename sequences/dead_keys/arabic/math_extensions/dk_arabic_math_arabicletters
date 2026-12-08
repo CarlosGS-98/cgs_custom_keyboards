@@ -1,0 +1,194 @@
+# Arabic Abjad | Math Arabic Letter Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# [NOTE]: This file is part of the "Logic + Math Symbols" Dead Key,
+# which has been separated into multiple files to better maintain
+# different aspects pertaining to this extensive dead key.
+#
+# [NOTE]: The specific formatting of each character
+# is determined by the following Perl-like regular expression
+# applied to a LaTeX keyword (\{}):
+#
+# > regexp(Arabic[Alphabetical]) = \\[ا ذ م ي]?{[ؠ-ي]}?[\+|]?\s
+#
+# Where:
+#   -> "ا"              = Initial (from Modern Standard Arabic "أول‎" (ʾAwwal))
+#   -> "ذ"              = Tailed (from Modern Standard Arabic "ذيل‎" (Ḏayl))
+#   -> "م"              = Looped (from Modern Standard Arabic "مجعد‎" (Mujaʿad))
+#   -> "ي"              = Stretched (from Modern Standard Arabic "امتد‎" (Imtadda))
+#   -> {[ؠ-ي]}          = Any alphabetical Arabic character (from the "Arabic" Unicode Block) enclosed in curly braces
+#   -> "+"              = Final Operator
+#   -> "|"              = Double-Struck (aka Blackboard Bold)
+#
+# Any of these rules can be preceded by any dead key keysym if needed
+# (and gets listed on any specific writing system file related to this diacritic).
+#
+# [Main source]: https://en.wikipedia.org/wiki/Arabic_Mathematical_Alphabetic_Symbols
+#
+
+# Mathematical Arabic Letter Symbols (Double-Struck)
+<U221D> <backslash> <braceleft> <Arabic_beh> <braceright> <bar> <space>     : "𞺡"
+<U221D> <backslash> <braceleft> <Arabic_teh> <braceright> <bar> <space>     : "𞺵"
+<U221D> <backslash> <braceleft> <Arabic_theh> <braceright> <bar> <space>    : "𞺶"
+<U221D> <backslash> <braceleft> <Arabic_jeem> <braceright> <bar> <space>    : "𞺢"
+<U221D> <backslash> <braceleft> <Arabic_hah> <braceright> <bar> <space>     : "𞺧"
+<U221D> <backslash> <braceleft> <Arabic_khah> <braceright> <bar> <space>    : "𞺷"
+<U221D> <backslash> <braceleft> <Arabic_dal> <braceright> <bar> <space>     : "𞺣"
+<U221D> <backslash> <braceleft> <Arabic_thal> <braceright> <bar> <space>    : "𞺸"
+<U221D> <backslash> <braceleft> <Arabic_ra> <braceright> <bar> <space>      : "𞺳"
+<U221D> <backslash> <braceleft> <Arabic_zain> <braceright> <bar> <space>    : "𞺦"
+<U221D> <backslash> <braceleft> <Arabic_seen> <braceright> <bar> <space>    : "𞺮"
+<U221D> <backslash> <braceleft> <Arabic_sheen> <braceright> <bar> <space>   : "𞺴"
+<U221D> <backslash> <braceleft> <Arabic_sad> <braceright> <bar> <space>     : "𞺱"
+<U221D> <backslash> <braceleft> <Arabic_dad> <braceright> <bar> <space>     : "𞺹"
+<U221D> <backslash> <braceleft> <Arabic_tah> <braceright> <bar> <space>     : "𞺨"
+<U221D> <backslash> <braceleft> <Arabic_zah> <braceright> <bar> <space>     : "𞺺"
+<U221D> <backslash> <braceleft> <Arabic_ain> <braceright> <bar> <space>     : "𞺯"
+<U221D> <backslash> <braceleft> <Arabic_ghain> <braceright> <bar> <space>   : "𞺻"
+<U221D> <backslash> <braceleft> <Arabic_feh> <braceright> <bar> <space>     : "𞺰"
+<U221D> <backslash> <braceleft> <Arabic_qaf> <braceright> <bar> <space>     : "𞺲"
+<U221D> <backslash> <braceleft> <Arabic_lam> <braceright> <bar> <space>     : "𞺫"
+<U221D> <backslash> <braceleft> <Arabic_meem> <braceright> <bar> <space>    : "𞺬"
+<U221D> <backslash> <braceleft> <Arabic_noon> <braceright> <bar> <space>    : "𞺭"
+<U221D> <backslash> <braceleft> <Arabic_waw> <braceright> <bar> <space>     : "𞺥"
+<U221D> <backslash> <braceleft> <Arabic_yeh> <braceright> <bar> <space>     : "𞺩"
+
+
+# Mathematical Arabic Letter Symbols (Initial)
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_beh> <braceright> <space>     : "𞸡"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_teh> <braceright> <space>     : "𞸵"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_theh> <braceright> <space>    : "𞸵"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_jeem> <braceright> <space>    : "𞸢"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_hah> <braceright> <space>     : "𞸧"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_khah> <braceright> <space>    : "𞸷"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_seen> <braceright> <space>    : "𞸮"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_sheen> <braceright> <space>   : "𞸴"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_sad> <braceright> <space>     : "𞸱"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_dad> <braceright> <space>     : "𞸹"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_ain> <braceright> <space>     : "𞸯"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_ghain> <braceright> <space>   : "𞸻"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_feh> <braceright> <space>     : "𞸰"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_qaf> <braceright> <space>     : "𞸲"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_kaf> <braceright> <space>     : "𞸪"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_lam> <braceright> <space>     : "𞸫"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_meem> <braceright> <space>    : "𞸬"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_noon> <braceright> <space>    : "𞸭"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_ha> <braceright> <space>      : "𞸤"
+<U221D> <backslash> <Arabic_alef> <braceleft> <Arabic_yeh> <braceright> <space>     : "𞸩"
+
+
+# Mathematical Arabic Letter Symbols (Looped)
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_alef> <braceright> <space>    : "𞺀"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_beh> <braceright> <space>     : "𞺁"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_teh> <braceright> <space>     : "𞺕"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_theh> <braceright> <space>    : "𞺖"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_jeem> <braceright> <space>    : "𞺂"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_hah> <braceright> <space>     : "𞺇"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_khah> <braceright> <space>    : "𞺗"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_dal> <braceright> <space>     : "𞺃"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_thal> <braceright> <space>    : "𞺘"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_ra> <braceright> <space>      : "𞺓"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_zain> <braceright> <space>    : "𞺆"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_seen> <braceright> <space>    : "𞺎"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_sheen> <braceright> <space>   : "𞺔"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_sad> <braceright> <space>     : "𞺑"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_dad> <braceright> <space>     : "𞺙"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_tah> <braceright> <space>     : "𞺈"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_zah> <braceright> <space>     : "𞺚"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_ain> <braceright> <space>     : "𞺏"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_ghain> <braceright> <space>   : "𞺛"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_feh> <braceright> <space>     : "𞺐"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_qaf> <braceright> <space>     : "𞺒"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_lam> <braceright> <space>     : "𞺋"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_meem> <braceright> <space>    : "𞺌"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_noon> <braceright> <space>    : "𞺍"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_ha> <braceright> <space>      : "𞺄"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_waw> <braceright> <space>     : "𞺅"
+<U221D> <backslash> <Arabic_meem> <braceleft> <Arabic_yeh> <braceright> <space>     : "𞺉"
+
+
+# Mathematical Arabic Letter Symbols (Regular Letters)
+<U221D> <backslash> <braceleft> <Arabic_alef> <braceright> <space>          : "𞸀"
+<U221D> <backslash> <braceleft> <Arabic_beh> <braceright> <space>           : "𞸁"
+<U221D> <backslash> <braceleft> <U066E> <braceright> <space>                : "𞸜"
+<U221D> <backslash> <braceleft> <Arabic_teh> <braceright> <space>           : "𞸕"
+<U221D> <backslash> <braceleft> <Arabic_theh> <braceright> <space>          : "𞸖"
+<U221D> <backslash> <braceleft> <Arabic_jeem> <braceright> <space>          : "𞸂"
+<U221D> <backslash> <braceleft> <Arabic_hah> <braceright> <space>           : "𞸇"
+<U221D> <backslash> <braceleft> <Arabic_khah> <braceright> <space>          : "𞸗"
+<U221D> <backslash> <braceleft> <Arabic_dal> <braceright> <space>           : "𞸃"
+<U221D> <backslash> <braceleft> <Arabic_thal> <braceright> <space>          : "𞸘"
+<U221D> <backslash> <braceleft> <Arabic_ra> <braceright> <space>            : "𞸓"
+<U221D> <backslash> <braceleft> <Arabic_zain> <braceright> <space>          : "𞸆"
+<U221D> <backslash> <braceleft> <Arabic_seen> <braceright> <space>          : "𞸎"
+<U221D> <backslash> <braceleft> <Arabic_sheen> <braceright> <space>         : "𞸔"
+<U221D> <backslash> <braceleft> <Arabic_sad> <braceright> <space>           : "𞸑"
+<U221D> <backslash> <braceleft> <Arabic_dad> <braceright> <space>           : "𞸙"
+<U221D> <backslash> <braceleft> <Arabic_tah> <braceright> <space>           : "𞸈"
+<U221D> <backslash> <braceleft> <Arabic_zah> <braceright> <space>           : "𞸚"
+<U221D> <backslash> <braceleft> <Arabic_ain> <braceright> <space>           : "𞸏"
+<U221D> <backslash> <braceleft> <Arabic_ghain> <braceright> <space>         : "𞸛"
+<U221D> <backslash> <braceleft> <Arabic_feh> <braceright> <space>           : "𞸐"
+<U221D> <backslash> <braceleft> <U06A1> <braceright> <space>                : "𞸞"
+<U221D> <backslash> <braceleft> <Arabic_qaf> <braceright> <space>           : "𞸒"
+<U221D> <backslash> <braceleft> <U066F> <braceright> <space>                : "𞸟"
+<U221D> <backslash> <braceleft> <Arabic_kaf> <braceright> <space>           : "𞸊"
+<U221D> <backslash> <braceleft> <Arabic_lam> <braceright> <space>           : "𞸋"
+<U221D> <backslash> <braceleft> <Arabic_meem> <braceright> <space>          : "𞸌"
+<U221D> <backslash> <braceleft> <Arabic_noon> <braceright> <space>          : "𞸍"
+<U221D> <backslash> <braceleft> <Arabic_noon_ghunna> <braceright> <space>   : "𞸝"
+<U221D> <backslash> <braceleft> <Arabic_waw> <braceright> <space>           : "𞸅"
+<U221D> <backslash> <braceleft> <Arabic_yeh> <braceright> <space>           : "𞸉"
+
+
+# Mathematical Arabic Letter Symbols (Stretched)
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_beh> <braceright> <space>      : "𞹡"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <U066E> <braceright> <space>           : "𞹼"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_teh> <braceright> <space>      : "𞹵"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_theh> <braceright> <space>     : "𞹶"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_jeem> <braceright> <space>     : "𞹢"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_hah> <braceright> <space>      : "𞹧"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_khah> <braceright> <space>     : "𞹷"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_seen> <braceright> <space>     : "𞹮"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_sheen> <braceright> <space>    : "𞹴"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_sad> <braceright> <space>      : "𞹱"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_dad> <braceright> <space>      : "𞹹"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_tah> <braceright> <space>      : "𞹨"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_zah> <braceright> <space>      : "𞹺"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_ain> <braceright> <space>      : "𞹯"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_ghain> <braceright> <space>    : "𞹻"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_feh> <braceright> <space>      : "𞹰"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <U06A1> <braceright> <space>           : "𞹾"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_qaf> <braceright> <space>      : "𞹲"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_kaf> <braceright> <space>      : "𞹪"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_meem> <braceright> <space>     : "𞹬"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_noon> <braceright> <space>     : "𞹭"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_ha> <braceright> <space>       : "𞹤"
+<U221D> <backslash> <Arabic_yeh> <braceleft> <Arabic_yeh> <braceright> <space>      : "𞹩"
+
+
+# Mathematical Arabic Letter Symbols (Operators)
+<U221D> <backslash> <braceleft> <Arabic_hah> <Arabic_dal> <braceright> <plus> <space>                   : "𞻱"
+<U221D> <backslash> <braceleft> <Arabic_meem> <Arabic_hah> <Arabic_tatweel> <braceright> <plus> <space> : "𞻰"
+
+
+# Mathematical Arabic Letter Symbols (Tailed)
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_jeem> <braceright> <space>        : "𞹂"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_hah> <braceright> <space>         : "𞹇"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_khah> <braceright> <space>        : "𞹗"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_seen> <braceright> <space>        : "𞹎"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_sheen> <braceright> <space>       : "𞹔"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_sad> <braceright> <space>         : "𞹑"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_dad> <braceright> <space>         : "𞹙"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_ain> <braceright> <space>         : "𞹏"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_ghain> <braceright> <space>       : "𞹛"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_qaf> <braceright> <space>         : "𞹒"
+<U221D> <backslash> <Arabic_thal> <braceleft> <U066F> <braceright> <space>              : "𞹟"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_lam> <braceright> <space>         : "𞹋"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_noon> <braceright> <space>        : "𞹍"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_noon_ghunna> <braceright> <space> : "𞹝"
+<U221D> <backslash> <Arabic_thal> <braceleft> <Arabic_yeh> <braceright> <space>         : "𞹉"
+
+##################
+# [END OF RULES] #
+##################
