@@ -30,6 +30,19 @@
 <dead_caron> <dead_belowdot> <dead_belowdiaeresis> <Arabic_hah> : "ࣁ"
 <dead_caron> <dead_abovedot> <Arabic_noon_ghunna>               : "ݩ"
 
+
+# Subscript Caron (Western Arabic Numerals with Arabic-Indic Digits)
+<dead_caron> <Arabic_0> : "₀"
+<dead_caron> <Arabic_1> : "₁"
+<dead_caron> <Arabic_2> : "₂"
+<dead_caron> <Arabic_3> : "₃"
+<dead_caron> <Arabic_4> : "₄"
+<dead_caron> <Arabic_5> : "₅"
+<dead_caron> <Arabic_6> : "₆"
+<dead_caron> <Arabic_7> : "₇"
+<dead_caron> <Arabic_8> : "₈"
+<dead_caron> <Arabic_9> : "₉"
+
 ##################
 # [END OF RULES] #
 ##################
