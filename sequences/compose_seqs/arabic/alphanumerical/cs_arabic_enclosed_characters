@@ -1,0 +1,140 @@
+# Arabic Abjad | Enclosed Alphanumerical Characters Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing enclosed characters
+# > that can be input with non-alphabetical Arabic characters
+# > by using "$" (<dollar>) in conjunction
+# > with the Compose Key (<Multi_key>).
+#
+# [Main sources]:
+#   - https://en.wikipedia.org/wiki/Enclosed_Alphanumerics
+#   - https://en.wikipedia.org/wiki/Enclosed_Alphanumeric_Supplement
+#
+
+# Characters With Commas (Non-Alphabetical)
+<Multi_key> <dollar> <Arabic_0> <comma> <space> : "🄁"
+<Multi_key> <dollar> <Arabic_1> <comma> <space> : "🄂"
+<Multi_key> <dollar> <Arabic_2> <comma> <space> : "🄃"
+<Multi_key> <dollar> <Arabic_3> <comma> <space> : "🄄"
+<Multi_key> <dollar> <Arabic_4> <comma> <space> : "🄅"
+<Multi_key> <dollar> <Arabic_5> <comma> <space> : "🄆"
+<Multi_key> <dollar> <Arabic_6> <comma> <space> : "🄇"
+<Multi_key> <dollar> <Arabic_7> <comma> <space> : "🄈"
+<Multi_key> <dollar> <Arabic_8> <comma> <space> : "🄉"
+<Multi_key> <dollar> <Arabic_9> <comma> <space> : "🄊"
+
+
+# Characters With Full Stops (Non-Alphabetical)
+<Multi_key> <dollar> <Arabic_0> <period> <space>            : "🄀"
+<Multi_key> <dollar> <Arabic_1> <period> <space>            : "⒈"
+<Multi_key> <dollar> <Arabic_2> <period> <space>            : "⒉"
+<Multi_key> <dollar> <Arabic_3> <period> <space>            : "⒊"
+<Multi_key> <dollar> <Arabic_4> <period> <space>            : "⒋"
+<Multi_key> <dollar> <Arabic_5> <period> <space>            : "⒌"
+<Multi_key> <dollar> <Arabic_6> <period> <space>            : "⒍"
+<Multi_key> <dollar> <Arabic_7> <period> <space>            : "⒎"
+<Multi_key> <dollar> <Arabic_8> <period> <space>            : "⒏"
+<Multi_key> <dollar> <Arabic_9> <period> <space>            : "⒐"
+<Multi_key> <dollar> <Arabic_1> <Arabic_0> <period> <space> : "⒑"
+<Multi_key> <dollar> <Arabic_1> <Arabic_1> <period> <space> : "⒒"
+<Multi_key> <dollar> <Arabic_1> <Arabic_2> <period> <space> : "⒓"
+<Multi_key> <dollar> <Arabic_1> <Arabic_3> <period> <space> : "⒔"
+<Multi_key> <dollar> <Arabic_1> <Arabic_4> <period> <space> : "⒕"
+<Multi_key> <dollar> <Arabic_1> <Arabic_5> <period> <space> : "⒖"
+<Multi_key> <dollar> <Arabic_1> <Arabic_6> <period> <space> : "⒗"
+<Multi_key> <dollar> <Arabic_1> <Arabic_7> <period> <space> : "⒘"
+<Multi_key> <dollar> <Arabic_1> <Arabic_8> <period> <space> : "⒙"
+<Multi_key> <dollar> <Arabic_1> <Arabic_9> <period> <space> : "⒚"
+<Multi_key> <dollar> <Arabic_2> <Arabic_0> <period> <space> : "⒛"
+
+
+# Characters In Parentheses (Non-Alphabetical)
+<Multi_key> <dollar> <parenleft> <Arabic_1> <parenright> <space>            : "⑴"
+<Multi_key> <dollar> <parenleft> <Arabic_2> <parenright> <space>            : "⑵"
+<Multi_key> <dollar> <parenleft> <Arabic_3> <parenright> <space>            : "⑶"
+<Multi_key> <dollar> <parenleft> <Arabic_4> <parenright> <space>            : "⑷"
+<Multi_key> <dollar> <parenleft> <Arabic_5> <parenright> <space>            : "⑸"
+<Multi_key> <dollar> <parenleft> <Arabic_6> <parenright> <space>            : "⑹"
+<Multi_key> <dollar> <parenleft> <Arabic_7> <parenright> <space>            : "⑺"
+<Multi_key> <dollar> <parenleft> <Arabic_8> <parenright> <space>            : "⑻"
+<Multi_key> <dollar> <parenleft> <Arabic_9> <parenright> <space>            : "⑼"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_0> <parenright> <space> : "⑽"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_1> <parenright> <space> : "⑾"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_2> <parenright> <space> : "⑿"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_3> <parenright> <space> : "⒀"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_4> <parenright> <space> : "⒁"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_5> <parenright> <space> : "⒂"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_6> <parenright> <space> : "⒃"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_7> <parenright> <space> : "⒄"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_8> <parenright> <space> : "⒅"
+<Multi_key> <dollar> <parenleft> <Arabic_1> <Arabic_9> <parenright> <space> : "⒆"
+<Multi_key> <dollar> <parenleft> <Arabic_2> <Arabic_0> <parenright> <space> : "⒇"
+
+
+# Circled Characters (Non-Alphabetical)
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_0> <space>                          : "⓪"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_0> <space>           : "🄍"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <slash> <dollar> <space>     : "🄏"
+<Multi_key> <dollar> <dollar> <Arabic_sukun> <Arabic_0> <space>                 : "🄋"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_0> <asterisk> <space>               : "⓿"
+<Multi_key> <dollar> <dollar> <Arabic_sukun> <Arabic_0> <asterisk> <space>      : "🄌"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <space>                          : "①"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_2> <space>                          : "②"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_3> <space>                          : "③"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_4> <space>                          : "④"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_5> <space>                          : "⑤"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_6> <space>                          : "⑥"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_7> <space>                          : "⑦"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_8> <space>                          : "⑧"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_9> <space>                          : "⑨"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_0> <space>               : "⑩"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_1> <space>               : "⑪"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_1> <asterisk> <space>    : "⓫"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_2> <space>               : "⑫"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_2> <asterisk> <space>    : "⓬"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_3> <space>               : "⑬"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_3> <asterisk> <space>    : "⓭"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_4> <space>               : "⑭"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_4> <asterisk> <space>    : "⓮"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_5> <space>               : "⑮"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_5> <asterisk> <space>    : "⓯"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_6> <space>               : "⑯"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_6> <asterisk> <space>    : "⓰"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_7> <space>               : "⑰"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_7> <asterisk> <space>    : "⓱"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_8> <space>               : "⑱"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_8> <asterisk> <space>    : "⓲"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_9> <space>               : "⑲"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_1> <Arabic_9> <asterisk> <space>    : "⓳"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_2> <Arabic_0> <space>               : "⑳"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_2> <Arabic_0> <asterisk> <space>    : "⓴"
+<Multi_key> <dollar> <Arabic_sukun> <asterisk> <plus> <space>                   : "🅯"
+<Multi_key> <dollar> <Arabic_sukun> <Left> <space>                              : "🄎"
+
+
+# Doubly Circled Characters (Non-Alphabetical)
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_1> <space>               : "⓵"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_2> <space>               : "⓶"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_3> <space>               : "⓷"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_4> <space>               : "⓸"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_5> <space>               : "⓹"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_6> <space>               : "⓺"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_7> <space>               : "⓻"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_8> <space>               : "⓼"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_9> <space>               : "⓽"
+<Multi_key> <dollar> <Arabic_sukun> <Arabic_sukun> <Arabic_1> <Arabic_0> <space>    : "⓾"
+
+
+# Miscellaneous Characters (Non-Alphabetical)
+<Multi_key> <dollar> <less> <Arabic_question_mark> <greater> <space>    : "�"   # Unicode Replacement Character
+
+
+# Squared Characters (Non-Alphabetical)
+<Multi_key> <dollar> <bracketleft> <Arabic_5> <period> <Arabic_1> <bracketright> <space>            : "🆠"
+<Multi_key> <dollar> <bracketleft> <Arabic_7> <period> <Arabic_1> <bracketright> <space>            : "🆡"
+<Multi_key> <dollar> <bracketleft> <Arabic_2> <Arabic_2> <period> <Arabic_2> <bracketright> <space> : "🆢"
+
+##################
+# [END OF RULES] #
+##################
