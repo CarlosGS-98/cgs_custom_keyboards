@@ -1,0 +1,68 @@
+# Arabic Abjad | SMK Superscript Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store additional
+# > Compose rules for typing superscript and overscript characters
+# > using the circumflex accent (<dead_circumflex>)
+# > in conjunction with the Compose Key (<Multi_key>).
+#
+# [Main source]: https://en.wikipedia.org/wiki/Arabic_script_in_Unicode
+#
+
+# Skorpian Overscript Circumflex (Arabic Letters)
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_alef>                   : "ٰ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <slash> <Arabic_alef>           : "𐻼"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_jeem>                   : "ۚ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <minus> <Arabic_hah>            : "ۡ"    # Qur'anic Sukūn
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_zain>                   : "ؗ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_seen>                   : "ۜ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_sad>                    : "ࣕ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <minus> <Arabic_sad>            : "࣌"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_tah>                    : "ؕ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_zah>                    : "࣍"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_ain>                    : "ࣖ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_qaf>                    : "ࣗ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_meem>                   : "ۢ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <minus> <Arabic_meem>           : "ۘ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_noon>                   : "ۨ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <minus> <Arabic_ha>             : "𐻷"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Farsi_yeh>                     : "࣊"
+<Multi_key> <dead_circumflex> <dead_circumflex> <U06D2>                         : "ۧ"
+<Multi_key> <dead_circumflex> <dead_circumflex> <dead_belowdiaeresis> <U06D2>   : "࣋"
+<Multi_key> <dead_circumflex> <dead_circumflex> <Arabic_hamza>                  : "ٔ"
+
+
+# Skorpian Overscript Circumflex (Arabic Words & Signs)
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_alef> <Arabic_lam> <Arabic_theh> <Arabic_lam> <Arabic_theh> <Arabic_alef> <Arabic_tehmarbuta> <space>   : "ࣚ"    # الثلثاء‎ (Aṯ-ṯalaṯāʾ (Technically))
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_alef> <Arabic_lam> <Arabic_jeem> <Arabic_zain> <Arabic_hamza> <space>                                   : "࢘"    # الجزء‎ (Al-ǧuzʾ)
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_alef> <Arabic_lam> <Arabic_ra> <Arabic_beh> <Arabic_ain> <space>                                        : "ࣔ"    # الربع‎ (Ar-rubʿ)
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_alef> <Arabic_lam> <Arabic_seen> <Arabic_jeem> <Arabic_dal> <Arabic_tehmarbuta> <space>                 : "ࣛ"    # السجدة‎ (As-saǧdah)
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_alef> <Arabic_lam> <Arabic_noon> <Arabic_sad> <Arabic_feh> <space>                                      : "ࣜ"    # النصف‎ (An-niṣf)
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_alef> <Arabic_lam> <Farsi_yeh> <space>                                                                  : "ؖ"
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_teh> <Arabic_khah> <Arabic_lam> <Arabic_sad> <space>                                                    : "ؔ"    # تخلص‎ (Taḫalluṣ)
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_seen> <Arabic_kaf> <Arabic_teh> <Arabic_tehmarbuta> <space>                                             : "ࣝ"    # سكتة‎ (Saktah)
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_sad> <Arabic_lam> <Arabic_alefmaksura> <space>                                                          : "ۖ"
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_qaf> <Arabic_feh> <space>                                                                               : "ࣞ"    # قف‎ (Qif)
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_qaf> <Arabic_lam> <Arabic_alefmaksura> <space>                                                          : "ۗ"
+<Multi_key> <plus> <dead_circumflex> <dead_circumflex> <Arabic_kaf> <Arabic_beh> <Arabic_ra> <space>                                                                    : "𐻸"   # كبّر‎ (Kabbir)
+<Multi_key> <plus> <dead_circumflex> <dead_circumflex> <Arabic_kaf> <Arabic_beh> <Arabic_shadda> <Arabic_ra> <space>                                                    : "𐻸"   # كبّر‎ (Kabbir)
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_lam> <Arabic_alefmaksura> <space>                                                                       : "ۙ"
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_noon> <Arabic_fatha> <space>                                                                            : "𐻳"
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_noon> <Arabic_kasra> <space>                                                                            : "ࣘ"
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_noon> <Arabic_damma> <space>                                                                            : "𐻵"
+<Multi_key> <minus> <dead_circumflex> <dead_circumflex> <Arabic_waw> <Arabic_qaf> <Arabic_feh> <Arabic_tehmarbuta> <space>                                              : "ࣟ"    # وقفة‎ (Waqfah)
+
+
+# Skorpian Overscript Circumflex (Islamic Honorifics)
+<Multi_key> <plus> <dead_circumflex> <dead_circumflex> <Arabic_alef> <Arabic_ain> <Arabic_seen> <space>             : "ؑ"    # عليه السلام‎ (ʿAlayhi s-salām)
+<Multi_key> <plus> <dead_circumflex> <dead_circumflex> <Arabic_ra> <Arabic_alef> <Arabic_lam> <Arabic_ain> <space>  : "ؓ"    # رضي الله عنه‎ (Raḍī-llāhu ʿanh)
+<Multi_key> <plus> <dead_circumflex> <dead_circumflex> <Arabic_ra> <Arabic_lam> <Arabic_ain> <space>                : "ؒ"    # رحمة الله عليه‎ (Raḥmatu-llāhi ʿalayh)
+<Multi_key> <plus> <dead_circumflex> <dead_circumflex> <Arabic_sad> <Arabic_alef> <Arabic_ain> <Arabic_waw> <space> : "ؐ"    # صلى الله عليه وسلم‎ (Ṣallā-llāhu ʿalayhi wa-sallam)
+
+
+# Skorpian Superscript Circumflex (Arabic Letters)
+<Multi_key> <dead_circumflex> <Arabic_hamza>    : "ٴ"   # High Hamza
+
+##################
+# [END OF RULES] #
+##################

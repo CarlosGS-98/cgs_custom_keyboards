@@ -13,16 +13,23 @@
 <Multi_key> <dead_caron> <dead_caron> <Arabic_alef>                 : "ٖ"
 <Multi_key> <dead_caron> <dead_caron> <Arabic_seen>                 : "ۣ"
 <Multi_key> <dead_caron> <dead_caron> <Arabic_meem>                 : "ۭ"
+<Multi_key> <dead_caron> <dead_caron> <Arabic_noon>                 : "𐻻"
 <Multi_key> <dead_caron> <dead_caron> <Arabic_waw>                  : "࣓"
 <Multi_key> <dead_caron> <dead_caron> <Arabic_hamza>                : "ٕ"
 <Multi_key> <dead_caron> <dead_caron> <dead_tilde> <Arabic_hamza>   : "ٟ"
 
 
-# Skorpian Underscript Caron (Arabic Words)
+# Skorpian Underscript Caron (Arabic Words & Signs)
 <Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_alef> <Arabic_sheen> <Arabic_meem> <Arabic_alef> <Arabic_meem> <space>        : "࢙"    # إشمام‎ (ʾIšmām)
 <Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_alef> <Arabic_meem> <Arabic_alef> <Arabic_lam> <Arabic_tehmarbutah> <space>   : "࢚"    # إمالة‎ (ʾImālah)
 <Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_teh> <Arabic_seen> <Arabic_ha> <Arabic_yeh> <Arabic_lam> <space>              : "࢛"    # تسهيل‎ (Tashīl)
-<Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_noon> <Arabic_kasra> <space>                                                  : "ࣙ"    # Nun + Kasrah
+<Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_seen> <Arabic_kaf> <Arabic_teh> <Arabic_tehmarbuta> <space>                   : "𐻽"    # سكتة‎ (Saktah)
+<Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_qaf> <Arabic_sad> <Arabic_ra> <space>                                         : "𐻾"    # قصر‎ (Qaṣr)
+<Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_meem> <Arabic_dal> <space>                                                    : "𐻿"    # مدّ‎ (Madda)
+<Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_meem> <Arabic_dal> <Arabic_shadda> <space>                                    : "𐻿"    # مدّ‎ (Madda)
+<Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_noon> <Arabic_fatha> <space>                                                  : "𐻴"
+<Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_noon> <Arabic_kasra> <space>                                                  : "ࣙ"
+<Multi_key> <minus> <dead_caron> <dead_caron> <Arabic_noon> <Arabic_damma> <space>                                                  : "𐻶"
 
 
 # Skorpian Subscript Caron (Arabic Letters)
