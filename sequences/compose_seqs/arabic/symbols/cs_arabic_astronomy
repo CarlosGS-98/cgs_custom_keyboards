@@ -1,0 +1,319 @@
+# Arabic Abjad | Astronomical + Astrological Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing astronomical symbols
+# > that can be input with Arabic characters
+# > by using the "Miscellaneous Symbols" dead key (<U232C>)
+# > in conjunction with the Compose Key (<Multi_key>).
+#
+# [Main source]: https://en.wikipedia.org/wiki/Astronomical_symbols
+#
+
+# Astronomical + Astrological Symbols (Asteroids & Dwarf Planets)
+#
+# [NOTE]: All symbols listed here are enclosed inside curly brackets.
+#
+
+<Multi_key> <U232C> <braceleft> <Arabic_1> <braceright>                                                                                                                                             : "⚳"   # Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_2> <braceright>                                                                                                                                             : "⚴"   # Pallas
+<Multi_key> <U232C> <braceleft> <Arabic_3> <braceright>                                                                                                                                             : "⚵"   # Juno
+<Multi_key> <U232C> <braceleft> <Arabic_4> <minus> <braceright>                                                                                                                                     : "🝷"   # Vesta
+<Multi_key> <U232C> <braceleft> <Arabic_4> <plus> <braceright>                                                                                                                                      : "⚶"   # Vesta
+<Multi_key> <U232C> <braceleft> <Arabic_5> <minus> <braceright>                                                                                                                                     : "⚖"   # Astraea
+<Multi_key> <U232C> <braceleft> <Arabic_5> <plus> <braceright>                                                                                                                                      : "🝸"   # Astraea
+<Multi_key> <U232C> <braceleft> <Arabic_6> <braceright>                                                                                                                                             : "𜻀"   # Hebe
+<Multi_key> <U232C> <braceleft> <Arabic_7> <braceright>                                                                                                                                             : "𜻁"   # Iris
+<Multi_key> <U232C> <braceleft> <Arabic_8> <braceright>                                                                                                                                             : "𜻂"   # Flora
+<Multi_key> <U232C> <braceleft> <Arabic_9> <braceright>                                                                                                                                             : "𜻃"   # Metis
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_0> <braceright>                                                                                                                                  : "🝹"   # Hygiea
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_0> <braceright>                                                                                                                                  : "⚕"   # Hygiea (Rod of Aesculapius)
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_1> <braceright>                                                                                                                                  : "𜻄"   # Parthenope
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_1> <braceright>                                                                                                                                  : "🝺"   # Parthenope
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_2> <braceright>                                                                                                                                  : "𜻅"   # Victoria
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_3> <braceright>                                                                                                                                  : "𜻆"   # Egeria
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_4> <braceright>                                                                                                                                  : "𜻇"   # Irene
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_5> <braceright>                                                                                                                                  : "𜻈"   # Eunomia
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_6> <braceright>                                                                                                                                  : "𜻉"   # Psyche
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_7> <braceright>                                                                                                                                  : "𜻊"   # Thetis
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_8> <braceright>                                                                                                                                  : "𜻋"   # Melpomene
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_9> <braceright>                                                                                                                                  : "𜻌"   # Fortuna
+<Multi_key> <U232C> <braceleft> <Arabic_2> <Arabic_6> <braceright>                                                                                                                                  : "𜻍"   # Proserpina
+<Multi_key> <U232C> <braceleft> <Arabic_2> <Arabic_8> <braceright>                                                                                                                                  : "𜻎"   # Belona
+<Multi_key> <U232C> <braceleft> <Arabic_2> <Arabic_9> <braceright>                                                                                                                                  : "𜻏"   # Amphitrite
+<Multi_key> <U232C> <braceleft> <Arabic_3> <Arabic_5> <braceright>                                                                                                                                  : "𜻐"   # Leukothea
+<Multi_key> <U232C> <braceleft> <Arabic_3> <Arabic_7> <braceright>                                                                                                                                  : "✝"   # Fides (Latin Cross)
+<Multi_key> <U232C> <braceleft> <Arabic_5> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <braceright>                                                                                                 : "🝾"   # Quaoar
+<Multi_key> <U232C> <braceleft> <Arabic_9> <Arabic_0> <Arabic_3> <Arabic_7> <Arabic_7> <braceright>                                                                                                 : "⯲"   # Sedna
+<Multi_key> <U232C> <braceleft> <Arabic_9> <Arabic_0> <Arabic_4> <Arabic_8> <Arabic_2> <braceright>                                                                                                 : "🝿"   # Orcus
+# <Multi_key> <U232C> <braceleft> <Arabic_9> <Arabic_9> <Arabic_9> <Arabic_4> <Arabic_2> <braceright>                                                                                                 : "¿?"   # Apophis
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_3> <Arabic_4> <Arabic_3> <Arabic_4> <Arabic_0> <minus> <braceright>                                                                              : "⯓"   # Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_3> <Arabic_4> <Arabic_3> <Arabic_4> <Arabic_0> <plus> <braceright>                                                                               : "♇"   # Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_3> <Arabic_6> <Arabic_1> <Arabic_0> <Arabic_8> <braceright>                                                                                      : "🝻"   # Haumea
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_3> <Arabic_6> <Arabic_1> <Arabic_9> <Arabic_9> <braceright>                                                                                      : "⯰"   # Eris
+<Multi_key> <U232C> <braceleft> <Arabic_1> <Arabic_3> <Arabic_6> <Arabic_4> <Arabic_7> <Arabic_2> <braceright>                                                                                      : "🝼"   # Makemake
+<Multi_key> <U232C> <braceleft> <Arabic_2> <Arabic_2> <Arabic_5> <Arabic_0> <Arabic_8> <Arabic_8> <braceright>                                                                                      : "🝽"   # Gonggong
+# <Multi_key> <U232C> <braceleft> <Arabic_maddaonalef> <Arabic_peh> <Arabic_waw> <Arabic_feh> <Arabic_yeh> <Arabic_seen> <braceright>                                                                 : "¿?"   # MPC: 99942 Apophis
+# <Multi_key> <U232C> <braceleft> <dead_tilde> <Arabic_alef> <Arabic_peh> <Arabic_waw> <Arabic_feh> <Arabic_yeh> <Arabic_seen> <braceright>                                                           : "¿?"   # MPC: 99942 Apophis
+# <Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_peh> <Arabic_waw> <Arabic_feh> <Arabic_seen> <braceright>                                                                                     : "¿?"   # MPC: 99942 Apophis
+<Multi_key> <U232C> <braceleft> <Arabic_maddaonalef> <Arabic_seen> <Arabic_teh> <Arabic_ra> <Arabic_yeh> <Arabic_alef> <braceright>                                                                 : "🝸"   # MPC: 5 Astraea
+<Multi_key> <U232C> <braceleft> <dead_tilde> <Arabic_alef> <Arabic_seen> <Arabic_teh> <Arabic_ra> <Arabic_yeh> <Arabic_alef> <braceright>                                                           : "🝸"   # MPC: 5 Astraea
+<Multi_key> <U232C> <braceleft> <Arabic_maddaonalef> <Arabic_meem> <Arabic_feh> <Arabic_yeh> <Arabic_teh> <Arabic_ra> <Arabic_yeh> <Arabic_teh> <braceright>                                        : "𜻏"   # MPC: 29 Amphitrite
+<Multi_key> <U232C> <braceleft> <dead_tilde> <Arabic_alef> <Arabic_meem> <Arabic_feh> <Arabic_yeh> <Arabic_teh> <Arabic_ra> <Arabic_yeh> <Arabic_teh> <braceright>                                  : "𜻏"   # MPC: 29 Amphitrite
+<Multi_key> <U232C> <braceleft> <Arabic_maddaonalef> <Farsi_yeh> <Arabic_ra> <Farsi_yeh> <Arabic_seen> <braceright>                                                                                 : "𜻁"   # MPC: 7 Iris
+<Multi_key> <U232C> <braceleft> <dead_tilde> <Arabic_alef> <Farsi_yeh> <Arabic_ra> <Farsi_yeh> <Arabic_seen> <braceright>                                                                           : "𜻁"   # MPC: 7 Iris
+<Multi_key> <U232C> <braceleft> <Arabic_maddaonalef> <Arabic_hamzaonyeh> <Arabic_ra> <Arabic_seen> <braceright>                                                                                     : "𜻁"   # MPC: 7 Iris
+<Multi_key> <U232C> <braceleft> <dead_tilde> <Arabic_alef> <dead_hamza> <dead_circumflex> <Arabic_yeh> <Arabic_ra> <Arabic_Seen> <braceright>                                                       : "𜻁"   # MPC: 7 Iris
+<Multi_key> <U232C> <braceleft> <dead_tilde> <Arabic_alef> <U1DCF> <Arabic_hamza> <Arabic_yeh> <Arabic_ra> <Arabic_Seen> <braceright>                                                               : "𜻁"   # MPC: 7 Iris
+<Multi_key> <U232C> <braceleft> <Arabic_maddaonalef> <Arabic_hamzaonyeh> <Arabic_ra> <Farsi_yeh> <Arabic_noon> <braceright>                                                                         : "𜻇"   # MPC: 14 Irene
+<Multi_key> <U232C> <braceleft> <dead_tilde> <Arabic_alef> <dead_hamza> <dead_circumflex> <Arabic_yeh> <Arabic_ra> <Farsi_yeh> <Arabic_noon> <braceright>                                           : "𜻇"   # MPC: 14 Irene
+<Multi_key> <U232C> <braceleft> <dead_tilde> <Arabic_alef> <U1DCF> <Arabic_hamza> <Arabic_yeh> <Arabic_ra> <Farsi_yeh> <Arabic_noon> <braceright>                                                   : "𜻇"   # MPC: 14 Irene
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_ra> <Farsi_yeh> <Arabic_seen> <braceright>                                                                                                    : "⯰"   # MPC: 136199 Eris
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_ra> <Arabic_keheh> <Arabic_waw> <Arabic_seen> <braceright>                                                                                    : "🝿"   # MPC: 90482 Orcus
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_seen> <Arabic_tteh> <Arabic_ra> <Arabic_yeh> <Arabic_alef> <braceright>                                                                       : "🝸"   # MPC: 5 Astraea
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_seen> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_ra> <Arabic_yeh> <Arabic_alef> <braceright>                                                   : "🝸"   # MPC: 5 Astraea
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_gaf> <Arabic_ra> <Farsi_yeh> <Arabic_alef> <braceright>                                                                                       : "𜻆"   # MPC: 13 Egeria
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_meem> <Arabic_feh> <Arabic_tteh> <Arabic_ra> <Arabic_yeh> <Arabic_tteh> <braceright>                                                          : "𜻏"   # MPC: 29 Amphitrite
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_meem> <Arabic_feh> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_ra> <Arabic_yeh> <U1DCF> <Arabic_teh> <Arabic_tah> <braceright>                  : "𜻏"   # MPC: 29 Amphitrite
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_waw> <Arabic_ra> <Arabic_kaf> <Arabic_waw> <Arabic_seen> <braceright>                                                                         : "🝿"   # MPC: 90482 Orcus
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_waw> <Arabic_ra> <Arabic_keheh> <Arabic_seen> <braceright>                                                                                    : "🝿"   # MPC: 90482 Orcus
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_yeh> <Arabic_ra> <Arabic_seen> <braceright>                                                                                                   : "𜻁"   # MPC: 7 Iris
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_yeh> <Arabic_ra> <Arabic_yeh> <Arabic_noon> <Arabic_ha> <braceright>                                                                          : "𜻇"   # MPC: 14 Irene
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_yeh> <Arabic_noon> <Arabic_waw> <Arabic_meem> <Arabic_yeh> <Arabic_alef> <braceright>                                                         : "𜻈"   # MPC: 15 Eunomia
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Farsi_yeh> <Arabic_ra> <Arabic_seen> <braceright>                                                                                                    : "⯰"   # MPC: 136199 Eris
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Farsi_yeh> <Arabic_ra> <Arabic_noon> <Arabic_ha> <braceright>                                                                                        : "𜻇"   # MPC: 14 Irene
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Farsi_yeh> <Arabic_gaf> <Arabic_ra> <Farsi_yeh> <Arabic_alef> <braceright>                                                                           : "𜻆"   # MPC: 13 Egeria
+<Multi_key> <U232C> <braceleft> <Arabic_beh> <Arabic_alef> <Arabic_ra> <Arabic_theh> <Arabic_yeh> <Arabic_noon> <Arabic_waw> <Arabic_beh> <Arabic_alefmaksura> <braceright>                         : "𜻄"   # MPC: 11 Parthenope
+<Multi_key> <U232C> <braceleft> <Arabic_beh> <Arabic_alef> <Arabic_ra> <Arabic_theh> <Arabic_yeh> <Arabic_noon> <Arabic_waw> <Arabic_beh> <Arabic_yeh> <braceright>                                 : "𜻄"   # MPC: 11 Parthenope
+<Multi_key> <U232C> <braceleft> <Arabic_beh> <Arabic_alef> <Arabic_lam> <Arabic_alef> <Arabic_seen> <braceright>                                                                                    : "⚴"   # MPC: 2 Pallas
+<Multi_key> <U232C> <braceleft> <Arabic_beh> <Arabic_alef> <Arabic_lam> <Arabic_lam> <Arabic_alef> <Arabic_seen> <braceright>                                                                       : "⚴"   # MPC: 2 Pallas
+<Multi_key> <U232C> <braceleft> <Arabic_beh> <Arabic_ra> <Arabic_waw> <Arabic_seen> <Arabic_ra> <Arabic_beh> <Arabic_yeh> <Arabic_noon> <Arabic_alef> <braceright>                                  : "𜻍"   # MPC: 26 Proserpina
+<Multi_key> <U232C> <braceleft> <Arabic_beh> <Arabic_lam> <Arabic_waw> <Arabic_teh> <Arabic_waw> <braceright>                                                                                       : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_beh> <Arabic_lam> <Arabic_waw> <Arabic_teh> <Arabic_waw> <braceright>                                                                          : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_beh> <Arabic_lam> <Arabic_waw> <Arabic_noon> <Arabic_alef> <braceright>                                                                                     : "𜻎"   # MPC: 28 Belona
+<Multi_key> <U232C> <braceleft> <Arabic_beh> <Arabic_yeh> <Arabic_lam> <Arabic_waw> <Arabic_noon> <Arabic_alef> <braceright>                                                                        : "𜻎"   # MPC: 28 Belona
+<Multi_key> <U232C> <braceleft> <Arabic_beh> <Farsi_yeh> <Arabic_lam> <Arabic_waw> <Arabic_noon> <Arabic_alef> <braceright>                                                                         : "𜻎"   # MPC: 28 Belona
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_alef> <Arabic_ra> <Arabic_teh> <Arabic_noon> <Arabic_waw> <Arabic_peh> <braceright>                                                            : "𜻄"   # MPC: 11 Parthenope
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_alef> <Arabic_ra> <Arabic_tteh> <Arabic_heh_doachashmee> <Farsi_yeh> <Arabic_noon> <Arabic_waw> <Arabic_peh> <braceright>                      : "𜻄"   # MPC: 11 Parthenope
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_alef> <Arabic_ra> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_heh_doachashmee> <Farsi_yeh> <Arabic_noon> <Arabic_waw> <Arabic_peh> <braceright>  : "𜻄"   # MPC: 11 Parthenope
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_alef> <Arabic_lam> <Arabic_alef> <Arabic_seen> <braceright>                                                                                    : "⚴"   # MPC: 2 Pallas
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_alef> <U06B5> <Arabic_alef> <Arabic_seen> <braceright>                                                                                         : "⚴"   # MPC: 2 Pallas
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_alef> <dead_caron> <Arabic_lam> <Arabic_alef> <Arabic_seen> <braceright>                                                                       : "⚴"   # MPC: 2 Pallas
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_ra> <Arabic_waw> <Arabic_seen> <Arabic_ra> <Arabic_peh> <Farsi_yeh> <Arabic_noon> <Arabic_alef> <braceright>                                   : "𜻍"   # MPC: 26 Proserpina
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_alef> <Arabic_seen> <braceright>                                                                                                  : "⚴"   # MPC: 2 Pallas
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_qaf> <Arabic_teh> <Arabic_hamzaonwaw> <Arabic_noon> <braceright>                                                                  : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_qaf> <Arabic_teh> <dead_hamza> <dead_circumflex> <Arabic_waw> <Arabic_noon> <braceright>                                          : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_qaf> <Arabic_teh> <U1DCF> <Arabic_hamza> <Arabic_waw> <Arabic_noon> <braceright>                                                  : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_qaf> <Arabic_teh> <Arabic_hamzaonwaw> <Arabic_noon> <braceright>                                                     : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_qaf> <Arabic_teh> <dead_hamza> <dead_circumflex> <Arabic_waw> <Arabic_noon> <braceright>                             : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_qaf> <Arabic_teh> <U1DCF> <Arabic_hamza> <Arabic_waw> <Arabic_noon> <braceright>                                     : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_teh> <Arabic_waw> <braceright>                                                                                       : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_damma> <Arabic_waw> <Arabic_noon> <braceright>                                                                       : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <U067D> <Arabic_waw> <Arabic_noon> <braceright>                                                                              : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <dead_abovedot> <dead_diaeresis> <U066E> <Arabic_waw> <Arabic_noon> <braceright>                                             : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <UFBB6> <minus> <U066E> <Arabic_waw> <Arabic_noon> <braceright>                                                              : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_tteh> <Arabic_waw> <braceright>                                                                                      : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_waw> <braceright>                                                                  : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_teh> <Arabic_waw> <braceright>                                                                          : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_damma> <Arabic_waw> <Arabic_noon> <braceright>                                                          : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <U067D> <Arabic_waw> <Arabic_noon> <braceright>                                                                 : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <dead_abovedot> <dead_diaeresis> <U066E> <Arabic_waw> <Arabic_noon> <braceright>                                : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <UFBB6> <minus> <U066E> <Arabic_waw> <Arabic_noon> <braceright>                                                 : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_tteh> <Arabic_waw> <braceright>                                                                         : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_waw> <braceright>                                                     : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_waw> <Arabic_teh> <U06C6> <braceright>                                                                               : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_waw> <Arabic_teh> <dead_caron> <Arabic_waw> <braceright>                                                             : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <U0657> <Arabic_tteh> <Arabic_waw> <braceright>                                                                              : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <U0657> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_waw> <braceright>                                                          : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_tah> <Arabic_waw> <braceright>                                                                                       : "⯓"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_waw> <Arabic_teh> <U06C6> <braceright>                                                                  : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_waw> <Arabic_teh> <dead_caron> <Arabic_waw> <braceright>                                                : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <U0657> <Arabic_tteh> <Arabic_waw> <braceright>                                                                 : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <U0657> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_waw> <braceright>                                             : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_peh> <Arabic_lam> <Arabic_waw> <Arabic_tah> <Arabic_waw> <braceright>                                                                          : "♇"   # MPC: 134340 Pluto
+<Multi_key> <U232C> <braceleft> <Arabic_teh> <Arabic_heh_doachashmee> <Farsi_yeh> <Arabic_tteh> <Arabic_seen> <braceright>                                                                          : "𜻊"   # MPC: 17 Thetis
+<Multi_key> <U232C> <braceleft> <Arabic_teh> <Arabic_heh_doachashmee> <Farsi_yeh> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_seen> <braceright>                                                      : "𜻊"   # MPC: 17 Thetis
+<Multi_key> <U232C> <braceleft> <Arabic_theh> <Arabic_teh> <Farsi_yeh> <Arabic_seen> <braceright>                                                                                                   : "𜻊"   # MPC: 17 Thetis
+<Multi_key> <U232C> <braceleft> <Arabic_theh> <Arabic_yeh> <Arabic_teh> <Arabic_yeh> <Arabic_seen> <braceright>                                                                                     : "𜻊"   # MPC: 17 Thetis
+<Multi_key> <U232C> <braceleft> <Arabic_jeem> <Arabic_waw> <Arabic_noon> <Arabic_waw> <braceright>                                                                                                  : "⚵"   # MPC: 3 Juno
+<Multi_key> <U232C> <braceleft> <Arabic_jeem> <U06C6> <Arabic_noon> <Arabic_waw> <braceright>                                                                                                       : "⚵"   # MPC: 3 Juno
+<Multi_key> <U232C> <braceleft> <Arabic_jeem> <dead_caron> <Arabic_waw> <Arabic_noon> <Arabic_waw> <braceright>                                                                                     : "⚵"   # MPC: 3 Juno
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_alef> <Arabic_yeh> <Arabic_kaf> <Arabic_alefmaksura> <braceright>                                                                             : "𜻉"   # MPC: 16 Psyche
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_alef> <Arabic_yeh> <Arabic_kaf> <Arabic_yeh> <braceright>                                                                                     : "𜻉"   # MPC: 16 Psyche
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_alef> <Arabic_hamzaonyeh> <Farsi_yeh> <Arabic_keheh> <Farsi_yeh> <braceright>                                                                 : "𜻉"   # MPC: 16 Psyche
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_alef> <dead_hamza> <dead_circumflex> <Arabic_yeh> <Farsi_yeh> <Arabic_keheh> <Farsi_yeh> <braceright>                                         : "𜻉"   # MPC: 16 Psyche
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_alef> <U1DCF> <Arabic_hamza> <Arabic_yeh> <Farsi_yeh> <Arabic_keheh> <Farsi_yeh> <braceright>                                                 : "𜻉"   # MPC: 16 Psyche
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_dal> <Arabic_noon> <Arabic_alef> <braceright>                                                                                                 : "⯲"   # MPC: 90377 Sedna
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_ra> <Arabic_seen> <braceright>                                                                                                                : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <U06D2> <Arabic_ra> <U06D2> <Arabic_ra> <Arabic_alef> <braceright>                                                                                    : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <dead_belowdot> <Arabic_2> <Arabic_yeh> <Arabic_ra> <dead_belowdot> <Arabic_2> <Arabic_yeh> <Arabic_ra> <Arabic_alef> <braceright>                    : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <dead_belowdiaeresis> <bar> <Arabic_yeh> <Arabic_ra> <dead_belowdiaeresis> <bar> <Arabic_yeh> <Arabic_ra> <Arabic_alef> <braceright>                  : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_yeh> <U068A> <Arabic_noon> <Arabic_alef> <braceright>                                                                                         : "⯲"   # MPC: 90377 Sedna
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_yeh> <dead_belowdot> <Arabic_dal> <Arabic_noon> <Arabic_alef> <braceright>                                                                    : "⯲"   # MPC: 90377 Sedna
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_yeh> <Arabic_ra> <Arabic_yeh> <Arabic_zain> <braceright>                                                                                      : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_yeh> <Arabic_ra> <Arabic_yeh> <Arabic_seen> <braceright>                                                                                      : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Farsi_yeh> <Arabic_tteh> <Arabic_noon> <Arabic_alef> <braceright>                                                                                    : "⯲"   # MPC: 90377 Sedna
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Farsi_yeh> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_noon> <Arabic_alef> <braceright>                                                                : "⯲"   # MPC: 90377 Sedna
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Farsi_yeh> <Arabic_ra> <Arabic_seen> <braceright>                                                                                                    : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Farsi_yeh> <Arabic_ra> <Farsi_yeh> <Arabic_seen> <braceright>                                                                                        : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <U06CE> <Arabic_ra> <Farsi_yeh> <Arabic_seen> <braceright>                                                                                            : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <dead_caron> <Arabic_yeh> <Arabic_ra> <Farsi_yeh> <Arabic_seen> <braceright>                                                                          : "⚳"   # MPC: 1 Ceres
+<Multi_key> <U232C> <braceleft> <Arabic_ghain> <Arabic_waw> <Arabic_noon> <Arabic_ghain> <Arabic_waw> <Arabic_noon> <braceright>                                                                    : "🝽"   # MPC: 225088 Gonggong
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_alef> <Arabic_hamzaonyeh> <Farsi_yeh> <Arabic_tteh> <Arabic_seen> <braceright>                                                                 : "✝"   # MPC: 37 Fides (Latin Cross)
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_alef> <dead_hamza> <dead_circumflex> <Arabic_yeh> <Farsi_yeh> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_seen> <braceright>                     : "✝"   # MPC: 37 Fides (Latin Cross)
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_alef> <U1DCF> <Arabic_hamza> <Arabic_yeh> <Farsi_yeh> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_seen> <braceright>                             : "✝"   # MPC: 37 Fides (Latin Cross)
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_waw> <Arabic_ra> <Arabic_teh> <Arabic_waw> <Arabic_noon> <Arabic_alef> <braceright>                                                            : "𜻌"   # MPC: 19 Fortuna
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_waw> <Arabic_ra> <Arabic_tteh> <Arabic_waw> <Arabic_noon> <Arabic_alef> <braceright>                                                           : "𜻌"   # MPC: 19 Fortuna
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_waw> <Arabic_ra> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_waw> <Arabic_noon> <Arabic_alef> <braceright>                                       : "𜻌"   # MPC: 19 Fortuna
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_kaf> <Arabic_teh> <Arabic_waw> <Arabic_ra> <Arabic_yeh> <Arabic_alef> <braceright>                                                             : "𜻅"   # MPC: 12 Victoria
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_lam> <Arabic_waw> <Arabic_ra> <Arabic_alef> <braceright>                                                                                       : "𜻂"   # MPC: 8 Flora
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_yeh> <Arabic_dal> <Arabic_seen> <braceright>                                                                                                   : "✝"   # MPC: 37 Fides (Latin Cross)
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Arabic_yeh> <Arabic_seen> <Arabic_teh> <Arabic_alef> <braceright>                                                                                     : "🝷"   # MPC: 4 Vesta
+<Multi_key> <U232C> <braceleft> <Arabic_feh> <Farsi_yeh> <Arabic_dal> <Arabic_seen> <braceright>                                                                                                    : "✝"   # MPC: 37 Fides (Latin Cross)
+<Multi_key> <U232C> <braceleft> <Arabic_veh> <U06CE> <Arabic_seen> <Arabic_teh> <Arabic_alef> <braceright>                                                                                          : "🝷"   # MPC: 4 Vesta
+<Multi_key> <U232C> <braceleft> <Arabic_veh> <dead_caron> <Arabic_yeh> <Arabic_seen> <Arabic_teh> <Arabic_alef> <braceright>                                                                        : "🝷"   # MPC: 4 Vesta
+<Multi_key> <U232C> <braceleft> <Arabic_qaf> <Arabic_waw> <Arabic_noon> <Arabic_qaf> <Arabic_waw> <Arabic_noon> <Arabic_qaf> <braceright>                                                           : "🝽"   # MPC: 225088 Gonggong
+<Multi_key> <U232C> <braceleft> <Arabic_kaf> <Arabic_waw> <Arabic_alef> <Arabic_waw> <Arabic_ra> <braceright>                                                                                       : "🝾"   # MPC: 50000 Quaoar
+<Multi_key> <U232C> <braceleft> <Arabic_kaf> <Arabic_waw> <Arabic_hamzaonwaw> <Arabic_waw> <Arabic_ra> <braceright>                                                                                 : "🝾"   # MPC: 50000 Quaoar
+<Multi_key> <U232C> <braceleft> <Arabic_kaf> <Arabic_waw> <dead_hamza> <dead_circumflex> <Arabic_waw> <Arabic_waw> <Arabic_ra> <braceright>                                                         : "🝾"   # MPC: 50000 Quaoar
+<Multi_key> <U232C> <braceleft> <Arabic_kaf> <Arabic_waw> <U1DCF> <Arabic_hamza> <Arabic_waw> <Arabic_waw> <Arabic_ra> <braceright>                                                                 : "🝾"   # MPC: 50000 Quaoar
+<Multi_key> <U232C> <braceleft> <Arabic_keheh> <Arabic_waw> <Arabic_alef> <Arabic_waw> <Arabic_alef> <Arabic_ra> <braceright>                                                                       : "🝾"   # MPC: 50000 Quaoar
+<Multi_key> <U232C> <braceleft> <Arabic_gaf> <Arabic_waw> <Arabic_noon> <Arabic_gaf> <Arabic_waw> <Arabic_noon> <Arabic_gaf> <braceright>                                                           : "🝽"   # MPC: 225088 Gonggong
+<Multi_key> <U232C> <braceleft> <Arabic_gaf> <Arabic_waw> <Arabic_noon_ghunna> <Arabic_gaf> <Arabic_waw> <Arabic_noon_ghunna> <braceright>                                                          : "🝽"   # MPC: 225088 Gonggong
+<Multi_key> <U232C> <braceleft> <Arabic_lam> <Arabic_yeh> <Arabic_waw> <Arabic_kaf> <Arabic_waw> <Arabic_theh> <Arabic_yeh> <Arabic_alef> <braceright>                                              : "𜻐"   # MPC: 35 Leukothea
+<Multi_key> <U232C> <braceleft> <Arabic_lam> <Farsi_yeh> <Arabic_waw> <Arabic_keheh> <Arabic_waw> <Arabic_teh> <Arabic_heh_doachashmee> <Farsi_yeh> <Arabic_alef> <braceright>                        : "𜻐"   # MPC: 35 Leukothea
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_alef> <Arabic_kaf> <Arabic_heh> <Arabic_meem> <Arabic_alef> <Arabic_kaf> <Arabic_heh> <braceright>                                            : "🝼"   # MPC: 136472 Makemake
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_alef> <Arabic_kaf> <Arabic_yeh> <Arabic_meem> <Arabic_alef> <Arabic_kaf> <Arabic_yeh> <braceright>                                            : "🝼"   # MPC: 136472 Makemake
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_alef> <Arabic_kaf> <U06CE> <Arabic_meem> <Arabic_alef> <Arabic_kaf> <U06CE> <braceright>                                                      : "🝼"   # MPC: 136472 Makemake
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_alef> <Arabic_kaf> <dead_caron> <Arabic_yeh> <Arabic_meem> <Arabic_alef> <Arabic_kaf> <dead_caron> <Arabic_yeh> <braceright>                  : "🝼"   # MPC: 136472 Makemake
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_alef> <Arabic_keheh> <Farsi_yeh> <Arabic_meem> <Arabic_alef> <Arabic_keheh> <Farsi_yeh> <braceright>                                              : "🝼"   # MPC: 136472 Makemake
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_teh> <Farsi_yeh> <Arabic_seen> <braceright>                                                                                                   : "𜻃"   # MPC: 9 Metis
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_lam> <Arabic_peh> <Arabic_waw> <Arabic_meem> <Arabic_noon> <braceright>                                                                       : "𜻋"   # MPC: 18 Melpomene
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_lam> <Arabic_peh> <Arabic_waw> <Arabic_meem> <Farsi_yeh> <Arabic_noon> <braceright>                                                           : "𜻋"   # MPC: 18 Melpomene
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_yeh> <Arabic_teh> <Arabic_yeh> <Arabic_seen> <braceright>                                                                                     : "𜻃"   # MPC: 9 Metis
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_yeh> <Arabic_lam> <Arabic_beh> <Arabic_waw> <Arabic_meem> <Arabic_yeh> <Arabic_noon> <Arabic_yeh> <braceright>                                : "𜻋"   # MPC: 18 Melpomene
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Farsi_yeh> <Arabic_tteh> <Arabic_seen> <braceright>                                                                                                  : "𜻃"   # MPC: 9 Metis
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Farsi_yeh> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_seen> <braceright>                                                                              : "𜻃"   # MPC: 9 Metis
+<Multi_key> <U232C> <braceleft> <Arabic_ha> <Arabic_alef> <Arabic_waw> <Arabic_meem> <Arabic_yeh> <Arabic_alef> <braceright>                                                                        : "🝻"   # MPC: 136108 Haumea
+<Multi_key> <U232C> <braceleft> <Arabic_ha> <Arabic_alef> <Farsi_yeh> <Arabic_jeem> <Farsi_yeh> <Arabic_alef> <braceright>                                                                          : "🝹"   # MPC: 10 Hygiea
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_ha> <Arabic_alef> <Farsi_yeh> <Arabic_jeem> <Farsi_yeh> <Arabic_alef> <braceright>                                                             : "⚕"   # MPC: 10 Hygiea (Rod of Aesculapius)
+<Multi_key> <U232C> <braceleft> <Arabic_ha> <Arabic_alef> <Farsi_yeh> <Arabic_gaf> <Farsi_yeh> <Arabic_alef> <braceright>                                                                           : "🝹"   # MPC: 10 Hygiea
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_ha> <Arabic_alef> <Farsi_yeh> <Arabic_gaf> <Farsi_yeh> <Arabic_alef> <braceright>                                                              : "⚕"   # MPC: 10 Hygiea (Rod of Aesculapius)
+<Multi_key> <U232C> <braceleft> <Arabic_ha> <Arabic_beh> <Arabic_ha> <braceright>                                                                                                                   : "𜻀"   # MPC: 6 Hebe
+<Multi_key> <U232C> <braceleft> <Arabic_ha> <Arabic_waw> <Arabic_meem> <Arabic__yeh> <Arabic_alef> <braceright>                                                                                     : "🝻"   # MPC: 136108 Haumea
+<Multi_key> <U232C> <braceleft> <Arabic_ha> <Arabic_yeh> <Arabic_beh> <Arabic_yeh> <braceright>                                                                                                     : "𜻀"   # MPC: 6 Hebe
+<Multi_key> <U232C> <braceleft> <Arabic_ha> <Arabic_yeh> <Arabic_jeem> <Arabic_yeh> <Arabic_alef> <braceright>                                                                                      : "🝹"   # MPC: 10 Hygiea
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_ha> <Arabic_yeh> <Arabic_jeem> <Arabic_yeh> <Arabic_alef> <braceright>                                                                         : "⚕"   # MPC: 10 Hygiea (Rod of Aesculapius)
+<Multi_key> <U232C> <braceleft> <Arabic_heh_goal> <Arabic_alef> <Arabic_waw> <Arabic_meem> <Farsi_yeh> <Arabic_alef> <braceright>                                                                   : "🝻"   # MPC: 136108 Haumea
+<Multi_key> <U232C> <braceleft> <Arabic_heh_goal> <Arabic_alef> <Arabic_hamzaonyeh> <Arabic_gaf> <Farsi_yeh> <Arabic_alef> <braceright>                                                             : "🝹"   # MPC: 10 Hygiea
+<Multi_key> <U232C> <braceleft> <Arabic_heh_goal> <Arabic_alef> <dead_hamza> <dead_circumflex> <Arabic_yeh> <Arabic_gaf> <Farsi_yeh> <Arabic_alef> <braceright>                                     : "🝹"   # MPC: 10 Hygiea
+<Multi_key> <U232C> <braceleft> <Arabic_heh_goal> <Arabic_alef> <U1DCF> <Arabic_hamza> <Arabic_yeh> <Arabic_gaf> <Farsi_yeh> <Arabic_alef> <braceright>                                             : "🝹"   # MPC: 10 Hygiea
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_heh_goal> <Arabic_alef> <Arabic_hamzaonyeh> <Arabic_gaf> <Farsi_yeh> <Arabic_alef> <braceright>                                                : "⚕"   # MPC: 10 Hygiea (Rod of Aesculapius)
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_heh_goal> <Arabic_alef> <dead_hamza> <dead_circumflex> <Arabic_yeh> <Arabic_gaf> <Farsi_yeh> <Arabic_alef> <braceright>                        : "⚕"   # MPC: 10 Hygiea (Rod of Aesculapius)
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_heh_goal> <Arabic_alef> <U1DCF> <Arabic_hamza> <Arabic_yeh> <Arabic_gaf> <Farsi_yeh> <Arabic_alef> <braceright>                                : "⚕"   # MPC: 10 Hygiea (Rod of Aesculapius)
+<Multi_key> <U232C> <braceleft> <Arabic_heh_goal> <Farsi_yeh> <Arabic_beh> <braceright>                                                                                                             : "𜻀"   # MPC: 6 Hebe
+<Multi_key> <U232C> <braceleft> <Arabic_heh_doachashmee> <Arabic_alef> <Arabic_waw> <Arabic_meem> <Farsi_yeh> <braceright>                                                                          : "🝻"   # MPC: 136108 Haumea
+<Multi_key> <U232C> <braceleft> <Arabic_waw> <Arabic_seen> <Arabic_teh> <Arabic_alef> <braceright>                                                                                                  : "🝷"   # MPC: 4 Vesta
+<Multi_key> <U232C> <braceleft> <Arabic_waw> <Arabic_keheh> <Arabic_teh> <Arabic_waw> <Arabic_ra> <Farsi_yeh> <Arabic_alef> <braceright>                                                            : "𜻅"   # MPC: 12 Victoria
+<Multi_key> <U232C> <braceleft> <Arabic_waw> <Arabic_keheh> <Arabic_tteh> <Arabic_waw> <Arabic_ra> <Farsi_yeh> <Arabic_alef> <braceright>                                                           : "𜻅"   # MPC: 12 Victoria
+<Multi_key> <U232C> <braceleft> <Arabic_waw> <Arabic_keheh> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_waw> <Arabic_ra> <Farsi_yeh> <Arabic_alef> <braceright>                                       : "𜻅"   # MPC: 12 Victoria
+<Multi_key> <U232C> <braceleft> <Arabic_waw> <Farsi_yeh> <Arabic_seen> <Arabic_tteh> <Arabic_alef> <braceright>                                                                                     : "🝷"   # MPC: 4 Vesta
+<Multi_key> <U232C> <braceleft> <Arabic_waw> <Farsi_yeh> <Arabic_seen> <U1DCF> <Arabic_teh> <Arabic_tah> <Arabic_alef> <braceright>                                                                 : "🝷"   # MPC: 4 Vesta
+<Multi_key> <U232C> <braceleft> <Farsi_yeh> <Arabic_waw> <Arabic_noon> <Arabic_waw> <Arabic_meem> <Farsi_yeh> <Arabic_alef> <braceright>                                                            : "𜻈"   # MPC: 15 Eunomia
+# <Multi_key> <U232C> <braceleft> <Arabic_hamzaonalef> <Arabic_beh> <Arabic_waw> <Arabic_feh> <Arabic_yeh> <Arabic_seen> <braceright>                                                                 : "¿?"   # MPC: 99942 Apophis
+# <Multi_key> <U232C> <braceleft> <dead_hamza> <dead_circumflex> <Arabic_alef> <Arabic_beh> <Arabic_waw> <Arabic_feh> <Arabic_yeh> <Arabic_seen> <braceright>                                         : "¿?"   # MPC: 99942 Apophis
+# <Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_hamza> <Arabic_alef> <Arabic_beh> <Arabic_waw> <Arabic_feh> <Arabic_yeh> <Arabic_seen> <braceright>                                                 : "¿?"   # MPC: 99942 Apophis
+<Multi_key> <U232C> <braceleft> <Arabic_hamzaonalef> <Arabic_meem> <Arabic_feh> <Arabic_yeh> <Arabic_teh> <Arabic_ra> <Arabic_yeh> <Arabic_teh> <braceright>                                        : "𜻏"   # MPC: 29 Amphitrite
+<Multi_key> <U232C> <braceleft> <dead_hamza> <dead_circumflex> <Arabic_alef> <Arabic_meem> <Arabic_feh> <Arabic_yeh> <Arabic_teh> <Arabic_ra> <Arabic_yeh> <Arabic_teh> <braceright>                : "𜻏"   # MPC: 29 Amphitrite
+<Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_hamza> <Arabic_alef> <Arabic_meem> <Arabic_feh> <Arabic_yeh> <Arabic_teh> <Arabic_ra> <Arabic_yeh> <Arabic_teh> <braceright>                        : "𜻏"   # MPC: 29 Amphitrite
+<Multi_key> <U232C> <braceleft> <Arabic_hamzaonalef> <Arabic_waw> <Arabic_ra> <Arabic_kaf> <Arabic_waw> <Arabic_seen> <braceright>                                                                  : "🝿"   # MPC: 90482 Orcus
+<Multi_key> <U232C> <braceleft> <dead_hamza> <dead_circumflex> <Arabic_alef> <Arabic_waw> <Arabic_ra> <Arabic_kaf> <Arabic_waw> <Arabic_seen> <braceright>                                          : "🝿"   # MPC: 90482 Orcus
+<Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_hamza> <Arabic_alef> <Arabic_waw> <Arabic_ra> <Arabic_kaf> <Arabic_waw> <Arabic_seen> <braceright>                                                  : "🝿"   # MPC: 90482 Orcus
+<Multi_key> <U232C> <braceleft> <Arabic_hamzaonalef> <Arabic_yeh> <Arabic_ra> <Arabic_yeh> <Arabic_noon> <Arabic_ha> <braceright>                                                                   : "𜻇"   # MPC: 14 Irene
+<Multi_key> <U232C> <braceleft> <dead_hamza> <dead_circumflex> <Arabic_alef> <Arabic_yeh> <Arabic_ra> <Arabic_yeh> <Arabic_noon> <Arabic_ha> <braceright>                                           : "𜻇"   # MPC: 14 Irene
+<Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_hamza> <Arabic_alef> <Arabic_yeh> <Arabic_ra> <Arabic_yeh> <Arabic_noon> <Arabic_ha> <braceright>                                                   : "𜻇"   # MPC: 14 Irene
+<Multi_key> <U232C> <braceleft> <Arabic_hamzaunderalef> <Arabic_jeem> <Arabic_yeh> <Arabic_ra> <Arabic_yeh> <Arabic_alef> <braceright>                                                              : "𜻆"   # MPC: 13 Egeria
+<Multi_key> <U232C> <braceleft> <dead_hamza> <dead_caron> <Arabic_alef> <Arabic_jeem> <Arabic_yeh> <Arabic_ra> <Arabic_yeh> <Arabic_alef> <braceright>                                              : "𜻆"   # MPC: 13 Egeria
+<Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_alef> <underscore> <Arabic_hamza> <Arabic_jeem> <Arabic_yeh> <Arabic_ra> <Arabic_yeh> <Arabic_alef> <braceright>                                    : "𜻆"   # MPC: 13 Egeria
+<Multi_key> <U232C> <braceleft> <Arabic_hamzaunderalef> <Arabic_ra> <Arabic_yeh> <Arabic_seen> <braceright>                                                                                         : "⯰"   # MPC: 136199 Eris
+<Multi_key> <U232C> <braceleft> <dead_hamza> <dead_caron> <Arabic_alef> <Arabic_ra> <Arabic_yeh> <Arabic_seen> <braceright>                                                                         : "⯰"   # MPC: 136199 Eris
+<Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_alef> <underscore> <Arabic_hamza> <Arabic_ra> <Arabic_yeh> <Arabic_seen> <braceright>                                                               : "⯰"   # MPC: 136199 Eris
+<Multi_key> <U232C> <braceleft> <Arabic_hamzaunderalef> <Arabic_yeh> <Arabic_noon> <Arabic_waw> <Arabic_meem> <Arabic_yeh> <Arabic_alef> <braceright>                                               : "𜻈"   # MPC: 15 Eunomia
+<Multi_key> <U232C> <braceleft> <dead_hamza> <dead_caron> <Arabic_alef> <Arabic_yeh> <Arabic_noon> <Arabic_waw> <Arabic_meem> <Arabic_yeh> <Arabic_alef> <braceright>                               : "𜻈"   # MPC: 15 Eunomia
+<Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_alef> <underscore> <Arabic_hamza> <Arabic_yeh> <Arabic_noon> <Arabic_waw> <Arabic_meem> <Arabic_yeh> <Arabic_alef> <braceright>                     : "𜻈"   # MPC: 15 Eunomia
+<Multi_key> <U232C> <braceleft> <Arabic_hamzaunderalef> <Arabic_yeh> <Arabic_ra> <Arabic_seen> <braceright>                                                                                         : "𜻁"   # MPC: 7 Iris
+<Multi_key> <U232C> <braceleft> <dead_hamza> <dead_caron> <Arabic_alef> <Arabic_yeh> <Arabic_ra> <Arabic_seen> <braceright>                                                                         : "𜻁"   # MPC: 7 Iris
+<Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_alef> <underscore> <Arabic_hamza> <Arabic_yeh> <Arabic_ra> <Arabic_seen> <braceright>                                                               : "𜻁"   # MPC: 7 Iris
+<Multi_key> <U232C> <braceleft> <Arabic_hamzaonyeh> <Farsi_yeh> <Arabic_ra> <Farsi_yeh> <Arabic_seen> <braceright>                                                                                  : "⯰"   # MPC: 136199 Eris
+<Multi_key> <U232C> <braceleft> <dead_hamza> <dead_circumflex> <Arabic_yeh> <Farsi_yeh> <Arabic_ra> <Farsi_yeh> <Arabic_seen> <braceright>                                                          : "⯰"   # MPC: 136199 Eris
+<Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_hamza> <Arabic_yeh> <Farsi_yeh> <Arabic_ra> <Farsi_yeh> <Arabic_seen> <braceright>                                                                  : "⯰"   # MPC: 136199 Eris
+# <Multi_key> <U232C> <braceleft> <Arabic_hamzaonyeh> <U06D5> <Arabic_peh> <U06C6> <Arabic_feh> <Arabic_yeh> <Arabic_seen> <braceright>                                                               : "¿?"   # MPC: 99942 Apophis
+# <Multi_key> <U232C> <braceleft> <dead_hamza> <dead_circumflex> <Arabic_yeh> <U06D5> <Arabic_peh> <dead_caron> <Arabic_waw> <Arabic_feh> <Arabic_yeh> <Arabic_seen> <braceright>                     : "¿?"   # MPC: 99942 Apophis
+# <Multi_key> <U232C> <braceleft> <U1DCF> <Arabic_hamza> <Arabic_yeh> <U06D5> <Arabic_peh> <dead_caron> <Arabic_waw> <Arabic_feh> <Arabic_yeh> <Arabic_seen> <braceright>                             : "¿?"   # MPC: 99942 Apophis
+
+
+# Astronomical + Astrological Symbols (Major Celestial Bodies & Planets)
+#
+# [NOTE]: All symbols listed here are enclosed in curly brackets.
+#
+<Multi_key> <U232C> <braceleft> <Arabic_shadda> <braceright>                : "🜨"   # Earth
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_shadda> <braceright>   : "♁"   # Earth
+<Multi_key> <U232C> <braceleft> <Arabic_ha> <braceright>                    : "☿"   # Mercury
+<Multi_key> <U232C> <braceleft> <Arabic_khah> <braceright>                  : "♃"   # Jupiter
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <braceright>                  : "♂"   # Mars
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_alef> <braceright>    : "♂"   # Mars
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <greater> <braceright>        : "☽︎"   # Waxing Moon
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <Arabic_shadda> <braceright>  : "☿"   # Mercury
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <less> <braceright>           : "☾"   # Waning Moon
+<Multi_key> <U232C> <braceleft> <Arabic_noon> <braceright>                  : "⯉"   # Neptune
+<Multi_key> <U232C> <braceleft> <underscore> <Arabic_noon> <braceright>     : "♆"   # Neptune
+<Multi_key> <U232C> <braceleft> <Arabic_tehmarbuta> <period> <braceright>   : "☉︎"   # Sun
+<Multi_key> <U232C> <braceleft> <period> <Arabic_tehmarbuta> <braceright>   : "☉︎"   # Sun
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <braceright>                  : "♄"   # Saturn
+<Multi_key> <U232C> <braceleft> <Arabic_damma> <braceright>                 : "♅"   # Uranus
+<Multi_key> <U232C> <braceleft> <Arabic_veh> <braceright>                   : "♀"   # Venus
+
+
+# Miscellaneous Celestial Symbols
+#
+# [NOTE]: All symbols listed here are enclosed in curly brackets.
+#
+<Multi_key> <U232C> <braceleft> <Arabic_meem> <U0685> <braceright>          : "🌚︎"  # Moon with face
+<Multi_key> <U232C> <braceleft> <Arabic_tehmarbuta> <U0685> <braceright>    : "🌞︎︎"  # Sun with face
+
+
+# Zodiac Symbols
+#
+# [NOTE]: All symbols listed here are enclosed in curly brackets,
+#         with each name denoting its IAU abbreviation or zodiacal number/order.
+#
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_0> <braceright> <braceright>                : "♈︎"   # Aries
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_1> <braceright> <braceright>                : "♉︎"   # Taurus
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_2> <braceright> <braceright>                : "♊︎"   # Gemini
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_3> <braceright> <braceright>                : "♋︎"   # Cancer
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_4> <braceright> <braceright>                : "♌︎"   # Leo
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_5> <braceright> <braceright>                : "♍︎"   # Virgo
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_6> <braceright> <braceright>                : "♎︎"   # Libra
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_7> <braceright> <braceright>                : "♏︎"   # Scorpio
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_8> <braceright> <braceright>                : "♐︎"   # Sagitarius
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_9> <braceright> <braceright>                : "♑︎"   # Capricorn
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_1> <Arabic_0> <braceright> <braceright>     : "♒︎"   # Aquarius
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_1> <Arabic_1> <braceright> <braceright>     : "♓︎"   # Pisces
+<Multi_key> <U232C> <braceleft> <braceleft> <Arabic_1> <Arabic_2> <braceright> <braceright>     : "⛎︎"   # Ophiucus
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_ra> <Arabic_kasra> <braceright>           : "♈︎"  # Aries
+<Multi_key> <U232C> <braceleft> <Arabic_teh> <Arabic_alef> <Arabic_damma> <braceright>          : "♉︎"  # Taurus
+<Multi_key> <U232C> <braceleft> <Arabic_gaf> <Arabic_shadda> <Arabic_meem> <braceright>         : "♊︎"  # Gemini
+<Multi_key> <U232C> <braceleft> <U0685> <Arabic_noon> <U0685> <braceright>                      : "♋︎"  # Cancer
+<Multi_key> <U232C> <braceleft> <Arabic_lam> <Arabic_shadda> <Arabic_tehmarbuta> <braceright>   : "♌︎"  # Leo
+<Multi_key> <U232C> <braceleft> <Arabic_veh> <Arabic_kasra> <Arabic_ra> <braceright>            : "♍︎"  # Virgo
+<Multi_key> <U232C> <braceleft> <Arabic_lam> <Arabic_kasra> <Arabic_beh> <braceright>           : "♎︎"  # Libra
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <U0685> <Arabic_tehmarbuta> <braceright>          : "♏︎"  # Scorpio
+<Multi_key> <U232C> <braceleft> <Arabic_seen> <Arabic_gaf> <Arabic_ra> <braceright>             : "♐︎"  # Sagitarius
+<Multi_key> <U232C> <braceleft> <U0685> <Arabic_alef> <Arabic_peh> <braceright>                 : "♑︎"  # Capricorn
+<Multi_key> <U232C> <braceleft> <Arabic_alef> <Arabic_qaf> <Arabic_ra> <braceright>             : "♒︎"  # Aquarius
+<Multi_key> <U232C> <braceleft> <Arabic_peh> <Arabic_seen> <U0685> <braceright>                 : "♓︎"  # Pisces
+<Multi_key> <U232C> <braceleft> <Arabic_tehmarbuta> <Arabic_peh> <Arabic_ha> <braceright>       : "⛎︎"  # Ophiucus
+
+##################
+# [END OF RULES] #
+##################
