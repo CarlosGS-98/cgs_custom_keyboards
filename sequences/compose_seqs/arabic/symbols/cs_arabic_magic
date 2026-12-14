@@ -1,0 +1,164 @@
+# Arabic Abjad | General Magical Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing all sorts of magical and occult symbols
+# > that can be input with Arabic characters
+# > by using the "Miscellaneous Symbols" dead key (<U232C>)
+# > in conjunction with the Compose Key (<Multi_key>).
+#
+# [NOTE]: All symbols listed here are enclosed inside single parentheses.
+#
+
+# Alchemical Symbols
+#
+# [Main source]: https://en.wikipedia.org/wiki/Alchemical_symbol
+#
+<Multi_key> <U232C> <parenleft> <Arabic_0> <Arabic_sukun> <parenright>                                              : "🝭"   # Retort
+<Multi_key> <U232C> <parenleft> <Arabic_2> <bar> <Arabic_2> <parenright>                                            : "🜾"   # Bismuth Ore
+<Multi_key> <U232C> <parenleft> <Arabic_2> <plus> <Arabic_sukun> <parenright>                                       : "🜩"   # Tin Ore/Cassiterite (Tin(IV) oxide [SnO₂])
+<Multi_key> <U232C> <parenleft> <Arabic_3> <Arabic_3> <equal> <parenright>                                          : "🜓"   # Cinnabar
+<Multi_key> <U232C> <parenleft> <Arabic_3> <equal> <Arabic_3> <parenright>                                          : "🜓"   # Cinnabar
+<Multi_key> <U232C> <parenleft> <Arabic_3> <minus> <bar> <parenright>                                               : "🜴"   # Regulus-3
+<Multi_key> <U232C> <parenleft> <Arabic_3> <plus> <asterisk> <parenright>                                           : "🜟"   # Regulus of Iron
+<Multi_key> <U232C> <parenleft> <Arabic_5> <Arabic_sukun> <parenright>                                              : "🜪"   # Lead Ore/Galena (Lead(II) sulfide [PbS])
+<Multi_key> <U232C> <parenleft> <Arabic_8> <bar> <equal> <parenright>                                               : "🜏"   # Black sulfur/Brimstone/Leviathan Cross
+<Multi_key> <U232C> <parenleft> <Arabic_8> <minus> <equal> <parenright>                                             : "🜏"   # Black sulfur/Brimstone/Leviathan Cross
+<Multi_key> <U232C> <parenleft> <asterisk> <Arabic_3> <parenright>                                                  : "🜰"   # Regulus of Antimony (Metallic antimony)
+<Multi_key> <U232C> <parenleft> <asterisk> <Arabic_3> <plus> <parenright>                                           : "🜵"   # Regulus-4
+<Multi_key> <U232C> <parenleft> <asterisk> <Arabic_sukun> <plus> <parenright>                                       : "🜯"   # Vinegar of antimony
+<Multi_key> <U232C> <parenleft> <asterisk> <minus> <minus> <U0685> <parenright>                                     : "🝒"   # Starred Trident
+<Multi_key> <U232C> <parenleft> <asterisk> <minus> <minus> <UFBB9> <Arabic_hah> <parenright>                        : "🝒"   # Starred Trident
+<Multi_key> <U232C> <parenleft> <asterisk> <minus> <minus> <Arabic_shadda> <parenright>                             : "🝒"   # Starred Trident
+<Multi_key> <U232C> <parenleft> <asterisk> <minus> <Arabic_sukun> <parenright>                                      : "🜢"   # Sublimate of Copper (Copper(I) chloride [CuCl])
+<Multi_key> <U232C> <parenleft> <bar> <dead_stroke> <parenright>                                                    : "🝨"   # Crucible-4
+<Multi_key> <U232C> <parenleft> <bar> <Arabic_sukun> <parenright>                                                   : "🜕"   # Niter (Mineral potassium nitrate [KNO₃])
+<Multi_key> <U232C> <parenleft> <bar> <Arabic_sukun> <bar> <parenright>                                             : "🜶"   # Alkali/Generic base
+<Multi_key> <U232C> <parenleft> <bar> <minus> <Arabic_sukun> <parenright>                                           : "🜖"   # Vitriol
+<Multi_key> <U232C> <parenleft> <bar> <minus> <Arabic_sukun> <minus> <Arabic_shadda> <parenright>                   : "🜤"   # Crocus of Copper-2 (Copper(I) oxide [Cu₂O])
+<Multi_key> <U232C> <parenleft> <underscore> <dead_caron> <equal> <parenright>                                      : "🝁"   # Quicklime (Calcium oxide [CaO])
+<Multi_key> <U232C> <parenleft> <underscore> <dead_caron> <Arabic_sukun> <plus> <equal> <parenright>                : "🜐"   # Mercury Sublimate
+<Multi_key> <U232C> <parenleft> <dead_caron> <Arabic_sukun> <parenright>                                            : "🜻"   # Realgar (Ruby of arsenic [α-As₄S₄])
+<Multi_key> <U232C> <parenleft> <dead_stroke> <bar> <parenright>                                                    : "🝨"   # Crucible-4
+<Multi_key> <U232C> <parenleft> <equal> <Arabic_3> <Arabic_3> <parenright>                                          : "🜓"   # Cinnabar
+<Multi_key> <U232C> <parenleft> <equal> <Arabic_sukun> <plus> <parenright>                                          : "🜑"   # Mercury Sublimate-2
+<Multi_key> <U232C> <parenleft> <greater> <Arabic_sukun> <less> <parenright>                                        : "🝍"   # Cadmia/Tutty
+<Multi_key> <U232C> <parenleft> <less> <Arabic_3> <greater> <parenright>                                            : "🜎"   # Philosopher's sulfur/stone
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <parenright>                                                         : "🜳"   # Regulus-2
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <Arabic_3> <parenright>                                              : "🝆"   # Generic oil
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <asterisk> <parenright>                                              : "🜚"   # Gold
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <asterisk> <Arabic_sukun> <parenright>                               : "🜼"   # Realgar-2 (Ruby of arsenic [α-As₄S₄])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <asterisk> <plus> <parenright>                                       : "🜯"   # Vinegar of antimony
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <bar> <parenright>                                                   : "🜕"   # Niter (Mineral potassium nitrate [KNO₃])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <bar> <minus> <parenright>                                           : "🜖"   # Vitriol
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <bar> <minus> <minus> <Arabic_shadda> <parenright>                   : "🜤"   # Crocus of Copper-2 (Copper(I) oxide [Cu₂O])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <dead_caron> <parenright>                                            : "🜻"   # Realgar (Ruby of arsenic [α-As₄S₄])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <Arabic_0> <Arabic_sukun> <parenright>                               : "🝖"   # Horse dung
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <asciicircum> <Arabic_sukun> <parenright>                            : "🝓"   # Lodestone (Magnetized magnetite)
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <dead_circumflex> <Arabic_sukun> <parenright>                        : "🝓"   # Lodestone (Magnetized magnetite)
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <equal> <Arabic_sukun> <parenright>                                  : "🜽"   # Auripigment/Orpiment ([As₂S₃])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <equal> <plus> <parenright>                                          : "🝋"   # Generic powder
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <greater> <parenright>                                               : "🜚"   # Gold
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <greater> <Arabic_sukun> <parenright>                                : "🜜"   # Iron Ore
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <greater> <greater> <parenright>                                     : "🜝"   # Iron Ore-2
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <greater> <plus> <Arabic_sukun> <parenright>                         : "🜜"   # Copper Ore-2
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <Arabic_sukun> <Arabic_sukun> <parenright>                           : "🝆"   # Generic oil
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <asterisk> <parenright>                                      : "🜢"   # Sublimate of Copper (Copper(I) chloride [CuCl])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <bar> <parenright>                                           : "🜗"   # Vitriol-2
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <parenright>                                                 : "🜔"   # Generic salt
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <Arabic_2> <parenright>                                      : "🜉"   # Aqua Vitae-2 (Dilute ethanol (aq))
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <Arabic_3> <parenright>                                      : "🜛"   # Silver
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <Arabic_sukun> <parenright>                                  : "🜺"   # Arsenic
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <Arabic_sukun> <minus> <Arabic_sukun> <parenright>           : "🜉"   # Aqua Vitae-2 (Dilute ethanol (aq))
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <Arabic_sukun> <minus> <Arabic_sukun> <minus> <parenright>   : "🜛"   # Silver
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <plus> <parenright>                                          : "🜭"   # Salt of antimony (Antimony sulfate [Sb₂(SO₄)₃])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <plus> <asterisk> <parenright>                               : "🜮"   # Sublimate of salt of antimony
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <plus> <Arabic_sukun> <asterisk> <parenright>                : "🜧"   # Sublimate of copper salt (Copper(I) chloride [CuCl])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <minus> <plus> <Arabic_sukun> <plus> <parenright>                    : "🜦"   # Copper antimoniate salt
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <period> <plus> <parenright>                                         : "🜱"   # Regulus of Antimony-2 (Metallic antimony)
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <parenright>                                                  : "🜨"   # Verdigris
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <Arabic_3> <parenright>                                       : "🜸"   # Marcasite (Orthorhombic iron sulfide [FeS₂])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <asterisk> <parenright>                                       : "🜬"   # Sublimate of antimony
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <equal> <parenright>                                          : "🝋"   # Generic powder
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <Arabic_sukun> <Down> <parenright>                            : "🜠"   # Copper Ore
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <Arabic_sukun> <Up> <parenright>                              : "🜫"   # Antimony Ore (Stibnite [Sb₂S₃])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <Arabic_sukun> <greater> <parenright>                         : "🜡"   # Chalcopyrite ([CuFeS₂])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <Arabic_sukun> <plus> <parenright>                            : "🜥"   # Copper antimoniate
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <Arabic_sukun> <Right> <parenright>                           : "🜡"   # Chalcopyrite ([CuFeS₂])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <minus> <Arabic_sukun> <asterisk> <parenright>                : "🜧"   # Sublimate of copper salt (Copper(I) chloride [CuCl])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <minus> <Arabic_sukun> <plus> <parenright>                    : "🜦"   # Copper antimoniate salt
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <plus> <period> <parenright>                                         : "🜱"   # Regulus of Antimony-2 (Metallic antimony)
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <Right> <Arabic_sukun> <parenright>                                  : "🜜"   # Iron Ore
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <Right> <Right> <parenright>                                         : "🜝"   # Iron Ore-2
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <slash> <Arabic_sukun> <parenright>                                  : "🜣"   # Crocus of Copper (Copper(I) oxide [Cu₂O])
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <slash> <slash> <Arabic_sukun> <parenright>                          : "🝰"   # Day-Night Cycle
+<Multi_key> <U232C> <parenleft> <Arabic_sukun> <U221D> <asterisk> <space> <Arabic_sukun> <parenright>               : "🜼"   # Realgar-2 (Ruby of arsenic [α-As₄S₄])
+<Multi_key> <U232C> <parenleft> <minus> <Arabic_3> <Arabic_3> <minus> <parenright>                                  : "🝮"   # Hour
+<Multi_key> <U232C> <parenleft> <minus> <bar> <Arabic_sukun> <parenright>                                           : "🜗"   # Vitriol-2
+<Multi_key> <U232C> <parenleft> <minus> <Arabic_sukun> <parenright>                                                 : "🜔"   # Generic salt
+<Multi_key> <U232C> <parenleft> <minus> <Arabic_sukun> <Arabic_sukun> <plus> <parenright>                           : "🜒"   # Mercury Sublimate-3
+<Multi_key> <U232C> <parenleft> <minus> <minus> <minus> <U0685> <parenright>                                        : "🝑"   # Trident
+<Multi_key> <U232C> <parenleft> <minus> <minus> <minus> <Arabic_shadda> <parenright>                                : "🝑"   # Trident
+<Multi_key> <U232C> <parenleft> <plus> <asterisk> <Arabic_3> <parenright>                                           : "🜵"   # Regulus-4
+<Multi_key> <U232C> <parenleft> <plus> <Arabic_sukun> <parenright>                                                  : "🜨"   # Verdigris
+<Multi_key> <U232C> <parenleft> <plus> <Arabic_sukun> <plus> <parenright>                                           : "🝊"   # Wax
+<Multi_key> <U232C> <parenleft> <slash> <Arabic_sukun> <parenright>                                                 : "🝯"   # Night
+<Multi_key> <U232C> <parenleft> <Up> <Arabic_3> <parenright>                                                        : "🝢"   # Dissolve-2
+<Multi_key> <U232C> <U21BA> <parenleft> <Arabic_sukun> <Arabic_3> <parenright>                                      : "𜻒"   # Generic oil (Inverted)
+<Multi_key> <U232C> <U21BA> <parenleft> <Arabic_sukun> <Arabic_sukun> <Arabic_sukun> <parenright>                   : "𜻒"   # Generic oil (Inverted)
+<Multi_key> <U232C> <parenleft> <Arabic_3> <Arabic_beh> <parenright>                                                : "🝲"   # Half Dram
+<Multi_key> <U232C> <parenleft> <Arabic_3> <Arabic_sheen> <parenright>                                              : "🝲"   # Half Dram
+<Multi_key> <U232C> <parenleft> <Arabic_alef> <Arabic_feh> <parenright>                                             : "🜅"   # Aqua Fortis (Nitric acid [HNO₃])
+<Multi_key> <U232C> <parenleft> <Arabic_alef> <Arabic_ra> <parenright>                                              : "🜆"   # Aqua Regia (Nitrohydrochloric acid)
+<Multi_key> <U232C> <parenleft> <Arabic_alef> <Arabic_veh> <parenright>                                             : "🜈"   # Aqua Vitae (Dilute ethanol (aq))
+<Multi_key> <U232C> <parenleft> <U0685> <bar> <parenright>                                                          : "🝌"   # Calx
+<Multi_key> <U232C> <parenleft> <UFBB9> <Arabic_hah> <bar> <parenright>                                             : "🝌"   # Calx
+<Multi_key> <U232C> <parenleft> <dead_stroke> <Arabic_alef> <Arabic_alef> <Arabic_alef> <parenright>                : "🝛"   # Mercury Amalgam
+<Multi_key> <U232C> <parenleft> <dead_stroke> <Arabic_alef> <Arabic_3> <parenright>                                 : "🝛"   # Mercury Amalgam
+<Multi_key> <U232C> <parenleft> <dead_stroke> <Arabic_ra> <parenright>                                              : "🝈"   # Tincture
+<Multi_key> <U232C> <parenleft> <dead_stroke> <Arabic_waw> <parenright>                                             : "🝃"   # Borax-2
+<Multi_key> <U232C> <parenleft> <Arabic_meem> <Arabic_beh> <parenright>                                             : "🝫"   # Bain-Marie
+<Multi_key> <U232C> <parenleft> <equal> <Arabic_seen> <Arabic_seen> <Arabic_seen> <parenright>                      : "🝝"   # Stratum Super Stratum-2
+<Multi_key> <U232C> <parenleft> <minus> <Arabic_seen> <parenright>                                                  : "🝡"   # Dissolve/Solvation
+<Multi_key> <U232C> <parenleft> <Arabic_qaf> <Arabic_shadda> <parenright>                                           : "🜀"   # Quintessence
+<Multi_key> <U232C> <parenleft> <Arabic_seen> <Arabic_beh> <Arabic_seen> <parenright>                               : "🝉"   # Gum/Resin
+<Multi_key> <U232C> <parenleft> <Arabic_seen> <minus> <parenright>                                                  : "🝡"   # Dissolve/Solvation
+<Multi_key> <U232C> <parenleft> <Arabic_seen> <Arabic_seen> <Arabic_seen> <parenright>                              : "🝜"   # Stratum Super Stratum
+<Multi_key> <U232C> <parenleft> <Arabic_seen> <Arabic_seen> <Arabic_seen> <equal> <parenright>                      : "🝝"   # Stratum Super Stratum-2
+<Multi_key> <U232C> <parenleft> <Arabic_teh> <parenright>                                                           : "🝨"   # Crucible-4
+<Multi_key> <U232C> <parenleft> <Arabic_teh> <Arabic_noon> <parenright>                                             : "🝂"   # Borax
+<Multi_key> <U232C> <parenleft> <underscore> <Arabic_seen> <P> <parenright>                                         : "🝇"   # Spirit
+<Multi_key> <U232C> <parenleft> <Arabic_veh> <parenright>                                                           : "🝦"   # Crucible-2
+<Multi_key> <U232C> <parenleft> <Arabic_veh> <Arabic_beh> <parenright>                                              : "🝬"   # Bath of Vapors
+<Multi_key> <U232C> <parenleft> <U0359> <Arabic_veh> <parenright>                                                   : "🝣"   # Purification
+<Multi_key> <U232C> <parenleft> <Arabic_hah> <Arabic_hah> <parenright>                                              : "🝪"   # Alembic
+<Multi_key> <U232C> <parenleft> <Arabic_hah> <Arabic_2> <parenright>                                                : "🝪"   # Alembic
+<Multi_key> <U232C> <parenleft> <Arabic_yeh> <parenright>                                                           : "🝩"   # Crucible-5
+<Multi_key> <U232C> <parenleft> <Arabic_zain> <Arabic_beh> <parenright>                                             : "🝳"   # Half Ounce
+<Multi_key> <U232C> <parenleft> <Arabic_zain> <Arabic_sheen> <parenright>                                           : "🝳"   # Half Ounce
+
+
+# Geomantic Figures (Non-Alphabetical Arabic)
+#
+# [Main source]: https://en.wikipedia.org/wiki/Geomantic_figures
+#
+<Multi_key> <U232C> <parenleft> <Arabic_0> <parenright>             : "𜻠"   # Populus
+<Multi_key> <U232C> <parenleft> <Arabic_1> <parenright>             : "𜻡"   # Trīstitia
+<Multi_key> <U232C> <parenleft> <Arabic_2> <parenright>             : "𜻢"   # Albus
+<Multi_key> <U232C> <parenleft> <Arabic_3> <parenright>             : "𜻣"   # Fortūna Major
+<Multi_key> <U232C> <parenleft> <Arabic_4> <parenright>             : "𜻤"   # Rubeus
+<Multi_key> <U232C> <parenleft> <Arabic_5> <parenright>             : "𜻥"   # Acquīsītiō
+<Multi_key> <U232C> <parenleft> <Arabic_6> <parenright>             : "𜻦"   # Conjūnctiō
+<Multi_key> <U232C> <parenleft> <Arabic_7> <parenright>             : "𜻧"   # Caput Dracōnis
+<Multi_key> <U232C> <parenleft> <Arabic_8> <parenright>             : "𜻨"   # Laetitia
+<Multi_key> <U232C> <parenleft> <Arabic_9> <parenright>             : "𜻩"   # Carcer
+<Multi_key> <U232C> <parenleft> <Arabic_1> <Arabic_0> <parenright>  : "𜻪"   # Āmissiō
+<Multi_key> <U232C> <parenleft> <Arabic_1> <Arabic_1> <parenright>  : "𜻫"   # Puella
+<Multi_key> <U232C> <parenleft> <Arabic_1> <Arabic_2> <parenright>  : "𜻬"   # Fortūna Minor
+<Multi_key> <U232C> <parenleft> <Arabic_1> <Arabic_3> <parenright>  : "𜻭"   # Puer
+<Multi_key> <U232C> <parenleft> <Arabic_1> <Arabic_4> <parenright>  : "𜻮"   # Cauda Dracōnis
+<Multi_key> <U232C> <parenleft> <Arabic_1> <Arabic_5> <parenright>  : "𜻯"   # Via
+
+##################
+# [END OF RULES] #
+##################
