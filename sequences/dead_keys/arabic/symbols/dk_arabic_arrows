@@ -3,9 +3,9 @@
 
 # Functional Arrows
 <U21BB> <U0685> <Arabic_alef> <Arabic_peh> <Arabic_seen> <space>                                    : "⇬"   # Caps Lock Arrow Key
-<U21BB> <UFBB9> <Arabic_hah> <Arabic_alef> <Arabic_peh> <Arabic_seen> <space>                       : "⇬"   # Caps Lock Arrow Key
+<U21BB> <UFBB6> <Arabic_hah> <Arabic_alef> <Arabic_peh> <Arabic_seen> <space>                       : "⇬"   # Caps Lock Arrow Key
 <U21BB> <U0685> <Arabic_fatha> <Arabic_peh> <Arabic_seen> <space>                                   : "⇬"   # Caps Lock Arrow Key
-<U21BB> <UFBB9> <Arabic_hah> <Arabic_fatha> <Arabic_peh> <Arabic_seen> <space>                      : "⇬"   # Caps Lock Arrow Key
+<U21BB> <UFBB6> <Arabic_hah> <Arabic_fatha> <Arabic_peh> <Arabic_seen> <space>                      : "⇬"   # Caps Lock Arrow Key
 <U21BB> <Arabic_dal> <Arabic_damma> <Arabic_peh> <space>                                            : "⇮"
 <U21BB> <underscore> <Arabic_dal> <Arabic_damma> <Arabic_peh> <space>                               : "⇰"
 <U21BB> <Arabic_meem> <Arabic_alef> <Arabic_yeh> <dead_acute> <Arabic_damma> <Arabic_seen> <space>  : "⇬"   # Caps Lock Arrow Key

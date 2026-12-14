@@ -98,9 +98,9 @@
 # Geometrical operators
 <U221D> <Arabic_3> <minus>                      : "⊿"   # Right triangle
 <U221D> <bar> <U0685>                           : "⋔"   # Pitchfork
-<U221D> <bar> <UFBB9> <Arabic_hah>              : "⋔"   # Pitchfork
+<U221D> <bar> <UFBB6> <Arabic_hah>              : "⋔"   # Pitchfork
 <U221D> <U0685> <bar>                           : "⋔"   # Pitchfork
-<U221D> <UFBB9> <Arabic_hah> <bar>              : "⋔"   # Pitchfork
+<U221D> <UFBB6> <Arabic_hah> <bar>              : "⋔"   # Pitchfork
 <U221D> <equal> <Arabic_gaf>                    : "≎"   # Geometrically equivalent to
 <U221D> <equal> <minus> <Arabic_gaf>            : "≏"   # Difference between
 <U221D> <equal> <Arabic_veh>                    : "≚"   # Equiangular to
@@ -140,9 +140,9 @@
 <U221D> <Arabic_veh> <asciicircum>                                  : "⋀"   # N-Ary logical AND
 <U221D> <underscore> <Arabic_veh> <asciicircum>                     : "∧"   # Logical AND
 <U221D> <Arabic_veh> <U0685> <asciicircum>                          : "⋏"   # Curly logical AND
-<U221D> <Arabic_veh> <UFBB9> <Arabic_hah> <asciicircum>             : "⋏"   # Curly logical AND
+<U221D> <Arabic_veh> <UFBB6> <Arabic_hah> <asciicircum>             : "⋏"   # Curly logical AND
 <U221D> <underscore> <Arabic_veh> <U0685> <underscore>              : "⋎"   # Curly logical OR
-<U221D> <underscore> <Arabic_veh> <UFBB9> <Arabic_hah> <underscore> : "⋎"   # Curly logical OR
+<U221D> <underscore> <Arabic_veh> <UFBB6> <Arabic_hah> <underscore> : "⋎"   # Curly logical OR
 <U221D> <Arabic_veh> <dead_circumflex>                              : "⋀"   # N-Ary logical AND
 <U221D> <underscore> <Arabic_veh> <dead_circumflex>                 : "∧"   # Logical AND
 <U221D> <Arabic_veh> <U0685> <dead_circumflex>                      : "⋏"   # Curly logical AND
@@ -170,14 +170,14 @@
 <U221D> <colon> <Arabic_2>                                          : "∷"   # Proportion
 <U221D> <dead_circumflex> <period> <Arabic_3>                       : "⋮"   # Vertical ellipsis
 <U221D> <U0685> <underscore> <Arabic_tehmarbuta>                    : "⊶"   # Original 
-<U221D> <UFBB9> <Arabic_hah> <underscore> <Arabic_tehmarbuta>       : "⊶"   # Original of
+<U221D> <UFBB6> <Arabic_hah> <underscore> <Arabic_tehmarbuta>       : "⊶"   # Original of
 <U221D> <Arabic_dal> <equal>                                        : "≝"   # Equal to by definition
 <U221D> <Arabic_thal> <equal>                                       : "≜"   # Delta equal to
 <U221D> <Arabic_kasra> <Arabic_teh>                                 : "⊺"   # Intercalate
 <U221D> <minus> <minus> <U0685>                                     : "⊸"   # Multimap
 <U221D> <Arabic_tehmarbuta> <space>                                 : "○"   # White circle (APL var * pi)
 <U221D> <Arabic_tehmarbuta> <underscore> <U0685>                    : "⊷"   # Image of
-<U221D> <Arabic_tehmarbuta> <underscore> <UFBB9> <Arabic_hah>       : "⊷"   # Image of
+<U221D> <Arabic_tehmarbuta> <underscore> <UFBB6> <Arabic_hah>       : "⊷"   # Image of
 <U221D> <Arabic_peh> <space>                                        : "∐"   # N-Ary coproduct
 <U221D> <Arabic_seen> <space>                                       : "∑"   # N-Ary summation
 <U221D> <Arabic_veh> <Arabic_2>                                     : "√"   # Square root
@@ -233,56 +233,56 @@
 <U221D> <less> <Arabic_2>                                       : "≪"   # Much less than
 <U221D> <less> <Arabic_3>                                       : "⋘"   # Very much less than
 <U221D> <U0685> <equal>                                         : "≘"   # Corresponds to
-<U221D> <UFBB9> <Arabic_hah> <equal>                            : "≘"   # Corresponds to
+<U221D> <UFBB6> <Arabic_hah> <equal>                            : "≘"   # Corresponds to
 <U221D> <U0685> <greater>                                       : "≽"   # Succeeds or equal to
-<U221D> <UFBB9> <Arabic_hah> <greater>                          : "≽"   # Succeeds or equal to
+<U221D> <UFBB6> <Arabic_hah> <greater>                          : "≽"   # Succeeds or equal to
 <U221D> <underscore> <U0685> <greater>                          : "≻"   # Succeeds
-<U221D> <underscore> <UFBB9> <Arabic_hah> <greater>             : "≻"   # Succeeds
+<U221D> <underscore> <UFBB6> <Arabic_hah> <greater>             : "≻"   # Succeeds
 <U221D> <U0685> <less>                                          : "≼"   # Precedes or equal to
-<U221D> <UFBB9> <Arabic_hah> <less>                             : "≼"   # Precedes or equal to
+<U221D> <UFBB6> <Arabic_hah> <less>                             : "≼"   # Precedes or equal to
 <U221D> <underscore> <U0685> <less>                             : "≺"   # Precedes
-<U221D> <underscore> <UFBB9> <Arabic_hah> <less>                : "≺"   # Precedes
+<U221D> <underscore> <UFBB6> <Arabic_hah> <less>                : "≺"   # Precedes
 <U221D> <equal> <Arabic_meem>                                   : "≞"   # Measured by
 <U221D> <equal> <notsign> <Arabic_hah>                          : "≭"   # Not equivalent to
 <U221D> <equal> <Arabic_hah>                                    : "≍"   # Equivalent to
 <U221D> <exclam> <dead_tilde> <U0685>                           : "⋩"   # Succeeds but not equivalent to
-<U221D> <exclam> <dead_tilde> <UFBB9> <Arabic_hah>              : "⋩"   # Succeeds but not equivalent to
+<U221D> <exclam> <dead_tilde> <UFBB6> <Arabic_hah>              : "⋩"   # Succeeds but not equivalent to
 <U221D> <exclam> <underscore> <dead_tilde> <U0685>              : "⋨"   # Precedes but not equivalent to
-<U221D> <exclam> <underscore> <dead_tilde> <UFBB9> <Arabic_hah> : "⋨"   # Precedes but not equivalent to
+<U221D> <exclam> <underscore> <dead_tilde> <UFBB6> <Arabic_hah> : "⋨"   # Precedes but not equivalent to
 <U221D> <exclam> <greater> <U0685>                              : "⊁"   # Does not succeed
-<U221D> <exclam> <greater> <UFBB9> <Arabic_hah>                 : "⊁"   # Does not succeed
+<U221D> <exclam> <greater> <UFBB6> <Arabic_hah>                 : "⊁"   # Does not succeed
 <U221D> <exclam> <less> <U0685>                                 : "⊀"   # Does not precede
-<U221D> <exclam> <less> <UFBB9> <Arabic_hah>                    : "⊀"   # Does not precede
+<U221D> <exclam> <less> <UFBB6> <Arabic_hah>                    : "⊀"   # Does not precede
 <U221D> <exclam> <Arabic_hah> <equal>                           : "≭"   # Not equivalent to
 <U221D> <greater> <U0685>                                       : "≽"   # Succeeds or equal to
-<U221D> <greater> <UFBB9> <Arabic_hah>                          : "≽"   # Succeeds or equal to
+<U221D> <greater> <UFBB6> <Arabic_hah>                          : "≽"   # Succeeds or equal to
 <U221D> <greater> <underscore> <U0685>                          : "≻"   # Succeeds
-<U221D> <greater> <underscore> <UFBB9> <Arabic_hah>             : "≻"   # Succeeds
+<U221D> <greater> <underscore> <UFBB6> <Arabic_hah>             : "≻"   # Succeeds
 <U221D> <greater> <dead_tilde> <U0685>                          : "≿"   # Succeeds or equivalent to
-<U221D> <greater> <dead_tilde> <UFBB9> <Arabic_hah>             : "≿"   # Succeeds or equivalent to
+<U221D> <greater> <dead_tilde> <UFBB6> <Arabic_hah>             : "≿"   # Succeeds or equivalent to
 <U221D> <greater> <minus> <U0685>                               : "⊱"   # Succeeds under relation
-<U221D> <greater> <minus> <UFBB9> <Arabic_hah>                  : "⊱"   # Succeeds under relation
+<U221D> <greater> <minus> <UFBB6> <Arabic_hah>                  : "⊱"   # Succeeds under relation
 <U221D> <greater> <slash> <U0685>                               : "⋡"   # Does not succeed nor equal
-<U221D> <greater> <slash> <UFBB9> <Arabic_hah>                  : "⋡"   # Does not succeed nor equal
+<U221D> <greater> <slash> <UFBB6> <Arabic_hah>                  : "⋡"   # Does not succeed nor equal
 <U221D> <less> <U0685>                                          : "≼"   # Precedes or equal to
-<U221D> <less> <UFBB9> <Arabic_hah>                             : "≼"   # Precedes or equal to
+<U221D> <less> <UFBB6> <Arabic_hah>                             : "≼"   # Precedes or equal to
 <U221D> <less> <underscore> <underscore> <U0685>                : "≺"   # Precedes
-<U221D> <less> <underscore> <underscore> <UFBB9> <Arabic_hah>   : "≺"   # Precedes
+<U221D> <less> <underscore> <underscore> <UFBB6> <Arabic_hah>   : "≺"   # Precedes
 <U221D> <less> <dead_tilde> <U0685>                             : "≾"   # Precedes or equivalent to
-<U221D> <less> <dead_tilde> <UFBB9> <Arabic_hah>                : "≾"   # Precedes or equivalent to
+<U221D> <less> <dead_tilde> <UFBB6> <Arabic_hah>                : "≾"   # Precedes or equivalent to
 <U221D> <less> <minus> <U0685>                                  : "⊰"   # Precedes under relation
-<U221D> <less> <minus> <UFBB9> <Arabic_hah>                     : "⊰"   # Precedes under relation
+<U221D> <less> <minus> <UFBB6> <Arabic_hah>                     : "⊰"   # Precedes under relation
 <U221D> <less> <slash> <U0685>                                  : "⋠"   # Does not precede nor equal
-<U221D> <less> <slash> <UFBB9> <Arabic_hah>                     : "⋠"   # Does not precede nor equal
+<U221D> <less> <slash> <UFBB6> <Arabic_hah>                     : "⋠"   # Does not precede nor equal
 <U221D> <Arabic_meem> <equal>                                   : "≞"   # Measured by
 <U221D> <minus> <U0685> <greater>                               : "⋟"   # Equal to or succeeds
-<U221D> <minus> <UFBB9> <Arabic_hah> <greater>                  : "⋟"   # Equal to or succeeds
+<U221D> <minus> <UFBB6> <Arabic_hah> <greater>                  : "⋟"   # Equal to or succeeds
 <U221D> <minus> <underscore> <U0685> <less>                     : "⋞"   # Equal to or precedes
-<U221D> <minus> <underscore> <UFBB9> <Arabic_hah> <less>        : "⋞"   # Equal to or precedes
+<U221D> <minus> <underscore> <UFBB6> <Arabic_hah> <less>        : "⋞"   # Equal to or precedes
 <U221D> <minus> <greater> <U0685>                               : "⋟"   # Equal to or succeeds
-<U221D> <minus> <greater> <UFBB9> <Arabic_hah>                  : "⋟"   # Equal to or succeeds
+<U221D> <minus> <greater> <UFBB6> <Arabic_hah>                  : "⋟"   # Equal to or succeeds
 <U221D> <minus> <less> <U0685>                                  : "⋞"   # Equal to or precedes
-<U221D> <minus> <less> <UFBB9> <Arabic_hah>                     : "⋞"   # Equal to or precedes
+<U221D> <minus> <less> <UFBB6> <Arabic_hah>                     : "⋞"   # Equal to or precedes
 <U221D> <notsign> <equal> <Arabic_hah>                          : "≭"   # Not quivalent to
 <U221D> <Arabic_hah> <equal>                                    : "≍"   # Equivalent to
 
@@ -299,15 +299,15 @@
 <U221D> <bracketright> <dead_circumflex> <Arabic_damma>     : "⊓"   # Square cap
 <U221D> <bracketright> <underscore> <Arabic_damma>          : "⊔"   # Square cup
 <U221D> <U0685> <Arabic_2>                                  : "⋑"   # Double superset
-<U221D> <UFBB9> <Arabic_hah> <Arabic_2>                     : "⋑"   # Double superset
+<U221D> <UFBB6> <Arabic_hah> <Arabic_2>                     : "⋑"   # Double superset
 <U221D> <U0685> <Arabic_2>                                  : "⋐"   # Double subset
-<U221D> <UFBB9> <Arabic_hah> <Arabic_2>                     : "⋐"   # Double subset
+<U221D> <UFBB6> <Arabic_hah> <Arabic_2>                     : "⋐"   # Double subset
 <U221D> <U0685> <U0685>                                     : "∁"   # Set complement
-<U221D> <UFBB9> <Arabic_hah> <UFBB9> <Arabic_hah>           : "∁"   # Set complement
+<U221D> <UFBB6> <Arabic_hah> <UFBB6> <Arabic_hah>           : "∁"   # Set complement
 <U221D> <U0685> <space>                                     : "⊃"   # Superset of
-<U221D> <UFBB9> <Arabic_hah> <space>                        : "⊃"   # Superset of
+<U221D> <UFBB6> <Arabic_hah> <space>                        : "⊃"   # Superset of
 <U221D> <U0685> <space>                                     : "⊂"   # Subset of
-<U221D> <UFBB9> <Arabic_hah> <space>                        : "⊂"   # Subset of
+<U221D> <UFBB6> <Arabic_hah> <space>                        : "⊂"   # Subset of
 <U221D> <dead_circumflex> <Arabic_2> <Arabic_damma>         : "⋒"   # Double intersection
 <U221D> <dead_circumflex> <Arabic_damma>                    : "⋂"   # N-Ary intersection
 <U221D> <dead_circumflex> <Arabic_damma>                    : "∩"   # Intersection
@@ -320,17 +320,17 @@
 <U221D> <Arabic_shadda> <plus> <space>                      : "∍"   # Small contains as member
 <U221D> <Arabic_shadda> <plus> <notsign>                    : "∌"   # Does not contain as member
 <U221D> <equal> <U0685>                                     : "⊇"   # Superset of or equal to
-<U221D> <equal> <UFBB9> <Arabic_hah>                        : "⊇"   # Superset of or equal to
+<U221D> <equal> <UFBB6> <Arabic_hah>                        : "⊇"   # Superset of or equal to
 <U221D> <equal> <underscore> <U0685>                        : "⊆"   # Subset of or equal to
-<U221D> <equal> <underscore> <UFBB9> <Arabic_hah>           : "⊆"   # Subset of or equal to
+<U221D> <equal> <underscore> <UFBB6> <Arabic_hah>           : "⊆"   # Subset of or equal to
 <U221D> <equal> <slash> <U0685>                             : "⊉"   # Neither a superset of nor equal to
-<U221D> <equal> <slash> <UFBB9> <Arabic_hah>                : "⊉"   # Neither a superset of nor equal to
+<U221D> <equal> <slash> <UFBB6> <Arabic_hah>                : "⊉"   # Neither a superset of nor equal to
 <U221D> <equal> <underscore> <slash> <U0685>                : "⊈"   # Neither a subset of nor equal to
-<U221D> <equal> <underscore> <slash> <UFBB9> <Arabic_hah>   : "⊈"   # Neither a subset of nor equal to
+<U221D> <equal> <underscore> <slash> <UFBB6> <Arabic_hah>   : "⊈"   # Neither a subset of nor equal to
 <U221D> <exclam> <U0685>                                    : "⊅"   # Not a superset of
-<U221D> <exclam> <UFBB9> <Arabic_hah>                       : "⊅"   # Not a superset of
+<U221D> <exclam> <UFBB6> <Arabic_hah>                       : "⊅"   # Not a superset of
 <U221D> <exclam> <underscore> <U0685>                       : "⊄"   # Not a subset of
-<U221D> <exclam> <underscore> <UFBB9> <Arabic_hah>          : "⊄"   # Not a subset of
+<U221D> <exclam> <underscore> <UFBB6> <Arabic_hah>          : "⊄"   # Not a subset of
 <U221D> <exclam> <minus> <Arabic_shadda>                    : "∉"   # Not an element of
 <U221D> <exclam> <plus> <Arabic_shadda>                     : "∌"   # Does not contain as member
 <U221D> <minus> <Arabic_shadda>                             : "∈"   # Element of
@@ -344,9 +344,9 @@
 <U221D> <plus> <underscore> <Arabic_damma>                  : "⊎"   # Multiset union
 <U221D> <slash> <Arabic_0>                                  : "∅"   # Empty set
 <U221D> <slash> <equal> <U0685>                             : "⊋"   # Superset of with not equal to
-<U221D> <slash> <equal> <UFBB9> <Arabic_hah>                : "⊋"   # Superset of with not equal to
+<U221D> <slash> <equal> <UFBB6> <Arabic_hah>                : "⊋"   # Superset of with not equal to
 <U221D> <slash> <equal> <underscore> <U0685>                : "⊊"   # Subset of with not equal to
-<U221D> <slash> <equal> <underscore> <UFBB9> <Arabic_hah>   : "⊊"   # Subset of with not equal to
+<U221D> <slash> <equal> <underscore> <UFBB6> <Arabic_hah>   : "⊊"   # Subset of with not equal to
 <U221D> <Arabic_damma> <asciicircum>                        : "⋂"   # N-Ary intersection
 <U221D> <Arabic_damma> <asciicircum>                        : "∩"   # Intersection
 <U221D> <Arabic_damma> <dead_circumflex>                    : "⋂"   # N-Ary intersection

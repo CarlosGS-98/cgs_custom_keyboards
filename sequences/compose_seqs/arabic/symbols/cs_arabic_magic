@@ -28,7 +28,7 @@
 <Multi_key> <U232C> <parenleft> <asterisk> <Arabic_3> <plus> <parenright>                                           : "🜵"   # Regulus-4
 <Multi_key> <U232C> <parenleft> <asterisk> <Arabic_sukun> <plus> <parenright>                                       : "🜯"   # Vinegar of antimony
 <Multi_key> <U232C> <parenleft> <asterisk> <minus> <minus> <U0685> <parenright>                                     : "🝒"   # Starred Trident
-<Multi_key> <U232C> <parenleft> <asterisk> <minus> <minus> <UFBB9> <Arabic_hah> <parenright>                        : "🝒"   # Starred Trident
+<Multi_key> <U232C> <parenleft> <asterisk> <minus> <minus> <UFBB6> <Arabic_hah> <parenright>                        : "🝒"   # Starred Trident
 <Multi_key> <U232C> <parenleft> <asterisk> <minus> <minus> <Arabic_shadda> <parenright>                             : "🝒"   # Starred Trident
 <Multi_key> <U232C> <parenleft> <asterisk> <minus> <Arabic_sukun> <parenright>                                      : "🜢"   # Sublimate of Copper (Copper(I) chloride [CuCl])
 <Multi_key> <U232C> <parenleft> <bar> <dead_stroke> <parenright>                                                    : "🝨"   # Crucible-4
@@ -112,7 +112,7 @@
 <Multi_key> <U232C> <parenleft> <Arabic_alef> <Arabic_ra> <parenright>                                              : "🜆"   # Aqua Regia (Nitrohydrochloric acid)
 <Multi_key> <U232C> <parenleft> <Arabic_alef> <Arabic_veh> <parenright>                                             : "🜈"   # Aqua Vitae (Dilute ethanol (aq))
 <Multi_key> <U232C> <parenleft> <U0685> <bar> <parenright>                                                          : "🝌"   # Calx
-<Multi_key> <U232C> <parenleft> <UFBB9> <Arabic_hah> <bar> <parenright>                                             : "🝌"   # Calx
+<Multi_key> <U232C> <parenleft> <UFBB6> <Arabic_hah> <bar> <parenright>                                             : "🝌"   # Calx
 <Multi_key> <U232C> <parenleft> <dead_stroke> <Arabic_alef> <Arabic_alef> <Arabic_alef> <parenright>                : "🝛"   # Mercury Amalgam
 <Multi_key> <U232C> <parenleft> <dead_stroke> <Arabic_alef> <Arabic_3> <parenright>                                 : "🝛"   # Mercury Amalgam
 <Multi_key> <U232C> <parenleft> <dead_stroke> <Arabic_ra> <parenright>                                              : "🝈"   # Tincture

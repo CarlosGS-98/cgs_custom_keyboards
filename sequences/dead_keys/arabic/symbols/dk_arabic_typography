@@ -70,13 +70,13 @@
 
 # Enclosed Latin Letters
 <U203B> <Arabic_tehmarbuta> <U0685>                             : "©"   # Copyright symbol
-<U203B> <Arabic_tehmarbuta> <UFBB9> <Arabic_hah>                : "©"   # Copyright symbol
+<U203B> <Arabic_tehmarbuta> <UFBB6> <Arabic_hah>                : "©"   # Copyright symbol
 <U203B> <Arabic_tehmarbuta> <Arabic_peh>                        : "℗"   # Sound copyright symbol
 <U203B> <Arabic_tehmarbuta> <underscore> <U0685>                : "🄯"   # Copyleft symbol
-<U203B> <Arabic_tehmarbuta> <underscore> <UFBB9> <Arabic_hah>   : "🄯"   # Copyleft symbol
+<U203B> <Arabic_tehmarbuta> <underscore> <UFBB6> <Arabic_hah>   : "🄯"   # Copyleft symbol
 <U203B> <Arabic_tehmarbuta> <Arabic_ra>                         : "®"   # Registered trademark symbol
 <U203B> <parenleft> <U0685> <parenright>                        : "©"   # Copyright symbol
-<U203B> <parenleft> <UFBB9> <Arabic_hah> <parenright>           : "©"   # Copyright symbol
+<U203B> <parenleft> <UFBB6> <Arabic_hah> <parenright>           : "©"   # Copyright symbol
 <U203B> <parenleft> <Arabic_peh> <parenright>                   : "℗"   # Sound copyright symbol
 <U203B> <parenleft> <Arabic_ra> <parenright>                    : "®"   # Registered trademark symbol
 
@@ -113,7 +113,7 @@
 <U203B> <colon> <Arabic_6>              : "⸽"   # Sexticolon
 <U203B> <colon> <Arabic_hah>            : "※"   # Reference mark
 <U203B> <equal> <U0685>                 : "⸿"   # Capitulum
-<U203B> <equal> <UFBB9> <Arabic_hah>    : "⸿"   # Capitulum
+<U203B> <equal> <UFBB6> <Arabic_hah>    : "⸿"   # Capitulum
 <U203B> <period> <Arabic_1>             : "․"   # One-dot leader
 <U203B> <period> <Arabic_2>             : "‥"   # Two-dot leader
 <U203B> <period> <Arabic_3>             : "…"   # Horizontal ellipsis
@@ -121,7 +121,7 @@
 <U203B> <period> <Arabic_5>             : "⁙"   # Five-dot punctuation
 <U203B> <plus> <Arabic_3>               : "⹋"   # Triple dagger
 <U203B> <U0685> <equal>                 : "⸿"   # Capitulum
-<U203B> <UFBB9> <Arabic_hah> <equal>    : "⸿"   # Capitulum
+<U203B> <UFBB6> <Arabic_hah> <equal>    : "⸿"   # Capitulum
 
 
 # OCR-A + MICR Controls/Codes (Non-Alphabetical Arabic)
@@ -137,9 +137,9 @@
 
 # Parentheses & Brackets
 <U203B> <greater> <U0685>               : "⸧"   # Right sideways U-Fence
-<U203B> <greater> <UFBB9> <Arabic_hah>  : "⸧"   # Right sideways U-Fence
+<U203B> <greater> <UFBB6> <Arabic_hah>  : "⸧"   # Right sideways U-Fence
 <U203B> <less> <U0685>                  : "⸦"   # Left sideways U-Fence
-<U203B> <less> <UFBB9> <Arabic_hah>     : "⸦"   # Left sideways U-Fence
+<U203B> <less> <UFBB6> <Arabic_hah>     : "⸦"   # Left sideways U-Fence
 
 ##################
 # [END OF RULES] #

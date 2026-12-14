@@ -3,7 +3,7 @@
 
 # Basic precomposed letter combinations
 <UFBB9> <U066E>                 : "پ"   # Pe
-<UFBB9> <Arabic_hah>            : "چ"   # Če
+<UFBB6> <Arabic_hah>            : "چ"   # Če
 <UFBB9> <Arabic_khah>           : "ڿ"
 <UFBB9> <Arabic_dal>            : "ࢮ"
 <UFBB9> <Arabic_seen>           : "ڛ"

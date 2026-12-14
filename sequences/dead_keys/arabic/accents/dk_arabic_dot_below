@@ -50,7 +50,7 @@
 <dead_belowdot> <dead_belowdiaeresis> <Arabic_jeem>                                     : "ࣆ"
 <dead_belowdot> <dead_abovedot> <dead_belowdiaeresis> <Arabic_tcheh>                    : "ڿ"
 <dead_belowdot> <dead_belowdiaeresis> <dead_abovedot> <Arabic_tcheh>                    : "ڿ"
-<dead_belowdot> <UFBB9> <Arabic_hah>                                                    : "ڇ"   # Sindhi Che
+<dead_belowdot> <UFBB6> <Arabic_hah>                                                    : "ڇ"   # Sindhi Che
 <dead_belowdot> <dead_belowdiaeresis> <Arabic_hah>                                      : "ݘ"
 <dead_belowdot> <dead_belowdiaeresis> <Arabic_dal>                                      : "ࢮ"
 <dead_belowdot> <dead_abovedot> <Arabic_ra>                                             : "ږ"

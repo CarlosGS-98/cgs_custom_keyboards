@@ -30,9 +30,9 @@
 
 # Fullwidth ISO-8859-1 Characters + Currency Symbols (Alphabetical)
 <Multi_key> <dollar> <dead_currency> <bar> <U0685>              : "￠"
-<Multi_key> <dollar> <dead_currency> <bar> <UFBB9> <Arabic_hah> : "￠"
+<Multi_key> <dollar> <dead_currency> <bar> <UFBB6> <Arabic_hah> : "￠"
 <Multi_key> <dollar> <dead_currency> <U0685> <bar>              : "￠"
-<Multi_key> <dollar> <dead_currency> <UFBB9> <Arabic_hah> <bar> : "￠"
+<Multi_key> <dollar> <dead_currency> <UFBB6> <Arabic_hah> <bar> : "￠"
 <Multi_key> <dollar> <dead_currency> <minus> <Arabic_lam>       : "￡"
 <Multi_key> <dollar> <dead_currency> <Arabic_lam> <minus>       : "￡"
 <Multi_key> <dollar> <dead_currency> <minus> <Arabic_waw>       : "￦"
