@@ -1,0 +1,240 @@
+# Arabic Abjad | Numerals Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing cross-linguistic numeral symbols
+# > that can be input with Arabic characters
+# > by using the "Logic + Math Symbols" dead key (<U221D>)
+# > in conjunction with the Compose Key (<Multi_key>).
+#
+# [Main sources]:
+#   - https://en.wikipedia.org/wiki/Numerals_in_Unicode
+#   - https://en.wikipedia.org/wiki/Indic_Siyaq_Numbers
+#   - https://en.wikipedia.org/wiki/Ottoman_Siyaq_Numbers
+#   - https://en.wikipedia.org/wiki/Rumi_Numeral_Symbols
+#
+# [NOTE]: All the rules listed below terminate with a space (<space>)
+#         to allow to type all numeral signs found in Unicode.
+#
+
+# Counting Rod Numerals/Tally Marks (Non-Alphabetical Arabic)
+#
+# [Main source]: https://en.wikipedia.org/wiki/Counting_Rod_Numerals
+#
+<Multi_key> <U221D> <Arabic_1> <space>              : "𝍷"   # Tally Mark 1
+<Multi_key> <U221D> <Arabic_5> <space>              : "𝍸"   # Tally Mark 5
+<Multi_key> <U221D> <bar> <space>                   : "𝍩"   # Counting rod Tens 1
+<Multi_key> <U221D> <bar> <Arabic_2> <space>        : "𝍪"   # Counting rod Tens 2
+<Multi_key> <U221D> <bar> <Arabic_3> <space>        : "𝍫"   # Counting rod Tens 3
+<Multi_key> <U221D> <bar> <Arabic_4> <space>        : "𝍬"   # Counting rod Tens 4
+<Multi_key> <U221D> <bar> <Arabic_5> <space>        : "𝍭"   # Counting rod Tens 5
+<Multi_key> <U221D> <bar> <Arabic_6> <space>        : "𝍮"   # Counting rod Tens 6
+<Multi_key> <U221D> <bar> <Arabic_7> <space>        : "𝍯"   # Counting rod Tens 7
+<Multi_key> <U221D> <bar> <Arabic_8> <space>        : "𝍰"   # Counting rod Tens 8
+<Multi_key> <U221D> <bar> <Arabic_9> <space>        : "𝍱"   # Counting rod Tens 9
+<Multi_key> <U221D> <Arabic_2> <bar> <space>        : "𝍪"   # Counting rod Tens 2
+<Multi_key> <U221D> <Arabic_2> <underscore> <space> : "𝍡"   # Counting rod Unit 2
+<Multi_key> <U221D> <Arabic_3> <bar> <space>        : "𝍫"   # Counting rod Tens 3
+<Multi_key> <U221D> <Arabic_3> <underscore> <space> : "𝍢"   # Counting rod Unit 3
+<Multi_key> <U221D> <Arabic_4> <bar> <space>        : "𝍬"   # Counting rod Tens 4
+<Multi_key> <U221D> <Arabic_4> <underscore> <space> : "𝍣"   # Counting rod Unit 4
+<Multi_key> <U221D> <Arabic_5> <bar> <space>        : "𝍭"   # Counting rod Tens 5
+<Multi_key> <U221D> <Arabic_5> <underscore> <space> : "𝍤"   # Counting rod Unit 5
+<Multi_key> <U221D> <Arabic_6> <bar> <space>        : "𝍮"   # Counting rod Tens 6
+<Multi_key> <U221D> <Arabic_6> <underscore> <space> : "𝍥"   # Counting rod Unit 6
+<Multi_key> <U221D> <Arabic_7> <bar> <space>        : "𝍯"   # Counting rod Tens 7
+<Multi_key> <U221D> <Arabic_7> <underscore> <space> : "𝍦"   # Counting rod Unit 7
+<Multi_key> <U221D> <Arabic_8> <bar> <space>        : "𝍰"   # Counting rod Tens 8
+<Multi_key> <U221D> <Arabic_8> <underscore> <space> : "𝍧"   # Counting rod Unit 8
+<Multi_key> <U221D> <Arabic_9> <bar> <space>        : "𝍱"   # Counting rod Tens 9
+<Multi_key> <U221D> <Arabic_9> <underscore> <space> : "𝍨"   # Counting rod Unit 9
+<Multi_key> <U221D> <plus> <Arabic_1> <space>       : "𝍲"   # Ideographic Tally Mark 1
+<Multi_key> <U221D> <plus> <Arabic_2> <space>       : "𝍳"   # Ideographic Tally Mark 2
+<Multi_key> <U221D> <plus> <Arabic_3> <space>       : "𝍴"   # Ideographic Tally Mark 3
+<Multi_key> <U221D> <plus> <Arabic_4> <space>       : "𝍵"   # Ideographic Tally Mark 4
+<Multi_key> <U221D> <plus> <Arabic_5> <space>       : "𝍶"   # Ideographic Tally Mark 5
+<Multi_key> <U221D> <underscore> <space>            : "𝍠"   # Counting rod Unit 1
+<Multi_key> <U221D> <underscore> <Arabic_2> <space> : "𝍡"   # Counting rod Unit 2
+<Multi_key> <U221D> <underscore> <Arabic_3> <space> : "𝍢"   # Counting rod Unit 3
+<Multi_key> <U221D> <underscore> <Arabic_4> <space> : "𝍣"   # Counting rod Unit 4
+<Multi_key> <U221D> <underscore> <Arabic_5> <space> : "𝍤"   # Counting rod Unit 5
+<Multi_key> <U221D> <underscore> <Arabic_6> <space> : "𝍥"   # Counting rod Unit 6
+<Multi_key> <U221D> <underscore> <Arabic_7> <space> : "𝍦"   # Counting rod Unit 7
+<Multi_key> <U221D> <underscore> <Arabic_8> <space> : "𝍧"   # Counting rod Unit 8
+<Multi_key> <U221D> <underscore> <Arabic_9> <space> : "𝍨"   # Counting rod Unit 9
+
+
+# Indic Siyaq Numerals
+<Multi_key> <U221D> <Arabic_yeh> <dollar> <space>                                                                       : "𞲰"   # Indic Siyaq Rupee Mark
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_0> <space>                                                                     : "𞲬"   # Indic Siyaq Placeholder
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <slash> <Arabic_4> <space>                                                  : "𞲭"   # Indic Siyaq ¼
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <slash> <Arabic_2> <space>                                                  : "𞲮"   # Indic Siyaq ½
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_3> <slash> <Arabic_4> <space>                                                  : "𞲯"   # Indic Siyaq ¾
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <space>                                                                     : "𞱱"   # Indic Siyaq 1
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_alef> <Arabic_1> <space>                                                       : "𞲣"   # Indic Siyaq Prefixed 1
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_beh> <Arabic_1> <space>                                                        : "𞲱"   # Indic Siyaq Alternate 1
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_2> <space>                                                                     : "𞱲"   # Indic Siyaq 2
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_alef> <Arabic_2> <space>                                                       : "𞲤"   # Indic Siyaq Prefixed 2
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_beh> <Arabic_2> <space>                                                        : "𞲲"   # Indic Siyaq Alternate 2
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_3> <space>                                                                     : "𞱳"   # Indic Siyaq 3
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_alef> <Arabic_3> <space>                                                       : "𞲥"   # Indic Siyaq Prefixed 3
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_4> <space>                                                                     : "𞱴"   # Indic Siyaq 4
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_alef> <Arabic_4> <space>                                                       : "𞲦"   # Indic Siyaq Prefixed 4
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_5> <space>                                                                     : "𞱵"   # Indic Siyaq 5
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_alef> <Arabic_5> <space>                                                       : "𞲧"   # Indic Siyaq Prefixed 5
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_6> <space>                                                                     : "𞱶"   # Indic Siyaq 6
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_alef> <Arabic_6> <space>                                                       : "𞲨"   # Indic Siyaq Prefixed 6
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_7> <space>                                                                     : "𞱷"   # Indic Siyaq 7
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_alef> <Arabic_7> <space>                                                       : "𞲩"   # Indic Siyaq Prefixed 7
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_8> <space>                                                                     : "𞱸"   # Indic Siyaq 8
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_alef> <Arabic_8> <space>                                                       : "𞲪"   # Indic Siyaq Prefixed 8
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_9> <space>                                                                     : "𞱹"   # Indic Siyaq 9
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_alef> <Arabic_9> <space>                                                       : "𞲫"   # Indic Siyaq Prefixed 9
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <Arabic_0> <space>                                                          : "𞱺"   # Indic Siyaq 10
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_2> <Arabic_0> <space>                                                          : "𞱻"   # Indic Siyaq 20
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_3> <Arabic_0> <space>                                                          : "𞱼"   # Indic Siyaq 30
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_4> <Arabic_0> <space>                                                          : "𞱽"   # Indic Siyaq 40
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_5> <Arabic_0> <space>                                                          : "𞱾"   # Indic Siyaq 50
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_6> <Arabic_0> <space>                                                          : "𞱿"   # Indic Siyaq 60
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_7> <Arabic_0> <space>                                                          : "𞲀"   # Indic Siyaq 70
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_8> <Arabic_0> <space>                                                          : "𞲁"   # Indic Siyaq 80
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_9> <Arabic_0> <space>                                                          : "𞲂"   # Indic Siyaq 90
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <Arabic_0> <Arabic_0> <space>                                               : "𞲃"   # Indic Siyaq 100
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_2> <Arabic_0> <Arabic_0> <space>                                               : "𞲄"   # Indic Siyaq 200
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_3> <Arabic_0> <Arabic_0> <space>                                               : "𞲅"   # Indic Siyaq 300
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_4> <Arabic_0> <Arabic_0> <space>                                               : "𞲆"   # Indic Siyaq 400
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_5> <Arabic_0> <Arabic_0> <space>                                               : "𞲇"   # Indic Siyaq 500
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_6> <Arabic_0> <Arabic_0> <space>                                               : "𞲈"   # Indic Siyaq 600
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_7> <Arabic_0> <Arabic_0> <space>                                               : "𞲉"   # Indic Siyaq 700
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_8> <Arabic_0> <Arabic_0> <space>                                               : "𞲊"   # Indic Siyaq 800
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_9> <Arabic_0> <Arabic_0> <space>                                               : "𞲋"   # Indic Siyaq 900
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <Arabic_0> <Arabic_0> <Arabic_0> <space>                                    : "𞲌"   # Indic Siyaq 1000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_2> <Arabic_0> <Arabic_0> <Arabic_0> <space>                                    : "𞲍"   # Indic Siyaq 2000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_3> <Arabic_0> <Arabic_0> <Arabic_0> <space>                                    : "𞲎"   # Indic Siyaq 3000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_4> <Arabic_0> <Arabic_0> <Arabic_0> <space>                                    : "𞲏"   # Indic Siyaq 4000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_5> <Arabic_0> <Arabic_0> <Arabic_0> <space>                                    : "𞲐"   # Indic Siyaq 5000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_6> <Arabic_0> <Arabic_0> <Arabic_0> <space>                                    : "𞲑"   # Indic Siyaq 6000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_7> <Arabic_0> <Arabic_0> <Arabic_0> <space>                                    : "𞲒"   # Indic Siyaq 7000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_8> <Arabic_0> <Arabic_0> <Arabic_0> <space>                                    : "𞲓"   # Indic Siyaq 8000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_9> <Arabic_0> <Arabic_0> <Arabic_0> <space>                                    : "𞲔"   # Indic Siyaq 9000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                         : "𞲕"   # Indic Siyaq 10000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_beh> <Arabic_1> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>            : "𞲳"   # Indic Siyaq Alternate 10000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_2> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                         : "𞲖"   # Indic Siyaq 20000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_3> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                         : "𞲗"   # Indic Siyaq 30000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_4> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                         : "𞲘"   # Indic Siyaq 40000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_5> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                         : "𞲙"   # Indic Siyaq 50000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_6> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                         : "𞲚"   # Indic Siyaq 60000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_7> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                         : "𞲛"   # Indic Siyaq 70000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_8> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                         : "𞲜"   # Indic Siyaq 80000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_9> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                         : "𞲝"   # Indic Siyaq 90000
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>              : "𞲞"   # Indic Siyaq 100000 (Lakh)
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <at> <space>         : "𞲠"   # Indic Siyaq Lakh Mark
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <Arabic_0> <dead_circumflex> <Arabic_5> <at> <space>                        : "𞲠"   # Indic Siyaq Lakh Mark
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_beh> <Arabic_1> <Arabic_0> <dead_circumflex> <Arabic_5> <at> <space>           : "𞲴"   # Indic Siyaq Alternate Lakh Mark
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_2> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>              : "𞲟"   # Indic Siyaq 200000 (Lakhan)
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>   : "𞲡"   # Indic Siyaq Karor (10⁶)
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_1> <Arabic_0> <dead_circumflex> <Arabic_6> <space>                             : "𞲡"   # Indic Siyaq Karor (10⁶)
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_2> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>   : "𞲢"   # Indic Siyaq Karoran (2 × 10⁶)
+<Multi_key> <U221D> <Arabic_yeh> <Arabic_2> <asterisk> <Arabic_1> <Arabic_0> <dead_circumflex> <Arabic_6> <space>       : "𞲢"   # Indic Siyaq Karoran (2 × 10⁶)
+
+
+# Ottoman Siyaq Numerals
+<Multi_key> <U221D> <Arabic_teh> <Arabic_1> <slash> <Arabic_6> <space>                                          : "𞴽"   # Ottoman Siyaq ⅙
+<Multi_key> <U221D> <Arabic_teh> <Arabic_1> <slash> <Arabic_2> <space>                                          : "𞴼"   # Ottoman Siyaq ½
+<Multi_key> <U221D> <Arabic_teh> <Arabic_1> <space>                                                             : "𞴁"   # Ottoman Siyaq 1
+<Multi_key> <U221D> <Arabic_teh> <Arabic_2> <space>                                                             : "𞴂"   # Ottoman Siyaq 2
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_2> <space>                                                : "𞴯"   # Ottoman Siyaq Alternate 2
+<Multi_key> <U221D> <Arabic_teh> <Arabic_3> <space>                                                             : "𞴃"   # Ottoman Siyaq 3
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_3> <space>                                                : "𞴰"   # Ottoman Siyaq Alternate 3
+<Multi_key> <U221D> <Arabic_teh> <Arabic_4> <space>                                                             : "𞴄"   # Ottoman Siyaq 4
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_4> <space>                                                : "𞴱"   # Ottoman Siyaq Alternate 4
+<Multi_key> <U221D> <Arabic_teh> <Arabic_5> <space>                                                             : "𞴅"   # Ottoman Siyaq 5
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_5> <space>                                                : "𞴲"   # Ottoman Siyaq Alternate 5
+<Multi_key> <U221D> <Arabic_teh> <Arabic_6> <space>                                                             : "𞴆"   # Ottoman Siyaq 6
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_6> <space>                                                : "𞴳"   # Ottoman Siyaq Alternate 6
+<Multi_key> <U221D> <Arabic_teh> <Arabic_7> <space>                                                             : "𞴇"   # Ottoman Siyaq 7
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_7> <space>                                                : "𞴴"   # Ottoman Siyaq Alternate 7
+<Multi_key> <U221D> <Arabic_teh> <Arabic_8> <space>                                                             : "𞴈"   # Ottoman Siyaq 8
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_8> <space>                                                : "𞴵"   # Ottoman Siyaq Alternate 8
+<Multi_key> <U221D> <Arabic_teh> <Arabic_9> <space>                                                             : "𞴉"   # Ottoman Siyaq 9
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_9> <space>                                                : "𞴶"   # Ottoman Siyaq Alternate 9
+<Multi_key> <U221D> <Arabic_teh> <Arabic_1> <Arabic_0> <space>                                                  : "𞴊"   # Ottoman Siyaq 10
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_1> <Arabic_0> <space>                                     : "𞴷"   # Ottoman Siyaq Alternate 10
+<Multi_key> <U221D> <Arabic_teh> <Arabic_2> <Arabic_0> <space>                                                  : "𞴋"   # Ottoman Siyaq 20
+<Multi_key> <U221D> <Arabic_teh> <Arabic_3> <Arabic_0> <space>                                                  : "𞴌"   # Ottoman Siyaq 30
+<Multi_key> <U221D> <Arabic_teh> <Arabic_4> <Arabic_0> <space>                                                  : "𞴍"   # Ottoman Siyaq 40
+<Multi_key> <U221D> <Arabic_teh> <Arabic_5> <Arabic_0> <space>                                                  : "𞴎"   # Ottoman Siyaq 50
+<Multi_key> <U221D> <Arabic_teh> <Arabic_6> <Arabic_0> <space>                                                  : "𞴏"   # Ottoman Siyaq 60
+<Multi_key> <U221D> <Arabic_teh> <Arabic_7> <Arabic_0> <space>                                                  : "𞴐"   # Ottoman Siyaq 70
+<Multi_key> <U221D> <Arabic_teh> <Arabic_8> <Arabic_0> <space>                                                  : "𞴑"   # Ottoman Siyaq 80
+<Multi_key> <U221D> <Arabic_teh> <Arabic_9> <Arabic_0> <space>                                                  : "𞴒"   # Ottoman Siyaq 90
+<Multi_key> <U221D> <Arabic_teh> <Arabic_1> <Arabic_0> <Arabic_0> <space>                                       : "𞴓"   # Ottoman Siyaq 100
+<Multi_key> <U221D> <Arabic_teh> <Arabic_2> <Arabic_0> <Arabic_0> <space>                                       : "𞴔"   # Ottoman Siyaq 200
+<Multi_key> <U221D> <Arabic_teh> <Arabic_3> <Arabic_0> <Arabic_0> <space>                                       : "𞴕"   # Ottoman Siyaq 300
+<Multi_key> <U221D> <Arabic_teh> <Arabic_4> <Arabic_0> <Arabic_0> <space>                                       : "𞴖"   # Ottoman Siyaq 400
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_4> <Arabic_0> <Arabic_0> <space>                          : "𞴸"   # Ottoman Siyaq Alternate 400
+<Multi_key> <U221D> <Arabic_teh> <Arabic_5> <Arabic_0> <Arabic_0> <space>                                       : "𞴗"   # Ottoman Siyaq 500
+<Multi_key> <U221D> <Arabic_teh> <Arabic_6> <Arabic_0> <Arabic_0> <space>                                       : "𞴘"   # Ottoman Siyaq 600
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_6> <Arabic_0> <Arabic_0> <space>                          : "𞴹"   # Ottoman Siyaq Alternate 600
+<Multi_key> <U221D> <Arabic_teh> <Arabic_7> <Arabic_0> <Arabic_0> <space>                                       : "𞴙"   # Ottoman Siyaq 700
+<Multi_key> <U221D> <Arabic_teh> <Arabic_8> <Arabic_0> <Arabic_0> <space>                                       : "𞴚"   # Ottoman Siyaq 800
+<Multi_key> <U221D> <Arabic_teh> <Arabic_9> <Arabic_0> <Arabic_0> <space>                                       : "𞴛"   # Ottoman Siyaq 900
+<Multi_key> <U221D> <Arabic_teh> <Arabic_1> <Arabic_0> <Arabic_0> <Arabic_0> <space>                            : "𞴜"   # Ottoman Siyaq 1000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_2> <Arabic_0> <Arabic_0> <Arabic_0> <space>                            : "𞴝"   # Ottoman Siyaq 2000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_2> <Arabic_0> <Arabic_0> <Arabic_0> <space>               : "𞴺"   # Ottoman Siyaq Alternate 2000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_3> <Arabic_0> <Arabic_0> <Arabic_0> <space>                            : "𞴞"   # Ottoman Siyaq 3000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_4> <Arabic_0> <Arabic_0> <Arabic_0> <space>                            : "𞴟"   # Ottoman Siyaq 4000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_5> <Arabic_0> <Arabic_0> <Arabic_0> <space>                            : "𞴠"   # Ottoman Siyaq 5000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_6> <Arabic_0> <Arabic_0> <Arabic_0> <space>                            : "𞴡"   # Ottoman Siyaq 6000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_7> <Arabic_0> <Arabic_0> <Arabic_0> <space>                            : "𞴢"   # Ottoman Siyaq 7000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_8> <Arabic_0> <Arabic_0> <Arabic_0> <space>                            : "𞴣"   # Ottoman Siyaq 8000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_9> <Arabic_0> <Arabic_0> <Arabic_0> <space>                            : "𞴤"   # Ottoman Siyaq 9000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_1> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                 : "𞴥"   # Ottoman Siyaq 10000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_beh> <Arabic_1> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>    : "𞴻"   # Ottoman Siyaq Alternate 10000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_2> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                 : "𞴦"   # Ottoman Siyaq 20000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_3> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                 : "𞴧"   # Ottoman Siyaq 30000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_4> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                 : "𞴨"   # Ottoman Siyaq 40000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_5> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                 : "𞴩"   # Ottoman Siyaq 50000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_6> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                 : "𞴪"   # Ottoman Siyaq 60000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_7> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                 : "𞴫"   # Ottoman Siyaq 70000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_8> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                 : "𞴬"   # Ottoman Siyaq 80000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_9> <Arabic_0> <Arabic_0> <Arabic_0> <Arabic_0> <space>                 : "𞴭"   # Ottoman Siyaq 90000
+<Multi_key> <U221D> <Arabic_teh> <Arabic_1> <Arabic_0> <dead_circumflex> <Arabic_5> <at> <space>                : "𞴮"   # Ottoman Siyaq Marratan
+
+
+# Rumi Numerals
+<Multi_key> <U221D> <Arabic_ra> <Arabic_1> <slash> <Arabic_4> <space>       : "𐹼"   # Rumi ¼
+<Multi_key> <U221D> <Arabic_ra> <Arabic_1> <slash> <Arabic_3> <space>       : "𐹽"   # Rumi ⅓
+<Multi_key> <U221D> <Arabic_ra> <Arabic_1> <slash> <Arabic_2> <space>       : "𐹻"   # Rumi ½
+<Multi_key> <U221D> <Arabic_ra> <Arabic_2> <slash> <Arabic_3> <space>       : "𐹾"   # Rumi ⅔
+<Multi_key> <U221D> <Arabic_ra> <Arabic_1> <space>                          : "𐹠"   # Rumi 1
+<Multi_key> <U221D> <Arabic_ra> <Arabic_2> <space>                          : "𐹡"   # Rumi 2
+<Multi_key> <U221D> <Arabic_ra> <Arabic_3> <space>                          : "𐹢"   # Rumi 3
+<Multi_key> <U221D> <Arabic_ra> <Arabic_4> <space>                          : "𐹣"   # Rumi 4
+<Multi_key> <U221D> <Arabic_ra> <Arabic_5> <space>                          : "𐹤"   # Rumi 5
+<Multi_key> <U221D> <Arabic_ra> <Arabic_6> <space>                          : "𐹥"   # Rumi 6
+<Multi_key> <U221D> <Arabic_ra> <Arabic_7> <space>                          : "𐹦"   # Rumi 7
+<Multi_key> <U221D> <Arabic_ra> <Arabic_8> <space>                          : "𐹧"   # Rumi 8
+<Multi_key> <U221D> <Arabic_ra> <Arabic_9> <space>                          : "𐹨"   # Rumi 9
+<Multi_key> <U221D> <Arabic_ra> <Arabic_1> <Arabic_0> <space>               : "𐹩"   # Rumi 10
+<Multi_key> <U221D> <Arabic_ra> <Arabic_2> <Arabic_0> <space>               : "𐹪"   # Rumi 20
+<Multi_key> <U221D> <Arabic_ra> <Arabic_3> <Arabic_0> <space>               : "𐹫"   # Rumi 30
+<Multi_key> <U221D> <Arabic_ra> <Arabic_4> <Arabic_0> <space>               : "𐹬"   # Rumi 40
+<Multi_key> <U221D> <Arabic_ra> <Arabic_5> <Arabic_0> <space>               : "𐹭"   # Rumi 50
+<Multi_key> <U221D> <Arabic_ra> <Arabic_6> <Arabic_0> <space>               : "𐹮"   # Rumi 60
+<Multi_key> <U221D> <Arabic_ra> <Arabic_7> <Arabic_0> <space>               : "𐹯"   # Rumi 70
+<Multi_key> <U221D> <Arabic_ra> <Arabic_8> <Arabic_0> <space>               : "𐹰"   # Rumi 80
+<Multi_key> <U221D> <Arabic_ra> <Arabic_9> <Arabic_0> <space>               : "𐹱"   # Rumi 90
+<Multi_key> <U221D> <Arabic_ra> <Arabic_1> <Arabic_0> <Arabic_0> <space>    : "𐹲"   # Rumi 100
+<Multi_key> <U221D> <Arabic_ra> <Arabic_2> <Arabic_0> <Arabic_0> <space>    : "𐹳"   # Rumi 200
+<Multi_key> <U221D> <Arabic_ra> <Arabic_3> <Arabic_0> <Arabic_0> <space>    : "𐹴"   # Rumi 300
+<Multi_key> <U221D> <Arabic_ra> <Arabic_4> <Arabic_0> <Arabic_0> <space>    : "𐹵"   # Rumi 400
+<Multi_key> <U221D> <Arabic_ra> <Arabic_5> <Arabic_0> <Arabic_0> <space>    : "𐹶"   # Rumi 500
+<Multi_key> <U221D> <Arabic_ra> <Arabic_6> <Arabic_0> <Arabic_0> <space>    : "𐹷"   # Rumi 600
+<Multi_key> <U221D> <Arabic_ra> <Arabic_7> <Arabic_0> <Arabic_0> <space>    : "𐹸"   # Rumi 700
+<Multi_key> <U221D> <Arabic_ra> <Arabic_8> <Arabic_0> <Arabic_0> <space>    : "𐹹"   # Rumi 800
+<Multi_key> <U221D> <Arabic_ra> <Arabic_9> <Arabic_0> <Arabic_0> <space>    : "𐹺"   # Rumi 900
+
+##################
+# [END OF RULES] #
+##################

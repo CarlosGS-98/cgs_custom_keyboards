@@ -147,18 +147,33 @@
 <U221D> <bar> <U03FB>                   : "⋔"   # Pitchfork
 <U221D> <U03FA> <bar>                   : "⋔"   # Pitchfork
 <U221D> <U03FB> <bar>                   : "⋔"   # Pitchfork
-<U221D> <equal> <Greek_GAMMA>           : "≎"   # Geomatrically equivalent to
-<U221D> <equal> <Greek_gamma>           : "≎"   # Geomatrically equivalent to
+<U221D> <equal> <Greek_GAMMA>           : "≎"   # Geometrically equivalent to
+<U221D> <equal> <Greek_gamma>           : "≎"   # Geometrically equivalent to
 <U221D> <equal> <minus> <Greek_GAMMA>   : "≏"   # Difference between
 <U221D> <equal> <minus> <Greek_gamma>   : "≏"   # Difference between
 <U221D> <equal> <U0376>                 : "≚"   # Equiangular to
 <U221D> <equal> <U0377>                 : "≚"   # Equiangular to
-<U221D> <Greek_GAMMA> <equal>           : "≎"   # Geomatrically equivalent to
-<U221D> <Greek_gamma> <equal>           : "≎"   # Geomatrically equivalent to
+<U221D> <Greek_GAMMA> <equal>           : "≎"   # Geometrically equivalent to
+<U221D> <Greek_gamma> <equal>           : "≎"   # Geometrically equivalent to
 <U221D> <minus> <equal> <Greek_GAMMA>   : "≏"   # Difference between
 <U221D> <minus> <equal> <Greek_gamma>   : "≏"   # Difference between
 <U221D> <U0376> <equal>                 : "≚"   # Equiangular to
 <U221D> <U0377> <equal>                 : "≚"   # Equiangular to
+
+
+# Leibnizian mathematical operators
+<U221D> <Greek_LAMBDA> <asterisk> <space>           : "𜻲"   # Leibnizian Multiplication sign
+<U221D> <Greek_lambda> <asterisk> <space>           : "𜻲"   # Leibnizian Multiplication sign
+<U221D> <Greek_LAMBDA> <asterisk> <slash> <space>   : "𜻳"   # Leibnizian Multiplication-division sign
+<U221D> <Greek_lambda> <asterisk> <slash> <space>   : "𜻳"   # Leibnizian Multiplication-division sign
+<U221D> <Greek_LAMBDA> <bar> <dead_breve> <space>   : "𜻴"   # Leibnizian Fraction Reduction-1
+<U221D> <Greek_lambda> <bar> <dead_breve> <space>   : "𜻴"   # Leibnizian Fraction Reduction-1
+<U221D> <Greek_LAMBDA> <bar> <parenleft> <space>    : "𜻵"   # Leibnizian Fraction Reduction-2
+<U221D> <Greek_lambda> <bar> <parenleft> <space>    : "𜻵"   # Leibnizian Fraction Reduction-2
+<U221D> <Greek_LAMBDA> <slash> <space>              : "𜻱"   # Leibnizian Division sign
+<U221D> <Greek_lambda> <slash> <space>              : "𜻱"   # Leibnizian Division sign
+<U221D> <Greek_LAMBDA> <slash> <asterisk> <space>   : "𜻳"   # Leibnizian Multiplication-division sign
+<U221D> <Greek_lambda> <slash> <asterisk> <space>   : "𜻳"   # Leibnizian Multiplication-division sign
 
 
 # Letterlike mathematical operators
@@ -231,6 +246,12 @@
 <U221D> <U0377> <3>                             : "∛"   # Cubic root
 <U221D> <U0376> <4>                             : "∜"   # Fourth root
 <U221D> <U0377> <4>                             : "∜"   # Fourth root
+<U221D> <U0376> <U0376> <space>                 : "𜻝"   # Square root × 2 (4ᵗʰ Root)
+<U221D> <U0377> <U0377> <space>                 : "𜻝"   # Square root × 2 (4ᵗʰ Root)
+<U221D> <U0376> <U0376> <U0376> <space>         : "𜻞"   # Square root × 3 (8ᵗʰ Root)
+<U221D> <U0377> <U0377> <U0377> <space>         : "𜻞"   # Square root × 3 (8ᵗʰ Root)
+<U221D> <U0376> <U0376> <U0376> <U0376> <space> : "𜻟"   # Square root × 4 (16ᵗʰ Root)
+<U221D> <U0377> <U0377> <U0377> <U0377> <space> : "𜻟"   # Square root × 4 (16ᵗʰ Root)
 
 
 # Proof notation

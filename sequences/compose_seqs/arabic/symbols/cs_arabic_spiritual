@@ -1,0 +1,79 @@
+# Arabic Abjad | Religious & Spiritual Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing religious and spiritual symbols
+# > that can be input with Arabic characters
+# > by using the "Miscellaneous Symbols" dead key (<U232C>)
+# > in conjunction with the Compose Key (<Multi_key>).
+#
+# [Main source]: https://en.wikipedia.org/wiki/Religious_and_political_symbols_in_Unicode
+#
+# [NOTE]: All symbols listed here are enclosed inside double angled brackets.
+#
+
+# Chinese Folk Religion Symbols
+#
+# [NOTE]: All symbols present on this section
+# are input with their Xiao'erjing transcriptions
+# enclosed inside double angled brackets.
+#
+<Multi_key> <U232C> <less> <less> <Arabic_theh> <Arabic_kasra> <greater> <greater>                                                                                                      : "🉣"   # Chinese Symbol for Happiness (喜/Xǐ)
+<Multi_key> <U232C> <less> <less> <Arabic_sheen> <Arabic_kasra> <Arabic_waw> <Arabic_sukun> <greater> <greater>                                                                         : "🉢"   # Chinese Symbol for Longevity (壽/Shòu)
+<Multi_key> <U232C> <less> <less> <Arabic_sheen> <Arabic_damma> <Arabic_waw> <Arabic_fatha> <Arabic_alef> <Arabic_noon> <Arabic_sukun> <Arabic_theh> <Arabic_kasra> <greater> <greater> : "🉤"   # Chinese Symbol for Love & Marriage (囍/Shuāngxǐ)
+<Multi_key> <U232C> <less> <less> <U069E> <Arabic_fatha> <Farsi_yeh> <Arabic_sukun> <greater> <greater>                                                                                 : "🉥"   # Chinese Symbol for Wealth (財/Cái)
+<Multi_key> <U232C> <less> <less> <UFBB6> <Arabic_sad> <Arabic_fatha> <Farsi_yeh> <Arabic_sukun> <greater> <greater>                                                                    : "🉥"   # Chinese Symbol for Wealth (財/Cái)
+<Multi_key> <U232C> <less> <less> <Arabic_feh> <Arabic_damma> <greater> <greater>                                                                                                       : "🉠"   # Chinese Symbol for Luck & Fortune (福/Fú)
+<Multi_key> <U232C> <less> <less> <Arabic_lam> <Arabic_damma> <greater> <greater>                                                                                                       : "🉡"   # Chinese Symbol for Prosperity (祿/Lù)
+
+
+# Crosses (Non-Alphabetical Arabic)
+<Multi_key> <U232C> <less> <less> <bar> <plus> <asterisk> <Arabic_3> <greater> <greater>    : "🕇"  # Heavy Latin Cross
+<Multi_key> <U232C> <less> <less> <bar> <plus> <Arabic_sukun> <greater> <greater>           : "🕈"  # Celtic Cross
+<Multi_key> <U232C> <less> <less> <Arabic_sukun> <Arabic_3> <greater> <greater>             : "♰"  # West Syriac Cross
+<Multi_key> <U232C> <less> <less> <Arabic_sukun> <Arabic_4> <greater> <greater>             : "♱"  # East Syriac Cross
+<Multi_key> <U232C> <less> <less> <Arabic_sukun> <plus> <greater> <greater>                 : "🕀"  # Circled Cross Pommee
+<Multi_key> <U232C> <less> <less> <plus> <Arabic_2> <greater> <greater>                     : "☨"  # Cross Of Lorraine
+<Multi_key> <U232C> <less> <less> <plus> <Arabic_3> <greater> <greater>                     : "☦︎"  # Orthodox Cross
+<Multi_key> <U232C> <less> <less> <plus> <asterisk> <Arabic_1> <greater> <greater>          : "🞡"  # Thin Greek Cross
+<Multi_key> <U232C> <less> <less> <plus> <asterisk> <Arabic_2> <greater> <greater>          : "🞢"  # Light Greek Cross
+<Multi_key> <U232C> <less> <less> <plus> <asterisk> <Arabic_3> <greater> <greater>          : "🞣"  # Medium Greek Cross
+<Multi_key> <U232C> <less> <less> <plus> <asterisk> <Arabic_4> <greater> <greater>          : "🞤"  # Bold Greek Cross
+<Multi_key> <U232C> <less> <less> <plus> <asterisk> <Arabic_5> <greater> <greater>          : "🞥"  # Very Bold Greek Cross
+<Multi_key> <U232C> <less> <less> <plus> <asterisk> <Arabic_6> <greater> <greater>          : "🞦"  # Very Heavy Greek Cross
+<Multi_key> <U232C> <less> <less> <plus> <asterisk> <Arabic_7> <greater> <greater>          : "🞧"  # Extremely Heavy Greek Cross
+<Multi_key> <U232C> <less> <less> <plus> <asterisk> <Arabic_8> <greater> <greater>          : "✚"  # Heavy Greek Cross
+<Multi_key> <U232C> <less> <less> <plus> <bar> <Arabic_sukun> <greater> <greater>           : "🕈"  # Celtic Cross
+<Multi_key> <U232C> <less> <less> <plus> <Arabic_sukun> <greater> <greater>                 : "🕀"  # Circled Cross Pommee
+
+
+# General Religious & Spiritual Symbols & Artifacts
+<Multi_key> <U232C> <less> <less> <Arabic_8> <asterisk> <greater> <greater>                             : "☸"  # Wheel Of Dharma
+<Multi_key> <U232C> <less> <less> <asterisk> <Arabic_8> <greater> <greater>                             : "☸"  # Wheel Of Dharma
+<Multi_key> <U232C> <less> <less> <asterisk> <Arabic_sukun> <greater> <greater>                         : "📿️"  # Prayer Beads
+<Multi_key> <U232C> <less> <less> <Arabic_sukun> <asterisk> <greater> <greater>                         : "📿️"  # Prayer Beads
+<Multi_key> <U232C> <less> <less> <dead_tilde> <Arabic_meem> <P> <greater> <greater>                    : "🕅"  # Orthodox Marks Chapter
+<Multi_key> <U232C> <less> <less> <dead_tilde> <Arabic_tehmarbuta> <Arabic_meem> <greater> <greater>    : "🕉︎"  # Om Symbol
+
+
+# Religious Star Symbols (Non-Alphabetical Arabic)
+<Multi_key> <U232C> <less> <less> <Arabic_5> <asterisk> <greater> <greater>                 : "⛤"  # Pentagram
+<Multi_key> <U232C> <less> <less> <Arabic_5> <asterisk> <underscore> <greater> <greater>    : "⛧"  # Inverted Pentagram
+<Multi_key> <U232C> <less> <less> <Arabic_5> <asterisk> <Left> <greater> <greater>          : "⛦"  # Left-Handed Pentagram
+<Multi_key> <U232C> <less> <less> <Arabic_5> <asterisk> <Right> <greater> <greater>         : "⛥"  # Right-Handed Pentagram
+<Multi_key> <U232C> <less> <less> <Arabic_6> <asterisk> <greater> <greater>                 : "✡"  # Star Of David
+<Multi_key> <U232C> <less> <less> <Arabic_9> <asterisk> <greater> <greater>                 : "🟙"   # Baháʼí Star
+<Multi_key> <U232C> <less> <less> <asterisk> <Arabic_5> <greater> <greater>                 : "⛤"  # Pentagram
+<Multi_key> <U232C> <less> <less> <asterisk> <Arabic_5> <Left> <greater> <greater>          : "⛦"  # Left-Handed Pentagram
+<Multi_key> <U232C> <less> <less> <asterisk> <Arabic_5> <Right> <greater> <greater>         : "⛥"  # Right-Handed Pentagram
+<Multi_key> <U232C> <less> <less> <asterisk> <Arabic_6> <greater> <greater>                 : "✡"  # Star Of David
+<Multi_key> <U232C> <less> <less> <asterisk> <Arabic_9> <greater> <greater>                 : "🟙"   # Baháʼí Star
+
+
+# Soyombo Alphabet Religious Symbols
+<Multi_key> <U232C> <less> <less> <bar> <bar> <bar> <Arabic_3> <greater> <greater>  : "𑪞"   # Soyombo with Moon, Sun and Triple Flame (Соёмбо/ᠰᠣᠶᠤᠮᠪᠤ)
+<Multi_key> <U232C> <less> <less> <bar> <Arabic_3> <greater> <greater>              : "𑪠"   # Soyombo (Соёмбо/ᠰᠣᠶᠤᠮᠪᠤ)
+
+##################
+# [END OF RULES] #
+##################
