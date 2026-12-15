@@ -1,0 +1,36 @@
+# Arabic Abjad | Ideological & Political Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing environmental symbols
+# > that can be input with Arabic characters
+# > by using the "Miscellaneous Symbols" dead key (<U232C>)
+# > in conjunction with the Compose Key (<Multi_key>).
+#
+# [Main source]: https://en.wikipedia.org/wiki/Religious_and_political_symbols_in_Unicode
+#
+
+# General Political Symbols & Artifacts (Alphabetical)
+<Multi_key> <U232C> <less> <less> <Arabic_alef> <Arabic_meem> <Arabic_noon> <greater> <greater>                                                                         : "🕊️"  # Peace Dove
+<Multi_key> <U232C> <less> <less> <underscore> <Arabic_alef> <Arabic_meem> <Arabic_noon> <greater> <greater>                                                            : "☮︎"  # Peace Symbol
+<Multi_key> <U232C> <less> <less> <Arabic_beh> <Arabic_alef> <Arabic_ra> <Farsi_yeh> <Arabic_sheen> <greater> <greater>                                                 : "🕊️"  # Peace Dove
+<Multi_key> <U232C> <less> <less> <underscore> <Arabic_beh> <Arabic_alef> <Arabic_ra> <Farsi_yeh> <Arabic_sheen> <greater> <greater>                                    : "☮︎"  # Peace Symbol
+<Multi_key> <U232C> <less> <less> <Arabic_seen> <Arabic_seen> <Arabic_seen> <Arabic_ra> <greater> <greater>                                                             : "☭"  # Hammer and Sickle
+<Multi_key> <U232C> <less> <less> <Arabic_seen> <Arabic_lam> <Arabic_alef> <Arabic_meem> <greater> <greater>                                                            : "🕊️"  # Peace Dove
+<Multi_key> <U232C> <less> <less> <underscore> <Arabic_seen> <Arabic_lam> <Arabic_alef> <Arabic_meem> <greater> <greater>                                               : "☮︎"  # Peace Symbol
+<Multi_key> <U232C> <less> <less> <Arabic_seen> <Arabic_waw> <Arabic_lam> <Arabic_ha> <greater> <greater>                                                               : "🕊️"  # Peace Dove
+<Multi_key> <U232C> <less> <less> <underscore> <Arabic_seen> <Arabic_waw> <Arabic_lam> <Arabic_ha> <greater> <greater>                                                  : "☮︎"  # Peace Symbol
+<Multi_key> <U232C> <less> <less> <Arabic_sad> <Arabic_lam> <Arabic_hah> <greater> <greater>                                                                            : "🕊️"  # Peace Dove
+<Multi_key> <U232C> <less> <less> <underscore> <Arabic_sad> <Arabic_lam> <Arabic_hah> <greater> <greater>                                                               : "☮︎"  # Peace Symbol
+<Multi_key> <U232C> <less> <less> <Arabic_feh> <Arabic_alef> <Arabic_ra> <Arabic_seen> <Arabic_yeh> <greater> <greater>                                                 : "☫"  # Farsi Symbol/Emblem of Iran
+<Multi_key> <U232C> <less> <less> <Arabic_feh> <Arabic_alef> <Arabic_ra> <Arabic_seen> <Farsi_yeh> <greater> <greater>                                                  : "☫"  # Farsi Symbol/Emblem of Iran
+<Multi_key> <U232C> <less> <less> <Arabic_hamzaonyeh> <Arabic_alef> <Arabic_sheen> <Arabic_teh> <Farsi_yeh> <greater> <greater>                                         : "🕊️"  # Peace Dove
+<Multi_key> <U232C> <less> <less> <dead_hamza> <dead_circumflex> <Arabic_yeh> <Arabic_alef> <Arabic_sheen> <Arabic_teh> <Farsi_yeh> <greater> <greater>                 : "🕊️"  # Peace Dove
+<Multi_key> <U232C> <less> <less> <U1DCF> <Arabic_hamza> <Arabic_yeh> <Arabic_alef> <Arabic_sheen> <Arabic_teh> <Farsi_yeh> <greater> <greater>                         : "🕊️"  # Peace Dove
+<Multi_key> <U232C> <less> <less> <underscore> <Arabic_hamzaonyeh> <Arabic_alef> <Arabic_sheen> <Arabic_teh> <Farsi_yeh> <greater> <greater>                            : "☮︎"  # Peace Symbol
+<Multi_key> <U232C> <less> <less> <underscore> <dead_hamza> <dead_circumflex> <Arabic_yeh> <Arabic_alef> <Arabic_sheen> <Arabic_teh> <Farsi_yeh> <greater> <greater>    : "☮︎"  # Peace Symbol
+<Multi_key> <U232C> <less> <less> <underscore> <U1DCF> <Arabic_hamza> <Arabic_yeh> <Arabic_alef> <Arabic_sheen> <Arabic_teh> <Farsi_yeh> <greater> <greater>            : "☮︎"  # Peace Symbol
+
+##################
+# [END OF RULES] #
+##################

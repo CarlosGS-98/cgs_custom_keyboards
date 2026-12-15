@@ -1,0 +1,32 @@
+# Arabic Abjad | Environmental Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing environmental symbols
+# > that can be input with Arabic characters
+# > by using the "Miscellaneous Symbols" dead key (<U232C>)
+# > in conjunction with the Compose Key (<Multi_key>).
+#
+
+# Recycling Symbols (General)
+#
+# [NOTE]: All symbols listed here are enclosed inside angled brackets.
+#
+<Multi_key> <U232C> <less> <Arabic_8> <greater> : "♾"  # Acid-Free Paper Symbol
+
+
+# Recycling Symbols (Plastic Resin Identification Codes)
+#
+# [NOTE]: All symbols listed here are enclosed inside angled brackets.
+#
+<Multi_key> <U232C> <less> <Arabic_1> <greater> : "♳"  # Type-1 Plastics Symbol (PET)
+<Multi_key> <U232C> <less> <Arabic_2> <greater> : "♴"  # Type-2 Plastics Symbol (PEHD)
+<Multi_key> <U232C> <less> <Arabic_3> <greater> : "♵"  # Type-3 Plastics Symbol (PVC)
+<Multi_key> <U232C> <less> <Arabic_4> <greater> : "♶"  # Type-4 Plastics Symbol (PELD)
+<Multi_key> <U232C> <less> <Arabic_5> <greater> : "♷"  # Type-5 Plastics Symbol (PP)
+<Multi_key> <U232C> <less> <Arabic_6> <greater> : "♸"  # Type-6 Plastics Symbol (PS)
+<Multi_key> <U232C> <less> <Arabic_7> <greater> : "♹"  # Type-7 Plastics Symbol (Other Plastic(s))
+
+##################
+# [END OF RULES] #
+##################

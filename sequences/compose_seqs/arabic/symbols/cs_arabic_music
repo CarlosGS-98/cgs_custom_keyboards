@@ -1,0 +1,380 @@
+# Arabic Abjad | Musical Notation Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing musical symbols
+# > with Arabic characters
+# > by using "#" (<numbersign>) in conjunction
+# > with the Compose Key (<Multi_key>).
+#
+# [Main source]: https://en.wikipedia.org/wiki/Musical_Symbols_(Unicode_block)
+#
+
+# Gregorian Musical Notation (Clefs)
+<Multi_key> <numbersign> <Arabic_gaf> <U0685> <colon> <space>                           : "𝇐"   # Gregorian C-Clef
+<Multi_key> <numbersign> <Arabic_gaf> <UFBB6> <Arabic_hah> <colon> <space>              : "𝇐"   # Gregorian C-Clef
+<Multi_key> <numbersign> <Arabic_gaf> <Arabic_dal> <Arabic_tehmarbuta> <colon> <space>  : "𝇐"   # Gregorian C-Clef
+<Multi_key> <numbersign> <Arabic_gaf> <Arabic_feh> <colon> <space>                      : "𝇑"   # Gregorian F-Clef
+<Multi_key> <numbersign> <Arabic_gaf> <Arabic_feh> <Arabic_alef> <colon> <space>        : "𝇑"   # Gregorian F-Clef
+
+
+# Gregorian Musical Notation (Note Symbols)
+<Multi_key> <numbersign> <Arabic_gaf> <asterisk> <bar> <space>                                  : "𝇓"   # Virga
+<Multi_key> <numbersign> <Arabic_gaf> <asterisk> <bar> <periodcentered> <space>                 : "𝇗"   # Climacus
+<Multi_key> <numbersign> <Arabic_gaf> <bar> <asterisk> <period> <space>                         : "𝇕"   # Clivis
+<Multi_key> <numbersign> <Arabic_gaf> <bar> <backslash> <asterisk> <bar> <space>                : "𝇙"   # Porrectus
+<Multi_key> <numbersign> <Arabic_gaf> <bar> <backslash> <bar> <asterisk> <period> <space>       : "𝇚"   # Porrectus Flexus
+<Multi_key> <numbersign> <Arabic_gaf> <colon> <bar> <asterisk> <period> <space>                 : "𝇛"   # Scandicus Flexus
+<Multi_key> <numbersign> <Arabic_gaf> <colon> <period> <space>                                  : "𝇝"   # Pes Subpunctis
+<Multi_key> <numbersign> <Arabic_gaf> <colon> <underscore> <space>                              : "𝇔"   # Podatus
+<Multi_key> <numbersign> <Arabic_gaf> <period> <minus> <dead_stroke> <period> <space>                   : "𝇘"   # Torculus
+<Multi_key> <numbersign> <Arabic_gaf> <underscore> <bar> <backslash> <asterisk> <bar> <space>   : "𝇜"   # Torculus Resupinus
+<Multi_key> <numbersign> <Arabic_gaf> <underscore> <colon> <space>                              : "𝇖"   # Scandicus
+
+
+# Gregorian Musical Notation (Tones)
+<Multi_key> <numbersign> <Arabic_gaf> <Arabic_6> <space>    : "𝇒"   # Square B
+
+
+# Iranian Musical Notation (Tones) (Alphabetical)
+<Multi_key> <numbersign> <Arabic_kasra> <space>             : "𝇩"   # Sori (½ ♯)
+<Multi_key> <numbersign> <Arabic_kasra> <Arabic_6> <space>  : "𝇪"   # Koron (½ ♭)
+
+
+# Kievan Square Notation (Clefs)
+<Multi_key> <numbersign> <Arabic_kaf> <U0685> <colon> <space>                           : "𝇞"   # Kievan C-Clef
+<Multi_key> <numbersign> <Arabic_kaf> <UFBB6> <Arabic_hah> <colon> <space>              : "𝇞"   # Kievan C-Clef
+<Multi_key> <numbersign> <Arabic_kaf> <Arabic_dal> <Arabic_tehmarbuta> <colon> <space>  : "𝇞"   # Kievan C-Clef
+
+
+# Kievan Square Notation (Note Length & Symbols)
+<Multi_key> <numbersign> <Arabic_kaf> <bar> <equal> <bar> <space>                   : "𝇠"   # Kievan Recitative Note
+<Multi_key> <numbersign> <Arabic_kaf> <colon> <bar> <space>                         : "𝇠"   # Kievan Final Note
+<Multi_key> <numbersign> <Arabic_kaf> <Arabic_1> <slash> <Arabic_1> <space>         : "𝇢"   # Kievan Whole Note
+<Multi_key> <numbersign> <Arabic_kaf> <Arabic_1> <slash> <Arabic_2> <space>         : "𝇣"   # Kievan Half Note
+<Multi_key> <numbersign> <Arabic_kaf> <Arabic_1> <slash> <Arabic_4> <Down> <space>  : "𝇤"   # Kievan Quarter Note (Stem Down)
+<Multi_key> <numbersign> <Arabic_kaf> <Arabic_1> <slash> <Arabic_4> <Up> <space>    : "𝇥"   # Kievan Quarter Note (Stem Up)
+<Multi_key> <numbersign> <Arabic_kaf> <Arabic_1> <slash> <Arabic_8> <Down> <space>  : "𝇦"   # Kievan Eighth Note (Stem Down)
+<Multi_key> <numbersign> <Arabic_kaf> <Arabic_1> <slash> <Arabic_8> <Up> <space>    : "𝇧"   # Kievan Eighth Note (Stem Up)
+
+
+# Kievan Square Notation (Scores) (Alphabetical)
+<Multi_key> <numbersign> <Arabic_kaf> <ampersand> <space>   : "𝇟"   # Kievan End Of Piece
+
+
+# Kievan Square Notation (Tones) (Alphabetical)
+<Multi_key> <numbersign> <Arabic_kaf> <Arabic_6> <space>    : "𝇨"   # Kievan Flat Sign
+
+
+# Mensural Musical Notation (Measures)
+<Multi_key> <numbersign> <Arabic_meem> <percent> <U0685> <space>                            : "𝇋"   # Tempus Imperfectum Cum Prolatione Imperfecta
+<Multi_key> <numbersign> <Arabic_meem> <percent> <UFBB6> <Arabic_hah> <period> <space>      : "𝇊"   # Tempus Imperfectum Cum Prolatione Perfecta
+<Multi_key> <numbersign> <Arabic_meem> <percent> <Arabic_sukun> <space>                     : "𝇈"   # Tempus Perfectum Cum Prolatione Imperfecta
+<Multi_key> <numbersign> <Arabic_meem> <percent> <Arabic_sukun> <period> <space>            : "𝇇"   # Tempus Perfectum Cum Prolatione Perfecta
+<Multi_key> <numbersign> <Arabic_meem> <percent> <slash> <U0685> <space>                    : "𝇍"   # Tempus Imperfectum Cum Prolatione Imperfecta Diminution-2
+<Multi_key> <numbersign> <Arabic_meem> <percent> <slash> <UFBB6> <Arabic_hah> <space>       : "𝇍"   # Tempus Imperfectum Cum Prolatione Imperfecta Diminution-2
+<Multi_key> <numbersign> <Arabic_meem> <percent> <slash> <Arabic_sukun> <space>             : "𝇉"   # Tempus Perfectum Cum Prolatione Imperfecta Diminution-1
+<Multi_key> <numbersign> <Arabic_meem> <percent> <slash> <underscore> <Arabic_peh> <space>  : "𝇎"   # Tempus Imperfectum Cum Prolatione Imperfecta Diminution-3
+<Multi_key> <numbersign> <Arabic_meem> <percent> <underscore> <Arabic_peh> <space>          : "𝇌"   # Tempus Imperfectum Cum Prolatione Imperfecta Diminution-1
+
+
+# Mensural Musical Notation (Note Breaks/Rests)
+<Multi_key> <numbersign> <Arabic_meem> <at> <Arabic_4> <space>                      : "𝇁"   # Longa Perfecta Rest
+<Multi_key> <numbersign> <Arabic_meem> <at> <Arabic_4> <slash> <Arabic_1> <space>   : "𝇁"   # Longa Perfecta Rest
+<Multi_key> <numbersign> <Arabic_meem> <at> <Arabic_2> <space>                      : "𝇃"   # Brevis Rest
+<Multi_key> <numbersign> <Arabic_meem> <at> <Arabic_2> <slash> <Arabic_1> <space>   : "𝇃"   # Brevis Rest
+<Multi_key> <numbersign> <Arabic_meem> <at> <Arabic_1> <space>                      : "𝇄"   # Semibrevis Rest
+<Multi_key> <numbersign> <Arabic_meem> <at> <Arabic_1> <slash> <Arabic_1> <space>   : "𝇄"   # Semibrevis Rest
+<Multi_key> <numbersign> <Arabic_meem> <at> <Arabic_1> <slash> <Arabic_2> <space>   : "𝇅"   # Minima Rest
+<Multi_key> <numbersign> <Arabic_meem> <at> <Arabic_1> <slash> <Arabic_4> <space>   : "𝇆"   # Semiminima Rest
+
+
+# Mensural Musical Notation (Note Length & Symbols)
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_8> <slash> <Arabic_1> <space>            : "𝆶"   # Maxima
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_4> <slash> <Arabic_1> <space>            : "𝆷"   # Longa
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_2> <slash> <Arabic_1> <space>            : "𝆸"   # Brevis
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_1> <slash> <Arabic_1> <space>            : "𝆹"   # White Semibrevis
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_1> <slash> <Arabic_1> <asterisk> <space> : "𝆺"   # Black Semibrevis
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_1> <slash> <Arabic_2> <space>            : "𝆹𝅥"   # Minima
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_1> <slash> <Arabic_4> <space>            : "𝆺𝅥"   # Semiminima
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_1> <slash> <Arabic_4> <asterisk> <space> : "𝆹𝅥𝅮"   # Semiminima
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_1> <slash> <Arabic_8> <space>            : "𝆺𝅥𝅮"   # Fusa
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_1> <slash> <Arabic_8> <asterisk> <space> : "𝆹𝅥𝅯"   # Fusa
+<Multi_key> <numbersign> <Arabic_meem> <Arabic_1> <slash> <Arabic_1> <Arabic_6> <space> : "𝆺𝅥𝅯"   # Semifusa
+
+
+# Modern Musical Notation (Chord Notation) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <asciitilde> <Arabic_2> <Down> <space> : "𝆲"   # Glissando Down
+<Multi_key> <numbersign> <asciitilde> <Arabic_2> <Up> <space>   : "𝆱"   # Glissando Up
+<Multi_key> <numbersign> <dead_tilde> <Arabic_2> <Down> <space> : "𝆲"   # Glissando Down
+<Multi_key> <numbersign> <dead_tilde> <Arabic_2> <Up> <space>   : "𝆱"   # Glissando Up
+
+
+# Modern Musical Notation (Clefs)
+<Multi_key> <numbersign> <U0685> <colon> <space>                                                                            : "𝄡"   # C-Clef (Do₄/C4)
+<Multi_key> <numbersign> <UFBB6> <Arabic_hah> <colon> <space>                                                               : "𝄡"   # C-Clef (Do₄/C4)
+<Multi_key> <numbersign> <U0685> <minus> <Arabic_beh> <colon> <space>                                                       : "𝉸"   # C-Clef, Ottava Bassa (Do₃/C3)
+<Multi_key> <numbersign> <UFBB6> <Arabic_hah> <minus> <Arabic_beh> <colon> <space>                                          : "𝉸"   # C-Clef, Ottava Bassa (Do₃/C3)
+<Multi_key> <numbersign> <U0685> <minus> <Arabic_meem> <Arabic_beh> <colon> <space>                                         : "𝉽"   # C-Clef, Quindicessima Bassa (Do₂/C2)
+<Multi_key> <numbersign> <UFBB6> <Arabic_hah> <minus> <Arabic_meem> <Arabic_beh> <colon> <space>                            : "𝉽"   # C-Clef, Quindicessima Bassa (Do₂/C2)
+<Multi_key> <numbersign> <Arabic_dal> <Arabic_tehmarbuta> <colon> <space>                                                   : "𝄡"   # C-Clef (Do₄/C4)
+<Multi_key> <numbersign> <Arabic_dal> <Arabic_tehmarbuta> <minus> <Arabic_beh> <colon> <space>                              : "𝉸"   # C-Clef, Ottava Bassa (Do₃/C3)
+<Multi_key> <numbersign> <Arabic_dal> <Arabic_tehmarbuta> <minus> <Arabic_meem> <Arabic_beh> <colon> <space>                : "𝉽"   # C-Clef, Quindicessima Bassa (Do₂/C2)
+<Multi_key> <numbersign> <Arabic_feh> <colon> <space>                                                                       : "𝄢"   # F-Clef (Fa₃/F3)
+<Multi_key> <numbersign> <Arabic_feh> <Arabic_alef> <colon> <space>                                                         : "𝄢"   # F-Clef (Fa₃/F3)
+<Multi_key> <numbersign> <Arabic_feh> <Arabic_alef> <minus> <Arabic_alef> <colon> <space>                                   : "𝄣"   # F-Clef, Ottava Alta (Fa₄/F4)
+<Multi_key> <numbersign> <Arabic_feh> <Arabic_alef> <minus> <Arabic_beh> <colon> <space>                                    : "𝄤"   # F-Clef, Ottava Bassa (Fa₂/F2)
+<Multi_key> <numbersign> <Arabic_feh> <Arabic_alef> <minus> <Arabic_meem> <Arabic_alef> <colon> <space>                     : "𝉻"   # F-Clef, Quindicessima Alta (Fa₅/F5)
+<Multi_key> <numbersign> <Arabic_feh> <Arabic_alef> <minus> <Arabic_meem> <Arabic_beh> <colon> <space>                      : "𝉼"   # F-Clef, Quindicessima Bassa (Fa₁/F1)
+<Multi_key> <numbersign> <Arabic_feh> <minus> <Arabic_alef> <colon> <space>                                                 : "𝄣"   # F-Clef, Ottava Alta (Fa₄/F4)
+<Multi_key> <numbersign> <Arabic_feh> <minus> <Arabic_beh> <colon> <space>                                                  : "𝄤"   # F-Clef, Ottava Bassa (Fa₂/F2)
+<Multi_key> <numbersign> <Arabic_feh> <minus> <Arabic_meem> <Arabic_alef> <colon> <space>                                   : "𝉻"   # F-Clef, Quindicessima Alta (Fa₅/F5)
+<Multi_key> <numbersign> <Arabic_feh> <minus> <Arabic_meem> <Arabic_beh> <colon> <space>                                    : "𝉼"   # F-Clef, Quindicessima Bassa (Fa₁/F1)
+<Multi_key> <numbersign> <Arabic_gaf> <colon> <space>                                                                       : "𝄞"   # G-Clef (Sol₄/G4)
+<Multi_key> <numbersign> <Arabic_gaf> <Arabic_2> <colon> <space>                                                            : "𝉶"   # Double G-Clef (Sol₄/G4)
+<Multi_key> <numbersign> <Arabic_gaf> <minus> <Arabic_alef> <colon> <space>                                                 : "𝄟"   # G-Clef, Ottava Alta (Sol₅/G5)
+<Multi_key> <numbersign> <Arabic_gaf> <minus> <Arabic_beh> <colon> <space>                                                  : "𝄠"   # G-Clef, Ottava Bassa (Sol₃/G3)
+<Multi_key> <numbersign> <Arabic_gaf> <minus> <Arabic_beh> <U0685> <colon> <space>                                          : "𝉷"   # (G+C)-Clef, Ottava Bassa (Sol₃/G3)
+<Multi_key> <numbersign> <Arabic_gaf> <minus> <Arabic_beh> <question> <colon> <space>                                       : "𝉵"   # G-Clef, Optionally Ottava Bassa (Sol₃/G3)
+<Multi_key> <numbersign> <Arabic_gaf> <minus> <Arabic_meem> <Arabic_alef> <colon> <space>                                   : "𝉹"   # G-Clef, Quindicessima Alta (Sol₆/G6)
+<Multi_key> <numbersign> <Arabic_gaf> <minus> <Arabic_meem> <Arabic_beh> <colon> <space>                                    : "𝉺"   # G-Clef, Quindicessima Bassa (Sol₃/G3)
+<Multi_key> <numbersign> <Arabic_seen> <Arabic_tehmarbuta> <Arabic_lam> <colon> <space>                                     : "𝄞"   # G-Clef (Sol₄/G4)
+<Multi_key> <numbersign> <Arabic_seen> <Arabic_tehmarbuta> <Arabic_lam> <Arabic_2> <colon> <space>                          : "𝉶"   # Double G-Clef (Sol₄/G4)
+<Multi_key> <numbersign> <Arabic_seen> <Arabic_tehmarbuta> <Arabic_lam> <minus> <Arabic_alef> <colon> <space>               : "𝄟"   # G-Clef, Ottava Alta (Sol₅/G5)
+<Multi_key> <numbersign> <Arabic_seen> <Arabic_tehmarbuta> <Arabic_lam> <minus> <Arabic_beh> <colon> <space>                : "𝄠"   # G-Clef, Ottava Bassa (Sol₃/G3)
+<Multi_key> <numbersign> <Arabic_seen> <Arabic_tehmarbuta> <Arabic_lam> <minus> <Arabic_meem> <Arabic_alef> <colon> <space> : "𝉹"   # G-Clef, Quindicessima Alta (Sol₆/G6)
+<Multi_key> <numbersign> <Arabic_seen> <Arabic_tehmarbuta> <Arabic_lam> <minus> <Arabic_meem> <Arabic_beh> <colon> <space>  : "𝉺"   # G-Clef, Quindicessima Bassa (Sol₃/G3)
+<Multi_key> <numbersign> <Arabic_seen> <Arabic_tehmarbuta> <Arabic_lam> <minus> <Arabic_beh> <U0685> <colon> <space>        : "𝉷"   # (G+C)-Clef, Ottava Bassa (Sol₃/G3)
+<Multi_key> <numbersign> <Arabic_seen> <Arabic_tehmarbuta> <Arabic_lam> <minus> <Arabic_beh> <question> <colon> <space>     : "𝉵"   # G-Clef, Optionally Ottava Bassa (Sol₃/G3)
+<Multi_key> <numbersign> <Arabic_teh> <Arabic_alef> <Arabic_beh> <colon> <space>                                            : "𝉾"   # Tablature Clef
+
+
+# Modern Musical Notation (Combining Accents & Marks) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <asciicircum> <bar> <Arabic_sukun> <space>                 : "𝆭"   # Combining Snap Pizzicato
+<Multi_key> <numbersign> <asciicircum> <Arabic_sukun> <space>                       : "𝆬"   # Combining Harmonic
+<Multi_key> <numbersign> <minus> <dead_caron> <colon> <Down> <space>                : "𝆊"   # Combining Double Tongue
+<Multi_key> <numbersign> <minus> <dead_caron> <period> <Arabic_3> <Down> <space>    : "𝆋"   # Combining Triple Tongue
+<Multi_key> <numbersign> <minus> <dead_caron> <Up> <space>                          : "𝆉"   # Combining Bend
+<Multi_key> <numbersign> <minus> <dead_circumflex> <space>                          : "𝆳"   # Musical Fingernails
+<Multi_key> <numbersign> <Arabic_sukun> <plus> <space>                              : "𝆵"   # Damp All
+
+
+# Modern Musical Notation (Combining Note Lengths) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <dead_circumflex> <Arabic_1> <slash> <Arabic_8> <space>                                    : "𝅮"    # Combining 1/8-Note Flag
+<Multi_key> <numbersign> <dead_circumflex> <Arabic_1> <slash> <Arabic_1> <Arabic_6> <space>                         : "𝅯"    # Combining 1/16-Note Flag
+<Multi_key> <numbersign> <dead_circumflex> <Arabic_1> <slash> <Arabic_3> <Arabic_2> <space>                         : "𝅰"    # Combining 1/32-Note Flag
+<Multi_key> <numbersign> <dead_circumflex> <Arabic_1> <slash> <Arabic_6> <Arabic_4> <space>                         : "𝅱"    # Combining 1/64-ote Flag
+<Multi_key> <numbersign> <dead_circumflex> <Arabic_1> <slash> <Arabic_1> <Arabic_2> <Arabic_8> <space>              : "𝅲"    # Combining 1/128-Note Flag
+<Multi_key> <numbersign> <dead_circumflex> <Arabic_1> <slash> <Arabic_2> <Arabic_5> <Arabic_6> <space>              : "𝉐"   # Combining 1/256-Note Flag
+<Multi_key> <numbersign> <dead_circumflex> <Arabic_1> <slash> <Arabic_5> <Arabic_1> <Arabic_2> <space>              : "𝉑"   # Combining 1/512-Note Flag
+<Multi_key> <numbersign> <dead_circumflex> <Arabic_1> <slash> <Arabic_1> <Arabic_0> <Arabic_2> <Arabic_4> <space>   : "𝉒"   # Combining 1/1024-Note Flag
+
+
+# Modern Musical Notation (Combining Tremoli)
+<Multi_key> <numbersign> <dead_circumflex> <dead_tilde> <Arabic_1> <space>  : "𝅪"   # Combining Single Fingered Tremolo
+<Multi_key> <numbersign> <dead_circumflex> <dead_tilde> <Arabic_2> <space>  : "𝅫"   # Combining Double Fingered Tremolo
+<Multi_key> <numbersign> <dead_circumflex> <dead_tilde> <Arabic_3> <space>  : "𝅬"   # Combining Triple Fingered Tremolo
+<Multi_key> <numbersign> <dead_circumflex> <dead_tilde> <Arabic_4> <space>  : "𝉝"   # Combining Quadruple Fingered Tremolo
+<Multi_key> <numbersign> <dead_circumflex> <dead_tilde> <Arabic_5> <space>  : "𝉞"   # Combining Quintuple Fingered Tremolo
+<Multi_key> <numbersign> <dead_circumflex> <slash> <Arabic_1> <space>       : "𝅧"   # Combining Single Tremolo
+<Multi_key> <numbersign> <dead_circumflex> <slash> <Arabic_2> <space>       : "𝅨"   # Combining Double Tremolo
+<Multi_key> <numbersign> <dead_circumflex> <slash> <Arabic_3> <space>       : "𝅩"   # Combining Triple Tremolo
+<Multi_key> <numbersign> <dead_circumflex> <slash> <Arabic_4> <space>       : "𝉛"   # Combining Quadruple Tremolo
+<Multi_key> <numbersign> <dead_circumflex> <slash> <Arabic_5> <space>       : "𝉜"   # Combining Quintuple Tremolo
+<Multi_key> <numbersign> <bar> <Arabic_zain> <space>                        : "𝉟"   # Buzz Roll Stem
+<Multi_key> <numbersign> <Arabic_zain> <bar> <space>                        : "𝉟"   # Buzz Roll Stem
+
+
+# Modern Musical Notation (Digits) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <dead_stroke> <Arabic_2> <space>   : "𝇷"   # Musical 2 + Stroke
+<Multi_key> <numbersign> <dead_stroke> <Arabic_4> <space>   : "𝇸"   # Musical 4 + Stroke
+<Multi_key> <numbersign> <dead_stroke> <Arabic_5> <space>   : "𝇹"   # Musical 5 + Stroke
+<Multi_key> <numbersign> <slash> <Arabic_5> <space>         : "𝇽"   # Musical 5 + Vertical Stroke
+<Multi_key> <numbersign> <dead_stroke> <Arabic_6> <space>   : "𝇺"   # Musical 6 + Stroke
+<Multi_key> <numbersign> <dead_stroke> <Arabic_7> <space>   : "𝇻"   # Musical 7 + Stroke
+<Multi_key> <numbersign> <slash> <Arabic_7> <space>         : "𝇾"   # Musical 7 + Vertical Stroke
+<Multi_key> <numbersign> <dead_stroke> <Arabic_9> <space>   : "𝇼"   # Musical 9 + Stroke
+
+
+# Modern Musical Notation (Flourishes & Ornaments) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_1> <space>              : "𝆛"   # Ornament Stroke-1
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_2> <space>              : "𝆜"   # Ornament Stroke-2
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_3> <space>              : "𝆝"   # Ornament Stroke-3
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_4> <space>              : "𝆞"   # Ornament Stroke-4
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_5> <space>              : "𝆟"   # Ornament Stroke-5
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_6> <space>              : "𝆠"   # Ornament Stroke-6
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_7> <space>              : "𝆡"   # Ornament Stroke-7
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_8> <space>              : "𝆢"   # Ornament Stroke-8
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_9> <space>              : "𝆣"   # Ornament Stroke-9
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_1> <Arabic_0> <space>   : "𝆤"   # Ornament Stroke-10
+<Multi_key> <numbersign> <Arabic_sukun> <Arabic_1> <Arabic_1> <space>   : "𝆥"   # Ornament Stroke-11
+
+
+# Modern Musical Notation (Instruments) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <Arabic_4> <plus>  : "𝄝"   # 4-String Fretboard
+<Multi_key> <numbersign> <Arabic_6> <plus>  : "𝄜"   # 6-String Fretboard
+<Multi_key> <numbersign> <plus> <Arabic_4>  : "𝄝"   # 4-String Fretboard
+<Multi_key> <numbersign> <plus> <Arabic_6>  : "𝄜"   # 6-String Fretboard
+
+
+# Modern Musical Notation (Loudness Marks) (Alphabetical)
+<Multi_key> <numbersign> <slash> <Arabic_0> <space> : "𝆩"   # Musical Degree Slash/Niente
+<Multi_key> <numbersign> <Arabic_feh> <space>       : "𝆑"   # Forte
+<Multi_key> <numbersign> <Arabic_meem> <space>      : "𝆐"   # Mezzo
+<Multi_key> <numbersign> <Arabic_noon> <space>      : "𝉤"   # Niente
+<Multi_key> <numbersign> <Arabic_peh> <space>       : "𝆏"   # Piano
+<Multi_key> <numbersign> <Arabic_ra> <space>        : "𝆌"   # Rinforzando
+<Multi_key> <numbersign> <Arabic_seen> <space>      : "𝆍"   # Subito
+<Multi_key> <numbersign> <Arabic_zain> <space>      : "𝆎"   # Musical Symbol Z
+
+
+# Modern Musical Notation (Miscellaneous) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <bar> <Arabic_2> <space>   : "𝉢"   # Heavy Double Barline
+
+
+# Modern Musical Notation (Note Breaks/Rests) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <at> <Arabic_4> <slash> <Arabic_1> <space>                                     : "𝇿"   # Quadruple Whole Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <space>                                                        : "𝄻"    # Whole Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_1> <space>                                     : "𝄻"    # Whole Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_2> <space>                                     : "𝄼"    # 1/2-Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_4> <space>                                     : "𝄽"    # 1/4-Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_8> <space>                                     : "𝄾"    # 1/8-Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_1> <Arabic_6> <space>                          : "𝄿"    # 1/16-Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_3> <Arabic_2> <space>                          : "𝅀"    # 1/32-Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_6> <Arabic_4> <space>                          : "𝅁"    # 1/64-Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_1> <Arabic_2> <Arabic_8> <space>               : "𝅂"    # 1/128-Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_2> <Arabic_5> <Arabic_6> <space>               : "𝉓"   # 1/256-Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_5> <Arabic_1> <Arabic_2> <space>               : "𝉔"   # 1/512-Note Rest
+<Multi_key> <numbersign> <at> <Arabic_1> <slash> <Arabic_1> <Arabic_0> <Arabic_2> <Arabic_4> <space>    : "𝉕"   # 1/1024-Note Rest
+
+
+# Modern Musical Notation (Noteheads) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <plus> <bar> <Arabic_sukun> <underscore> <space>                                       : "𝅒"   # White Moon Notehead
+<Multi_key> <numbersign> <plus> <bar> <asterisk> <Arabic_sukun> <underscore> <space>                            : "𝅓"   # Black Moon Notehead
+<Multi_key> <numbersign> <plus> <minus> <Arabic_sukun> <underscore> <space>                                     : "𝅔"   # White Down Round Triangle Notehead
+<Multi_key> <numbersign> <plus> <minus> <asterisk> <Arabic_sukun> <underscore> <space>                          : "𝅕"   # Black Down Round Triangle Notehead
+<Multi_key> <numbersign> <plus> <Arabic_sukun> <underscore> <space>                                             : "𝅅"   # Circle-X Notehead
+<Multi_key> <numbersign> <plus> <underscore> <Arabic_3> <space>                                                 : "𝅙"   # Null Notehead
+<Multi_key> <numbersign> <Arabic_8> <Up> <space>                                                                : "𝆕"   # Grace Note
+<Multi_key> <numbersign> <Arabic_2> <slash> <Arabic_1> <space>                                                  : "𝅜"   # Breve/Double Whole Note            
+<Multi_key> <numbersign> <Arabic_1> <slash> <Arabic_1> <space>                                                  : "𝅝"   # Whole Note
+<Multi_key> <numbersign> <Arabic_1> <slash> <Arabic_2> <space>                                                  : "𝅗𝅥"   # Half Note
+<Multi_key> <numbersign> <Arabic_1> <slash> <Arabic_4> <space>                                                  : "𝅘𝅥"   # Quarter Note
+<Multi_key> <numbersign> <Arabic_1> <slash> <Arabic_8> <space>                                                  : "𝅘𝅥𝅮"   # Eighth Note
+<Multi_key> <numbersign> <Arabic_1> <slash> <Arabic_1> <Arabic_6> <space>                                       : "𝅘𝅥𝅯"   # Sixteenth Note
+<Multi_key> <numbersign> <Arabic_1> <slash> <Arabic_3> <Arabic_2> <space>                                       : "𝅘𝅥𝅰"   # Thirty-Second Note
+<Multi_key> <numbersign> <Arabic_1> <slash> <Arabic_6> <Arabic_4> <space>                                       : "𝅘𝅥𝅱"   # Sixty-Fourth Note
+<Multi_key> <numbersign> <Arabic_1> <slash> <Arabic_1> <Arabic_2> <Arabic_8> <space>                            : "𝅘𝅥𝅰"   # Hundred-Twenty-Eighth Note
+<Multi_key> <numbersign> <asciicircum> <Arabic_2> <period> <space>                                              : "𝉬"   # Double Triangular Fermata
+<Multi_key> <numbersign> <minus> <dead_caron> <period> <space>                                                  : "𝄑"   # Fermata Below
+<Multi_key> <numbersign> <dead_circumflex> <Arabic_2> <period> <space>                                          : "𝉬"   # Double Triangular Fermata
+<Multi_key> <numbersign> <dead_circumflex> <dead_circumflex> <period> <space>                                   : "𝉬"   # Double Triangular Fermata
+<Multi_key> <numbersign> <minus> <dead_circumflex> <Arabic_2> <space>                                           : "𝉱"   # Curlew
+<Multi_key> <numbersign> <minus> <dead_circumflex> <comma> <space>                                              : "𝉲"   # Salzedo
+<Multi_key> <numbersign> <minus> <dead_circumflex> <minus> <dead_circumflex> <space>                            : "𝉱"   # Curlew
+<Multi_key> <numbersign> <minus> <dead_circumflex> <period> <space>                                             : "𝄐"   # Fermata
+<Multi_key> <numbersign> <minus> <dead_circumflex> <period> <Arabic_2> <space>                                  : "𝉯"   # Henze Long Fermata
+<Multi_key> <numbersign> <minus> <dead_circumflex> <period> <period> <space>                                    : "𝉯"   # Henze Long Fermata
+<Multi_key> <numbersign> <minus> <dead_stroke> <period> <space>                                                         : "𝉭"   # Square Fermata
+<Multi_key> <numbersign> <minus> <dead_stroke> <Arabic_2> <period> <space>                                              : "𝉮"   # Double Square Fermata
+<Multi_key> <numbersign> <minus> <dead_stroke> <minus> <dead_stroke> <period> <space>                                           : "𝉮"   # Double Square Fermata
+<Multi_key> <numbersign> <slash> <Arabic_8> <Up> <space>                                                        : "𝆔"   # Slashed Grace Note
+<Multi_key> <numbersign> <underscore> <Arabic_1> <slash> <Arabic_4> <space>                                     : "♩"   # Quarter Note (BMP)
+<Multi_key> <numbersign> <underscore> <Arabic_1> <slash> <Arabic_8> <space>                                     : "♪"   # Eighth Note (BMP)
+<Multi_key> <numbersign> <underscore> <Arabic_1> <slash> <Arabic_8> <asterisk> <Arabic_2> <space>               : "♫"   # Beamed Eight Notes (BMP)
+<Multi_key> <numbersign> <underscore> <Arabic_1> <slash> <Arabic_1> <Arabic_6> <asterisk> <Arabic_2> <space>    : "♬"   # Beamed Sixteenth Notes (BMP)
+
+
+# Modern Musical Notation (Pedal Marks)
+<Multi_key> <numbersign> <asterisk> <minus> <dead_caron> <space>            : "𝉳"   # Organ Pedal Heel
+<Multi_key> <numbersign> <asterisk> <Arabic_sukun> <space>                  : "𝆯"   # Pedal Up
+<Multi_key> <numbersign> <Arabic_sukun> <asterisk> <space>                  : "𝆯"   # Pedal Up
+<Multi_key> <numbersign> <Arabic_peh> <Arabic_shadda> <Arabic_dal> <space>  : "𝆮"   # Pedal Mark
+
+
+# Modern Musical Notation (Repetition Symbols) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <Arabic_1> <slash> <space> : "𝄍"   # Repeated Figure 1
+<Multi_key> <numbersign> <Arabic_1> <minus> <space> : "𝄖"  # 1-Line Staff
+<Multi_key> <numbersign> <Arabic_2> <slash> <space> : "𝄎"   # Repeated Figure 2
+<Multi_key> <numbersign> <Arabic_2> <minus> <space> : "𝄗"  # 2-Line Staff
+<Multi_key> <numbersign> <Arabic_3> <slash> <space> : "𝄏"   # Repeated Figure 3
+<Multi_key> <numbersign> <Arabic_3> <minus> <space> : "𝄘"  # 3-Line Staff
+<Multi_key> <numbersign> <Arabic_4> <minus> <space> : "𝄙"  # 4-Line Staff
+<Multi_key> <numbersign> <Arabic_5> <minus> <space> : "𝄚"  # 5-Line Staff
+<Multi_key> <numbersign> <Arabic_6> <minus> <space> : "𝄛"  # 6-Line Staff
+<Multi_key> <numbersign> <slash> <Arabic_1> <space> : "𝄍"   # Repeated Figure 1
+<Multi_key> <numbersign> <slash> <Arabic_2> <space> : "𝄎"   # Repeated Figure 2
+<Multi_key> <numbersign> <slash> <Arabic_3> <space> : "𝄏"   # Repeated Figure 3
+
+
+# Modern Musical Notation (Scores)
+<Multi_key> <numbersign> <Arabic_0> <plus> <space>                  : "𝄌"   # Coda
+<Multi_key> <numbersign> <bar> <Arabic_2> <space>                   : "𝄁𝄀"   # Double Musical Bar
+<Multi_key> <numbersign> <minus> <Arabic_1> <space>                 : "𝄖"  # 1-Line Staff
+<Multi_key> <numbersign> <minus> <Arabic_2> <space>                 : "𝄗"  # 2-Line Staff
+<Multi_key> <numbersign> <minus> <Arabic_3> <space>                 : "𝄘"  # 3-Line Staff
+<Multi_key> <numbersign> <minus> <Arabic_4> <space>                 : "𝄙"  # 4-Line Staff
+<Multi_key> <numbersign> <minus> <Arabic_5> <space>                 : "𝄚"  # 5-Line Staff
+<Multi_key> <numbersign> <minus> <Arabic_6> <space>                 : "𝄛"  # 6-Line Staff
+<Multi_key> <numbersign> <plus> <Arabic_0> <space>                  : "𝄌"   # Coda
+<Multi_key> <numbersign> <U0685> <space>                            : "𝄴"   # Common Time
+<Multi_key> <numbersign> <UFBB6> <Arabic_hah> <space>               : "𝄴"   # Common Time
+<Multi_key> <numbersign> <U0685> <bar> <space>                      : "𝄵"   # Cut Time
+<Multi_key> <numbersign> <UFBB6> <Arabic_hah> <bar> <space>         : "𝄵"   # Cut Time
+<Multi_key> <numbersign> <U0685> <slash> <space>                    : "𝄵"   # Cut Time
+<Multi_key> <numbersign> <UFBB6> <Arabic_hah> <slash> <space>       : "𝄵"   # Cut Time
+<Multi_key> <numbersign> <Arabic_dal> <U0685> <space>               : "𝄊"   # Da Capo
+<Multi_key> <numbersign> <Arabic_dal> <UFBB6> <Arabic_hah> <space>  : "𝄊"   # Da Capo
+<Multi_key> <numbersign> <Arabic_dal> <Arabic_seen> <space>         : "𝄉"   # Dal Segno
+<Multi_key> <numbersign> <Arabic_shadda> <minus> <space>            : "𝆨"   # Endstimme
+<Multi_key> <numbersign> <Arabic_ha> <minus> <space>                : "𝆦"   # Hauptstimme
+<Multi_key> <numbersign> <Arabic_noon> <minus> <space>              : "𝆧"   # Nebenstimme
+
+
+# Modern Musical Notation (Stein-Zimmermann Tones) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <dollar> <Arabic_2> <Down> <space>             : "𝇰"   # Stein-Zimmermann Half Sharp Down
+<Multi_key> <numbersign> <dollar> <Arabic_2> <Up> <space>               : "𝇯"   # Stein-Zimmermann Half Sharp Up
+<Multi_key> <numbersign> <dollar> <Arabic_3> <Arabic_4> <space>         : "𝇬"   # Stein-Zimmermann ¾-Tone Sharp
+<Multi_key> <numbersign> <dollar> <Arabic_3> <Arabic_4> <Down> <space>  : "𝇲"   # Stein-Zimmermann ¾-Tone Sharp Down
+<Multi_key> <numbersign> <dollar> <Arabic_3> <Arabic_4> <Up> <space>    : "𝇱"   # Stein-Zimmermann ¾-Tone Sharp Up
+<Multi_key> <numbersign> <dollar> <Arabic_3> <Arabic_6> <space>         : "𝇮"   # Stein-Zimmermann ¾-Tone Flat
+<Multi_key> <numbersign> <dollar> <Arabic_3> <Arabic_6> <Down> <space>  : "𝇵"   # Stein-Zimmermann ¾-Tone Flat Down
+<Multi_key> <numbersign> <dollar> <Arabic_3> <Arabic_6> <Up> <space>    : "𝇶"   # Stein-Zimmermann ¾-Tone Flat Up
+<Multi_key> <numbersign> <dollar> <Arabic_4> <space>                    : "𝇫"   # Stein-Zimmermann Quarter Tone Sharp
+<Multi_key> <numbersign> <dollar> <Arabic_4> <Arabic_6> <space>         : "𝇭"   # Stein-Zimmermann Quarter Tone Flat
+<Multi_key> <numbersign> <dollar> <Arabic_4> <Arabic_6> <Down> <space>  : "𝇴"   # Stein-Zimmermann Quarter Tone Flat Down
+<Multi_key> <numbersign> <dollar> <Arabic_4> <Arabic_6> <Up> <space>    : "𝇳"   # Stein-Zimmermann Quarter Tone Flat Up
+
+
+# Modern Musical Notation (Stress Marks) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <plus> <dead_abovedot> <space> : "𝄧"   # Musical Stress
+<Multi_key> <numbersign> <minus> <dead_caron> <space>   : "𝄨"   # Musical Unstress
+
+
+# Modern Musical Notation (Tones) (Alphabetical)
+<Multi_key> <numbersign> <Arabic_2> <space>                                         : "𝄪"  # Double Sharp
+<Multi_key> <numbersign> <Arabic_4> <Arabic_6> <space>                              : "𝄳"  # Quarter Tone Flat
+<Multi_key> <numbersign> <Arabic_6> <space>                                         : "♭"  # Flat
+<Multi_key> <numbersign> <Arabic_6> <Arabic_2> <space>                              : "𝄫"  # Double Flat
+<Multi_key> <numbersign> <Arabic_6> <Arabic_3> <space>                              : "𝉠"   # Triple Flat
+<Multi_key> <numbersign> <Arabic_6> <Arabic_6> <space>                              : "𝄫"  # Double Flat
+<Multi_key> <numbersign> <Arabic_6> <Arabic_6> <Arabic_6> <space>                   : "𝉠"   # Triple Flat
+<Multi_key> <numbersign> <Arabic_6> <Up> <space>                                    : "𝄬"  # Flat Up
+<Multi_key> <numbersign> <Arabic_6> <Down> <space>                                  : "𝄭"  # Flat Down
+<Multi_key> <numbersign> <Arabic_4> <space>                                         : "𝄲"  # Quarter Tone Sharp
+<Multi_key> <numbersign> <Arabic_8> <Arabic_veh> <Arabic_alef> <space>              : "𝄶"   # Ottava Alta
+<Multi_key> <numbersign> <Arabic_8> <Arabic_veh> <Arabic_beh> <space>               : "𝄷"   # Ottava Bassa
+<Multi_key> <numbersign> <Arabic_1> <Arabic_5> <Arabic_meem> <Arabic_alef> <space>  : "𝄸"   # Quindicesima Alta
+<Multi_key> <numbersign> <Arabic_1> <Arabic_5> <Arabic_meem> <Arabic_beh> <space>   : "𝄹"   # Quindicesima Bassa
+<Multi_key> <numbersign> <Arabic_teh> <Arabic_ra> <space>                           : "𝆖"    # Musical Trill
+
+
+# Modern Musical Notation (Turkish & Arabic Tones) (Non-Alphabetical Arabic)
+<Multi_key> <numbersign> <Arabic_3> <space>                         : "𝉚"   # Büyük Mücenneb Sharp
+<Multi_key> <numbersign> <bar> <Arabic_6> <space>                   : "𝉘"   # Arabic ¾-Tone Flat
+<Multi_key> <numbersign> <minus> <dead_stroke> <Arabic_6> <space>   : "𝉖"   # Arabic ¼-Tone/Bakiye Flat
+<Multi_key> <numbersign> <equal> <Arabic_6> <space>                 : "𝉗"   # Büyük Mücenneb Flat
+
+##################
+# [END OF RULES] #
+##################
