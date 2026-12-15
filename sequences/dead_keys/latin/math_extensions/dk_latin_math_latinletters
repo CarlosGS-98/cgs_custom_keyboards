@@ -2,7 +2,7 @@
 # [AUTHOR]: Carlos González Sanz
 #
 # [NOTE]: This file is part of the "Logic + Math Symbols" Dead Key,
-# which has been separated to  better maintain
+# which has been separated into multiple files to better maintain
 # different aspects pertaining to this extensive dead key.
 #
 # [NOTE]: The specific formatting of each character
@@ -560,6 +560,7 @@
 <U221D> <backslash> <braceleft> <r> <braceright> <underscore> <space>           : "𝑟"
 <U221D> <backslash> <braceleft> <S> <braceright> <underscore> <space>           : "𝑆"
 <U221D> <backslash> <braceleft> <s> <braceright> <underscore> <space>           : "𝑠"
+<U221D> <backslash> <braceleft> <ssharp> <braceright> <underscore> <space>      : "𝚦"   # Sursolidum (x⁵)
 <U221D> <backslash> <braceleft> <T> <braceright> <underscore> <space>           : "𝑇"
 <U221D> <backslash> <braceleft> <t> <braceright> <underscore> <space>           : "𝑡"
 <U221D> <backslash> <braceleft> <U> <braceright> <underscore> <space>           : "𝑈"

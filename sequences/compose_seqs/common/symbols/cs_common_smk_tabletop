@@ -143,7 +143,6 @@
 #
 # [Main source]: https://en.wikipedia.org/wiki/Dice#Unicode_representation
 #
-#
 <Multi_key> <U232C> <bracketleft> <0> <bracketright>    : "🎲"  # Regular Dice
 <Multi_key> <U232C> <bracketleft> <1> <bracketright>    : "⚀"
 <Multi_key> <U232C> <bracketleft> <2> <bracketright>    : "⚁"

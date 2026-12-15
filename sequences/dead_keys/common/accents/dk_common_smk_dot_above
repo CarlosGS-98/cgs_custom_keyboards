@@ -11,6 +11,19 @@
 <dead_abovedot> <dead_abovedot> : "˙"   # Regular spacing dot above
 <dead_abovedot> <less>          : "᷸"    # Combining dot above left
 <dead_abovedot> <greater>       : "͘"    # Combining dot above right
+<dead_abovedot> <Right>         : "͘"    # Combining dot above right
+
+
+# Arabic extensions
+<dead_abovedot> <at> <space>                                : "﮲"    # Arabic dot above
+<dead_abovedot> <at> <1>                                    : "࣪"    # Rohingya tone Hārbāy above ([˥])
+<dead_abovedot> <at> <Arabic_1>                             : "࣪"    # Rohingya tone Hārbāy above ([˥])
+<dead_abovedot> <at> <2>                                    : "࣫"    # Rohingya tone Ṭelā above ([˥˩])
+<dead_abovedot> <at> <Arabic_2>                             : "࣫"    # Rohingya tone Ṭelā above ([˥˩])
+<dead_abovedot> <at> <8>                                    : "࣬"    # Rohingya tone Ṭāna above ([˩˥])
+<dead_abovedot> <at> <Arabic_8>                             : "࣬"    # Rohingya tone Ṭāna above ([˩˥])
+<dead_abovedot> <at> <periodcentered> <space>               : "࢈"    # Arabic raised round dot
+<dead_abovedot> <at> <periodcentered> <asterisk> <space>    : "࣎"    # Arabic large round dot above
 
 ##################
 # [END OF RULES] #

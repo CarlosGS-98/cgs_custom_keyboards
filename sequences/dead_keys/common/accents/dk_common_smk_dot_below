@@ -2,7 +2,7 @@
 # [AUTHOR]: Carlos González Sanz
 #
 # > The purpose of this file is to store default
-# > Compose rules for the diacritical dot above
+# > Compose rules for the diacritical dot below
 # > across multiple writing systems.
 #
 
@@ -11,6 +11,18 @@
 <dead_belowdot> <dead_belowdot> : "̣"    # Combining dot below
 <dead_belowdot> <less>          : "᷸"    # Combining dot above left
 <dead_belowdot> <greater>       : "͘"    # Combining dot above right
+
+
+# Arabic extensions
+<dead_belowdot> <at> <space>                        : "ٜ"    # Arabic dot below
+<dead_belowdot> <at> <1>                            : "࣭"    # Rohingya tone Hārbāy below ([˥])
+<dead_belowdot> <at> <Arabic_1>                     : "࣭"    # Rohingya tone Hārbāy below ([˥])
+<dead_belowdot> <at> <2>                            : "࣮"    # Rohingya tone Ṭelā below ([˥˩])
+<dead_belowdot> <at> <Arabic_2>                     : "࣮"    # Rohingya tone Ṭelā below ([˥˩])
+<dead_belowdot> <at> <8>                            : "࣯"    # Rohingya tone Ṭāna below ([˩˥])
+<dead_belowdot> <at> <Arabic_8>                     : "࣯"    # Rohingya tone Ṭāna below ([˩˥])
+<dead_abovedot> <at> <period> <space>               : "ࢇ"    # Arabic baseline round dot
+<dead_abovedot> <at> <period> <asterisk> <space>    : "࣏"    # Arabic large round dot below
 
 ##################
 # [END OF RULES] #
