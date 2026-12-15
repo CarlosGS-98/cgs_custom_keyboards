@@ -1,0 +1,568 @@
+# Arabic Abjad | Board Game Symbols Rules
+# [AUTHOR]: Carlos González Sanz
+#
+# > The purpose of this file is to store default
+# > Compose rules for typing board game symbols
+# > that can be input with Arabic characters
+# > by using the "Miscellaneous Symbols" dead key (<U232C>)
+# > in conjunction with the Compose Key (<Multi_key>).
+#
+
+# Anglo-French Playing Card Symbols (Alphabetical Arabic)
+#
+# [NOTE]: All symbols listed here are enclosed inside square brackets.
+#
+# [NOTE]: Each piece does also encode info about its suit and value
+#         in the following regex-like notation:
+#           
+#         regexp = \[([٠-٩]{,2}|[ف ا ق م])?[(->)|(<3)|(<>)|(\.3)](\*)?\]
+#
+#         Where:
+#         - [ف ا ق م]               = Any non-numerical playing card (Knight/Cavalier -> Jack -> Queen -> King).
+#         - (->)|(<3)|(<>)|(\.3)]   = The card's own suit (Spade, Heart, Diamond or Club). Omitting the card's value will output the corresponding suit symbol.
+#         - \*                      = Whether the current suit is black. If not entered, it means the current suit is white/red.
+#
+# [Main source]: https://en.wikipedia.org/wiki/Playing_cards_in_Unicode
+#
+<Multi_key> <U232C> <bracketleft> <Arabic_alef> <minus> <greater> <bracketright>            : "🂫"  # Jack of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_feh> <minus> <greater> <bracketright>             : "🂬"  # Knight of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <minus> <greater> <bracketright>             : "🂭"  # Queen of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <minus> <greater> <bracketright>             : "🂮"  # King of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_alef> <less> <Arabic_3> <bracketright>            : "🂻"  # Jack of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_feh> <less> <Arabic_3> <bracketright>             : "🂼"  # Knight of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <less> <Arabic_3> <bracketright>             : "🂽"  # Queen of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <less> <Arabic_3> <bracketright>             : "🂾"  # King of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_alef> <less> <greater> <bracketright>             : "🃋"  # Jack of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_feh> <less> <greater> <bracketright>              : "🃌"  # Knight of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <less> <greater> <bracketright>              : "🃍"  # Queen of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <less> <greater> <bracketright>              : "🃎"  # King of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_alef> <period> <Arabic_3> <bracketright>          : "🃛"  # Jack of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_feh> <period> <Arabic_3> <bracketright>           : "🃜"  # Knight of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <period> <Arabic_3> <bracketright>           : "🃝"  # Queen of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <period> <Arabic_3> <bracketright>           : "🃞"  # King of Clubs
+<Multi_key> <U232C> <bracketleft> <dollar> <Arabic_0> <bracketright>                        : "🂠"  # Anglo-French Playing Card Back
+<Multi_key> <U232C> <bracketleft> <dollar> <Arabic_1> <bracketright>                        : "🂿"   # Red Joker
+<Multi_key> <U232C> <bracketleft> <dollar> <Arabic_2> <bracketright>                        : "🃏"  # Black Joker
+<Multi_key> <U232C> <bracketleft> <dollar> <Arabic_3> <bracketright>                        : "🃟"  # White Joker
+<Multi_key> <U232C> <bracketleft> <minus> <greater> <bracketright>                          : "♤"  # White Spade
+<Multi_key> <U232C> <bracketleft> <minus> <greater> <asterisk> <bracketright>               : "♠"   # Black Spade
+<Multi_key> <U232C> <bracketleft> <minus> <greater> <at> <bracketright>                     : "♠️"  # Spade Emoji
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <minus> <greater> <bracketright>               : "🂡"  # Ace of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <minus> <greater> <bracketright>               : "🂢"  # Two of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <minus> <greater> <bracketright>               : "🂣"  # Three of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <minus> <greater> <bracketright>               : "🂤"  # Four of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <minus> <greater> <bracketright>               : "🂥"  # Five of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <minus> <greater> <bracketright>               : "🂦"  # Six of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_7> <minus> <greater> <bracketright>               : "🂧"  # Seven of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_8> <minus> <greater> <bracketright>               : "🂨"  # Eight of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <minus> <greater> <bracketright>               : "🂩"  # Nine of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_0> <minus> <greater> <bracketright>    : "🂪"  # Ten of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_1> <minus> <greater> <bracketright>    : "🂫"  # Jack of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_2> <minus> <greater> <bracketright>    : "🂬"  # Knight of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_3> <minus> <greater> <bracketright>    : "🂭"  # Queen of Spades
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_4> <minus> <greater> <bracketright>    : "🂮"  # King of Spades
+<Multi_key> <U232C> <bracketleft> <less> <Arabic_3> <bracketright>                          : "♡"  # White Heart
+<Multi_key> <U232C> <bracketleft> <less> <Arabic_3> <asterisk> <bracketright>               : "♥"   # Black Heart
+<Multi_key> <U232C> <bracketleft> <less> <Arabic_3> <at> <bracketright>                     : "♥️"  # Heart Emoji
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <less> <Arabic_3> <bracketright>               : "🂱"  # Ace of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <less> <Arabic_3> <bracketright>               : "🂲"  # Two of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <less> <Arabic_3> <bracketright>               : "🂳"  # Three of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <less> <Arabic_3> <bracketright>               : "🂴"  # Four of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <less> <Arabic_3> <bracketright>               : "🂵"  # Five of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <less> <Arabic_3> <bracketright>               : "🂶"  # Six of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_7> <less> <Arabic_3> <bracketright>               : "🂷"  # Seven of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_8> <less> <Arabic_3> <bracketright>               : "🂸"  # Eight of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <less> <Arabic_3> <bracketright>               : "🂹"  # Nine of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_0> <less> <Arabic_3> <bracketright>    : "🂺"  # Ten of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_1> <less> <Arabic_3> <bracketright>    : "🂻"  # Jack of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_2> <less> <Arabic_3> <bracketright>    : "🂼"  # Knight of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_3> <less> <Arabic_3> <bracketright>    : "🂽"  # Queen of Hearts
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_4> <less> <Arabic_3> <bracketright>    : "🂾"  # King of Hearts
+<Multi_key> <U232C> <bracketleft> <less> <greater> <bracketright>                           : "♢"  # White Diamond
+<Multi_key> <U232C> <bracketleft> <less> <greater> <asterisk> <bracketright>                : "♦"   # Black Diamond
+<Multi_key> <U232C> <bracketleft> <less> <greater> <at> <bracketright>                      : "♦️"  # Diamond Emoji
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <less> <greater> <bracketright>                : "🃁"  # Ace of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <less> <greater> <bracketright>                : "🃂"  # Two of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <less> <greater> <bracketright>                : "🃃"  # Three of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <less> <greater> <bracketright>                : "🃄"  # Four of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <less> <greater> <bracketright>                : "🃅"  # Five of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <less> <greater> <bracketright>                : "🃆"  # Six of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_7> <less> <greater> <bracketright>                : "🃇"  # Seven of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_8> <less> <greater> <bracketright>                : "🃈"  # Eight of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <less> <greater> <bracketright>                : "🃉"  # Nine of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_0> <less> <greater> <bracketright>     : "🃊"  # Ten of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_1> <less> <greater> <bracketright>     : "🃋"  # Jack of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_2> <less> <greater> <bracketright>     : "🃌"  # Knight of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_3> <less> <greater> <bracketright>     : "🃍"  # Queen of Diamonds
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_4> <less> <greater> <bracketright>     : "🃎"  # King of Diamonds
+<Multi_key> <U232C> <bracketleft> <period> <Arabic_3> <bracketright>                        : "♧"  # White Club
+<Multi_key> <U232C> <bracketleft> <period> <Arabic_3> <asterisk> <bracketright>             : "♣"   # Black Club
+<Multi_key> <U232C> <bracketleft> <period> <Arabic_3> <at> <bracketright>                   : "♣️"  # Club Emoji
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <period> <Arabic_3> <bracketright>             : "🃑"  # Ace of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <period> <Arabic_3> <bracketright>             : "🃒"  # Two of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <period> <Arabic_3> <bracketright>             : "🃓"  # Three of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <period> <Arabic_3> <bracketright>             : "🃔"  # Four of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <period> <Arabic_3> <bracketright>             : "🃕"  # Five of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <period> <Arabic_3> <bracketright>             : "🃖"  # Six of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_7> <period> <Arabic_3> <bracketright>             : "🃗"  # Seven of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_8> <period> <Arabic_3> <bracketright>             : "🃘"  # Eight of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <period> <Arabic_3> <bracketright>             : "🃙"  # Nine of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_0> <period> <Arabic_3> <bracketright>  : "🃚"  # Ten of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_1> <period> <Arabic_3> <bracketright>  : "🃛"  # Jack of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_2> <period> <Arabic_3> <bracketright>  : "🃜"  # Knight of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_3> <period> <Arabic_3> <bracketright>  : "🃝"  # Queen of Clubs
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_4> <period> <Arabic_3> <bracketright>  : "🃞"  # King of Clubs
+
+
+# Chess Piece Symbols
+#
+# [NOTE]: All symbols listed here are enclosed inside square brackets.
+#         Additionally, each symbol is represented by their
+#         corresponding letter in both the English and Spanish
+#         algebraic chess notations whenever possible.
+#
+# [NOTE]: Each piece does also encode info about its rotation and color
+#         in the following regex-like notation:
+#           
+#         regexp = \[[ا ب څ د ّ ه ك ن ق ر ت]*([0-9]{,3})?[*-]?\]
+#
+#         Where:
+#         - [ا ب څ د ّ ه ك ن ق ر ت]   = Any orthodox chess piece (including both the alfil and ferz) and some fairy chess pieces. Omitting this field will always produce a pawn.
+#         - [0-9]{,3}               = The piece's own rotation measured in sexagesimal degrees (more specifically, in multiples of 45º). The default rotation is 0º.
+#         - [*-]                    = The piece's own color ("*" for black, "-" for neutral). Leaving this field blank will result in a white piece.
+#
+# [Main source]: https://en.wikipedia.org/wiki/Chess_symbols_in_Unicode
+#
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <Arabic_0> <bracketright>                                      : "🨎"   # White Pawn + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_8> <Arabic_0> <bracketright>                           : "🨣"   # White Pawn + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <Arabic_7> <Arabic_0> <bracketright>                           : "🨸"   # White Pawn + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <Arabic_0> <minus> <bracketright>                              : "🨚"   # Neutral Pawn + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_8> <Arabic_0> <minus> <bracketright>                   : "🨯"   # Neutral Pawn + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <Arabic_7> <Arabic_0> <minus> <bracketright>                   : "🩄"   # Neutral Pawn + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <Arabic_0> <asterisk> <bracketright>                           : "🨔"   # Black Pawn + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_8> <Arabic_0> <asterisk> <bracketright>                : "🨩"   # Black Pawn + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <Arabic_7> <Arabic_0> <asterisk> <bracketright>                : "🨾"   # Black Pawn + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_alef> <bracketright>                                              : "🩕"  # White Alfil [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_alef> <asterisk> <bracketright>                                   : "🩗"  # Black Alfil [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <bracketright>                                               : "♗"  # White Bishop
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_9> <Arabic_0> <bracketright>                         : "🨌"  # White Bishop + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_1> <Arabic_8> <Arabic_0> <bracketright>              : "🨡"  # White Bishop + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_2> <Arabic_7> <Arabic_0> <bracketright>              : "🨶"  # White Bishop + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_noon> <bracketright>                                 : "🩐"  # White Princess
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <minus> <bracketright>                                       : "🨃"  # Neutral Bishop
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_9> <Arabic_0> <minus> <bracketright>                 : "🨘"  # Neutral Bishop + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_1> <Arabic_8> <Arabic_0> <minus> <bracketright>      : "🨭"  # Neutral Bishop + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_2> <Arabic_7> <Arabic_0> <minus> <bracketright>      : "🩂"  # Neutral Bishop + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <asterisk> <bracketright>                                    : "♝"  # Black Bishop
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_9> <Arabic_0> <asterisk> <bracketright>              : "🨒"  # Black Bishop + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_1> <Arabic_8> <Arabic_0> <asterisk> <bracketright>   : "🨧"  # Black Bishop + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_2> <Arabic_7> <Arabic_0> <asterisk> <bracketright>   : "🨼"  # Black Bishop + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_noon> <asterisk> <bracketright>                      : "🩓"  # Black Princess
+<Multi_key> <U232C> <bracketleft> <U0685> <bracketright>                                                    : "♘"  # Caballo Blanco [ES]
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_4> <Arabic_5> <bracketright>                              : "🨆"  # Caballo Blanco [ES] + 45º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_9> <Arabic_0> <bracketright>                              : "🨍"  # Caballo Blanco [ES] + 90º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_1> <Arabic_3> <Arabic_5> <bracketright>                   : "🨛"  # Caballo Blanco [ES] + 135º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_1> <Arabic_8> <Arabic_0> <bracketright>                   : "🨢"  # Caballo Blanco [ES] + 180º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_2> <Arabic_2> <Arabic_5> <bracketright>                   : "🨰"  # Caballo Blanco [ES] + 225º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_2> <Arabic_7> <Arabic_0> <bracketright>                   : "🨷"  # Caballo Blanco [ES] + 270º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_3> <Arabic_1> <Arabic_5> <bracketright>                   : "🩅"  # Caballo Blanco [ES] + 315º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_dal> <bracketright>                                       : "🩎"  # Amazona Blanca [ES]
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_teh> <bracketright>                                       : "🩏"  # Canciller Blanco [ES]
+<Multi_key> <U232C> <bracketleft> <U0685> <minus> <bracketright>                                            : "🨄"  # Caballo Neutro [ES]
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_4> <Arabic_5> <minus> <bracketright>                      : "🨈"  # Caballo Neutro [ES] + 45º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_9> <Arabic_0> <minus> <bracketright>                      : "🨙"  # Caballo Neutro [ES] + 90º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_1> <Arabic_3> <Arabic_5> <minus> <bracketright>           : "🨝"  # Caballo Neutro [ES] + 135º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_1> <Arabic_8> <Arabic_0> <minus> <bracketright>           : "🨮"  # Caballo Neutro [ES] + 180º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_2> <Arabic_2> <Arabic_5> <minus> <bracketright>           : "🨲"  # Caballo Neutro [ES] + 225º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_2> <Arabic_7> <Arabic_0> <minus> <bracketright>           : "🩃"  # Caballo Neutro [ES] + 270º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_3> <Arabic_1> <Arabic_5> <minus> <bracketright>           : "🩇"  # Caballo Neutro [ES] + 315º
+<Multi_key> <U232C> <bracketleft> <U0685> <asterisk> <bracketright>                                         : "♞"  # Caballo Negro [ES]
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_4> <Arabic_5> <asterisk> <bracketright>                   : "🨇"  # Caballo Negro [ES] + 45º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_9> <Arabic_0> <asterisk> <bracketright>                   : "🨓"  # Caballo Negro [ES] + 90º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_1> <Arabic_3> <Arabic_5> <asterisk> <bracketright>        : "🨜"  # Caballo Negro [ES] + 135º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_1> <Arabic_8> <Arabic_0> <asterisk> <bracketright>        : "🨨"  # Caballo Negro [ES] + 180º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_2> <Arabic_2> <Arabic_5> <asterisk> <bracketright>        : "🨱"  # Caballo Negro [ES] + 225º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_2> <Arabic_7> <Arabic_0> <asterisk> <bracketright>        : "🨽"  # Caballo Negro [ES] + 270º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_3> <Arabic_1> <Arabic_5> <asterisk> <bracketright>        : "🩆"  # Caballo Negro [ES] + 315º
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_dal> <asterisk> <bracketright>                            : "🩑"  # Amazona Negra [ES]
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_teh> <asterisk> <bracketright>                            : "🩒"  # Canciller Negro [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <bracketright>                                               : "♕"  # Dama Blanca [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <Arabic_9> <Arabic_0> <bracketright>                         : "🨊"  # Dama Blanca [ES] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <Arabic_1> <Arabic_8> <Arabic_0> <bracketright>              : "🨟"  # Dama Blanca [ES] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <Arabic_2> <Arabic_7> <Arabic_0> <bracketright>              : "🨴"  # Dama Blanca [ES] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <U0685> <bracketright>                                       : "🩎"  # Amazona Blanca [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <minus> <bracketright>                                       : "🨁"  # Dama Neutra [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <Arabic_9> <Arabic_0> <minus> <bracketright>                 : "🨖"  # Dama Neutra [ES] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <Arabic_1> <Arabic_8> <Arabic_0> <minus> <bracketright>      : "🨫"  # Dama Neutra [ES] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <Arabic_2> <Arabic_7> <Arabic_0> <minus> <bracketright>      : "🩀"  # Dama Neutra [ES] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <asterisk> <bracketright>                                    : "♛"  # Dama Negra [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <Arabic_9> <Arabic_0> <asterisk> <bracketright>              : "🨐"  # Dama Negra [ES] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <Arabic_1> <Arabic_8> <Arabic_0> <asterisk> <bracketright>   : "🨥"  # Dama Negra [ES] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <Arabic_2> <Arabic_7> <Arabic_0> <asterisk> <bracketright>   : "🨺"  # Dama Negra [ES] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_dal> <U0685> <asterisk> <bracketright>                            : "🩑"  # Amazona BlNegraanca [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_shadda> <bracketright>                                            : "🩕"  # Elefante Blanco [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_shadda> <asterisk> <bracketright>                                 : "🩗"  # Elefante Negro [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_feh> <bracketright>                                               : "🩔"  # White Ferz
+<Multi_key> <U232C> <bracketleft> <Arabic_feh> <asterisk> <bracketright>                                    : "🩖"  # Black Ferz
+<Multi_key> <U232C> <bracketleft> <Arabic_ha> <bracketright>                                                : "🩈"  # White Equihopper
+<Multi_key> <U232C> <bracketleft> <Arabic_ha> <Arabic_9> <Arabic_0> <bracketright>                          : "🩋"  # White Equihopper + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_ha> <minus> <bracketright>                                        : "🩊"  # Neutral Equihopper
+<Multi_key> <U232C> <bracketleft> <Arabic_ha> <Arabic_9> <Arabic_0> <minus> <bracketright>                  : "🩍"  # Neutral Equihopper + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_ha> <asterisk> <bracketright>                                     : "🩉"  # Black Equihopper
+<Multi_key> <U232C> <bracketleft> <Arabic_ha> <Arabic_9> <Arabic_0> <asterisk> <bracketright>               : "🩌"  # Black Equihopper + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <bracketright>                                               : "♔"  # White King
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <Arabic_9> <Arabic_0> <bracketright>                         : "🨉"  # White King + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <Arabic_1> <Arabic_8> <Arabic_0> <bracketright>              : "🨞"  # White King + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <Arabic_2> <Arabic_7> <Arabic_0> <bracketright>              : "🨳"  # White King + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <minus> <bracketright>                                       : "🨀"  # Neutral King
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <Arabic_9> <Arabic_0> <minus> <bracketright>                 : "🨕"  # Neutral King + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <Arabic_1> <Arabic_8> <Arabic_0> <minus> <bracketright>      : "🨪"  # Neutral King + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <Arabic_2> <Arabic_7> <Arabic_0> <minus> <bracketright>      : "🨿"  # Neutral King + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <asterisk> <bracketright>                                    : "♚"  # Black King
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <Arabic_9> <Arabic_0> <asterisk> <bracketright>              : "🨏"  # Black King + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <Arabic_1> <Arabic_8> <Arabic_0> <asterisk> <bracketright>   : "🨤"  # Black King + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_kaf> <Arabic_2> <Arabic_7> <Arabic_0> <asterisk> <bracketright>   : "🨹"  # Black King + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <bracketright>                                              : "♘"  # White Knight [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_4> <Arabic_5> <bracketright>                        : "🨆"  # White Knight [EN] + 45º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_9> <Arabic_0> <bracketright>                        : "🨍"  # White Knight [EN] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_1> <Arabic_3> <Arabic_5> <bracketright>             : "🨛"  # White Knight [EN] + 135º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_1> <Arabic_8> <Arabic_0> <bracketright>             : "🨢"  # White Knight [EN] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_2> <Arabic_2> <Arabic_5> <bracketright>             : "🨰"  # White Knight [EN] + 225º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_2> <Arabic_7> <Arabic_0> <bracketright>             : "🨷"  # White Knight [EN] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_3> <Arabic_1> <Arabic_5> <bracketright>             : "🩅"  # White Knight [EN] + 315º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_beh> <bracketright>                                 : "🩐"  # White Princess
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_ra> <bracketright>                                  : "🩏"  # White Empress [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_qaf> <bracketright>                                 : "🩎"  # White Amazon [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <minus> <bracketright>                                      : "🨄"  # Neutral Knight [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_4> <Arabic_5> <minus> <bracketright>                : "🨈"  # Neutral Knight [EN] + 45º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_9> <Arabic_0> <minus> <bracketright>                : "🨙"  # Neutral Knight [EN] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_1> <Arabic_3> <Arabic_5> <minus> <bracketright>     : "🨝"  # Neutral Knight [EN] + 135º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_1> <Arabic_8> <Arabic_0> <minus> <bracketright>     : "🨮"  # Neutral Knight [EN] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_2> <Arabic_2> <Arabic_5> <minus> <bracketright>     : "🨲"  # Neutral Knight [EN] + 225º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_2> <Arabic_7> <Arabic_0> <minus> <bracketright>     : "🩃"  # Neutral Knight [EN] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_3> <Arabic_1> <Arabic_5> <minus> <bracketright>     : "🩇"  # Neutral Knight [EN] + 315º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <asterisk> <bracketright>                                   : "♞"  # Black Knight [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_4> <Arabic_5> <asterisk> <bracketright>             : "🨇"  # Black Knight [EN] + 45º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_9> <Arabic_0> <asterisk> <bracketright>             : "🨓"  # Black Knight [EN] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_1> <Arabic_3> <Arabic_5> <asterisk> <bracketright>  : "🨜"  # Black Knight [EN] + 135º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_1> <Arabic_8> <Arabic_0> <asterisk> <bracketright>  : "🨨"  # Black Knight [EN] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_2> <Arabic_2> <Arabic_5> <asterisk> <bracketright>  : "🨱"  # Black Knight [EN] + 225º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_2> <Arabic_7> <Arabic_0> <asterisk> <bracketright>  : "🨽"  # Black Knight [EN] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_3> <Arabic_1> <Arabic_5> <asterisk> <bracketright>  : "🩆"  # Black Knight [EN] + 315º
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_beh> <asterisk> <bracketright>                      : "🩓"  # Black Princess
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_ra> <asterisk> <bracketright>                       : "🩒"  # Black Empress [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <Arabic_qaf> <asterisk> <bracketright>                      : "🩑"  # Black Amazon [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <bracketright>                                               : "♕"  # White Queen [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_9> <Arabic_0> <bracketright>                         : "🨊"  # White Queen [EN] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_1> <Arabic_8> <Arabic_0> <bracketright>              : "🨟"  # White Queen [EN] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_2> <Arabic_7> <Arabic_0> <bracketright>              : "🨴"  # White Queen [EN] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_noon> <bracketright>                                 : "🩎"  # White Amazon [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <minus> <bracketright>                                       : "🨁"  # Neutral Queen [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_9> <Arabic_0> <minus> <bracketright>                 : "🨖"  # Neutral Queen [EN] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_1> <Arabic_8> <Arabic_0> <minus> <bracketright>      : "🨫"  # Neutral Queen [EN] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_2> <Arabic_7> <Arabic_0> <minus> <bracketright>      : "🩀"  # Neutral Queen [EN] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <asterisk> <bracketright>                                    : "♛"  # Black Queen [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_9> <Arabic_0> <asterisk> <bracketright>              : "🨐"  # Black Queen [EN] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_1> <Arabic_8> <Arabic_0> <asterisk> <bracketright>   : "🨥"  # Black Queen [EN] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_qaf> <Arabic_2> <Arabic_7> <Arabic_0> <asterisk> <bracketright>   : "🨺"  # Black Queen [EN] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <bracketright>                                                : "♖"  # White Rook [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_9> <Arabic_0> <bracketright>                          : "🨋"  # White Rook [EN] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_1> <Arabic_8> <Arabic_0> <bracketright>               : "🨠"  # White Rook [EN] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_2> <Arabic_7> <Arabic_0> <bracketright>               : "🨵"  # White Rook [EN] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_noon> <bracketright>                                  : "🩏"  # White Empress [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <minus> <bracketright>                                        : "🨂"  # Neutral Rook [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_9> <Arabic_0> <minus> <bracketright>                  : "🨗"  # Neutral Rook [EN] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_1> <Arabic_8> <Arabic_0> <minus> <bracketright>       : "🨬"  # Neutral Rook [EN] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_2> <Arabic_7> <Arabic_0> <minus> <bracketright>       : "🩁"  # Neutral Rook [EN] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <asterisk> <bracketright>                                     : "♜"  # Black Rook [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_9> <Arabic_0> <asterisk> <bracketright>               : "🨑"  # Black Rook [EN] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_1> <Arabic_8> <Arabic_0> <asterisk> <bracketright>    : "🨦"  # Black Rook [EN] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_2> <Arabic_7> <Arabic_0> <asterisk> <bracketright>    : "🨻"  # Black Rook [EN] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <Arabic_noon> <asterisk> <bracketright>                       : "🩒"  # Black Empress [EN]
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <bracketright>                                               : "♖"  # Torre Blanca [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <Arabic_9> <Arabic_0> <bracketright>                         : "🨋"  # Torre Blanca [ES] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <Arabic_1> <Arabic_8> <Arabic_0> <bracketright>              : "🨠"  # Torre Blanca [ES] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <Arabic_2> <Arabic_7> <Arabic_0> <bracketright>              : "🨵"  # Torre Blanca [ES] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <U0685> <bracketright>                                       : "🩏"  # Canciller Blanco [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <minus> <bracketright>                                       : "🨂"  # Torre Neutra [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <Arabic_9> <Arabic_0> <minus> <bracketright>                 : "🨗"  # Torre Neutra [ES] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <Arabic_1> <Arabic_8> <Arabic_0> <minus> <bracketright>      : "🨬"  # Torre Neutra [ES] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <Arabic_2> <Arabic_7> <Arabic_0> <minus> <bracketright>      : "🩁"  # Torre Neutra [ES] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <asterisk> <bracketright>                                    : "♜"  # Torre Negra [ES]
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <Arabic_9> <Arabic_0> <asterisk> <bracketright>              : "🨑"  # Torre Negra [ES] + 90º
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <Arabic_1> <Arabic_8> <Arabic_0> <asterisk> <bracketright>   : "🨦"  # Torre Negra [ES] + 180º
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <Arabic_2> <Arabic_7> <Arabic_0> <asterisk> <bracketright>   : "🨻"  # Torre Negra [ES] + 270º
+<Multi_key> <U232C> <bracketleft> <Arabic_teh> <U0685> <asterisk> <bracketright>                            : "🩒"  # Canciller Negro [ES]
+
+
+# Dice Symbols
+#
+# [Main source]: https://en.wikipedia.org/wiki/Dice#Unicode_representation
+#
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <bracketright> : "🎲"  # Regular Dice
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <bracketright> : "⚀"
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <bracketright> : "⚁"
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <bracketright> : "⚂"
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <bracketright> : "⚃"
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <bracketright> : "⚄"
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <bracketright> : "⚅"
+
+
+# Domino Tile Symbols
+#
+# [NOTE]: All symbols listed here are enclosed inside square brackets.
+#
+# [NOTE]: Each piece does also encode info about its rotation and dot number
+#         in the following regex-like notation:
+#           
+#         regexp = \[[٠-٦\*][+\-][٠-٦\*]\]
+#
+#         Where "+" denotes a vertical tile, "-" a horizontal tile and "*" the tile's back.
+#
+# [Main source]: https://en.wikipedia.org/wiki/Domino_Tiles
+#
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <minus> <Arabic_0> <bracketright>  : "🀱"  # 0|0 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <minus> <Arabic_1> <bracketright>  : "🀲"  # 0|1 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <minus> <Arabic_2> <bracketright>  : "🀳"  # 0|2 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <minus> <Arabic_3> <bracketright>  : "🀴"  # 0|3 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <minus> <Arabic_4> <bracketright>  : "🀵"  # 0|4 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <minus> <Arabic_5> <bracketright>  : "🀶"  # 0|5 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <minus> <Arabic_6> <bracketright>  : "🀷"  # 0|6 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <plus> <Arabic_0> <bracketright>   : "🁣"   # 0|0 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <plus> <Arabic_1> <bracketright>   : "🁤"   # 0|1 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <plus> <Arabic_2> <bracketright>   : "🁥"   # 0|2 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <plus> <Arabic_3> <bracketright>   : "🁦"   # 0|3 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <plus> <Arabic_4> <bracketright>   : "🁧"   # 0|4 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <plus> <Arabic_5> <bracketright>   : "🁨"   # 0|5 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_0> <plus> <Arabic_6> <bracketright>   : "🁩"   # 0|6 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <minus> <Arabic_0> <bracketright>  : "🀸"  # 1|0 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <minus> <Arabic_1> <bracketright>  : "🀹"  # 1|1 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <minus> <Arabic_2> <bracketright>  : "🀺"  # 1|2 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <minus> <Arabic_3> <bracketright>  : "🀻"  # 1|3 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <minus> <Arabic_4> <bracketright>  : "🀼"  # 1|4 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <minus> <Arabic_5> <bracketright>  : "🀽"  # 1|5 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <minus> <Arabic_6> <bracketright>  : "🀾"  # 1|6 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <plus> <Arabic_0> <bracketright>   : "🁪"   # 1|0 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <plus> <Arabic_1> <bracketright>   : "🁫"   # 1|1 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <plus> <Arabic_2> <bracketright>   : "🁬"   # 1|2 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <plus> <Arabic_3> <bracketright>   : "🁭"   # 1|3 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <plus> <Arabic_4> <bracketright>   : "🁮"   # 1|4 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <plus> <Arabic_5> <bracketright>   : "🁯"   # 1|5 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <plus> <Arabic_6> <bracketright>   : "🁰"   # 1|6 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <minus> <Arabic_0> <bracketright>  : "🀿"  # 2|0 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <minus> <Arabic_1> <bracketright>  : "🁀"  # 2|1 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <minus> <Arabic_2> <bracketright>  : "🁁"  # 2|2 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <minus> <Arabic_3> <bracketright>  : "🁂"  # 2|3 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <minus> <Arabic_4> <bracketright>  : "🁃"  # 2|4 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <minus> <Arabic_5> <bracketright>  : "🁄"  # 2|5 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <minus> <Arabic_6> <bracketright>  : "🁅"  # 2|6 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <plus> <Arabic_0> <bracketright>   : "🁱"   # 2|0 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <plus> <Arabic_1> <bracketright>   : "🁲"   # 2|1 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <plus> <Arabic_2> <bracketright>   : "🁳"   # 2|2 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <plus> <Arabic_3> <bracketright>   : "🁴"   # 2|3 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <plus> <Arabic_4> <bracketright>   : "🁵"   # 2|4 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <plus> <Arabic_5> <bracketright>   : "🁶"   # 2|5 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <plus> <Arabic_6> <bracketright>   : "🁷"   # 2|6 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <minus> <Arabic_0> <bracketright>  : "🁆"  # 3|0 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <minus> <Arabic_1> <bracketright>  : "🁇"  # 3|1 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <minus> <Arabic_2> <bracketright>  : "🁈"  # 3|2 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <minus> <Arabic_3> <bracketright>  : "🁉"  # 3|3 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <minus> <Arabic_4> <bracketright>  : "🁊"  # 3|4 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <minus> <Arabic_5> <bracketright>  : "🁋"  # 3|5 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <minus> <Arabic_6> <bracketright>  : "🁌"  # 3|6 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <plus> <Arabic_0> <bracketright>   : "🁸"   # 3|0 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <plus> <Arabic_1> <bracketright>   : "🁹"   # 3|1 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <plus> <Arabic_2> <bracketright>   : "🁺"   # 3|2 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <plus> <Arabic_3> <bracketright>   : "🁻"   # 3|3 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <plus> <Arabic_4> <bracketright>   : "🁼"   # 3|4 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <plus> <Arabic_5> <bracketright>   : "🁽"   # 3|5 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <plus> <Arabic_6> <bracketright>   : "🁾"   # 3|6 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <minus> <Arabic_0> <bracketright>  : "🁍"  # 4|0 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <minus> <Arabic_1> <bracketright>  : "🁎"  # 4|1 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <minus> <Arabic_2> <bracketright>  : "🁏"  # 4|2 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <minus> <Arabic_3> <bracketright>  : "🁐"  # 4|3 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <minus> <Arabic_4> <bracketright>  : "🁑"  # 4|4 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <minus> <Arabic_5> <bracketright>  : "🁒"  # 4|5 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <minus> <Arabic_6> <bracketright>  : "🁓"  # 4|6 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <plus> <Arabic_0> <bracketright>   : "🁿"   # 4|0 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <plus> <Arabic_1> <bracketright>   : "🂀"   # 4|1 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <plus> <Arabic_2> <bracketright>   : "🂁"   # 4|2 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <plus> <Arabic_3> <bracketright>   : "🂂"   # 4|3 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <plus> <Arabic_4> <bracketright>   : "🂃"   # 4|4 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <plus> <Arabic_5> <bracketright>   : "🂄"   # 4|5 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <plus> <Arabic_6> <bracketright>   : "🂅"   # 4|6 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <minus> <Arabic_0> <bracketright>  : "🁔"  # 5|0 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <minus> <Arabic_1> <bracketright>  : "🁕"  # 5|1 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <minus> <Arabic_2> <bracketright>  : "🁖"  # 5|2 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <minus> <Arabic_3> <bracketright>  : "🁗"  # 5|3 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <minus> <Arabic_4> <bracketright>  : "🁘"  # 5|4 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <minus> <Arabic_5> <bracketright>  : "🁙"  # 5|5 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <minus> <Arabic_6> <bracketright>  : "🁚"  # 5|6 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <plus> <Arabic_0> <bracketright>   : "🂆"   # 5|0 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <plus> <Arabic_1> <bracketright>   : "🂇"   # 5|1 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <plus> <Arabic_2> <bracketright>   : "🂈"   # 5|2 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <plus> <Arabic_3> <bracketright>   : "🂉"   # 5|3 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <plus> <Arabic_4> <bracketright>   : "🂊"   # 5|4 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <plus> <Arabic_5> <bracketright>   : "🂋"   # 5|5 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <plus> <Arabic_6> <bracketright>   : "🂌"   # 5|6 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <minus> <Arabic_0> <bracketright>  : "🁛"  # 6|0 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <minus> <Arabic_1> <bracketright>  : "🁜"  # 6|1 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <minus> <Arabic_2> <bracketright>  : "🁝"  # 6|2 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <minus> <Arabic_3> <bracketright>  : "🁞"  # 6|3 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <minus> <Arabic_4> <bracketright>  : "🁟"  # 6|4 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <minus> <Arabic_5> <bracketright>  : "🁠"  # 6|5 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <minus> <Arabic_6> <bracketright>  : "🁡"  # 6|6 (Horizontal)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <plus> <Arabic_0> <bracketright>   : "🂍"   # 6|0 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <plus> <Arabic_1> <bracketright>   : "🂎"   # 6|1 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <plus> <Arabic_2> <bracketright>   : "🂏"   # 6|2 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <plus> <Arabic_3> <bracketright>   : "🂐"   # 6|3 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <plus> <Arabic_4> <bracketright>   : "🂑"   # 6|4 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <plus> <Arabic_5> <bracketright>   : "🂒"   # 6|5 (Vertical)
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <plus> <Arabic_6> <bracketright>   : "🂓"   # 6|6 (Horizontal)
+
+
+# Generic Bourgeois Tarot Card (Non-Alphabetical Arabic)
+#
+# [NOTE]: All symbols listed here are enclosed inside double square brackets.
+#
+# [Main source]: https://en.wikipedia.org/wiki/Playing_cards_in_Unicode
+#
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_0> <bracketright> <bracketright>            : "🃠"   # Trump Card 0 (Fool)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <bracketright> <bracketright>            : "🃡"   # Trump Card 1 (Individual)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_2> <bracketright> <bracketright>            : "🃢"   # Trump Card 2 (Childhood)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_3> <bracketright> <bracketright>            : "🃣"   # Trump Card 3 (Youth)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_4> <bracketright> <bracketright>            : "🃤"   # Trump Card 4 (Maturity)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_5> <bracketright> <bracketright>            : "🃥"   # Trump Card 5 (Old Age)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_6> <bracketright> <bracketright>            : "🃦"   # Trump Card 6 (Morning)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_7> <bracketright> <bracketright>            : "🃧"   # Trump Card 7 (Afternoon)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_8> <bracketright> <bracketright>            : "🃨"   # Trump Card 8 (Evening)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_9> <bracketright> <bracketright>            : "🃩"   # Trump Card 9 (Night)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_0> <bracketright> <bracketright> : "🃪"   # Trump Card 10 (Earth & Air)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_1> <bracketright> <bracketright> : "🃫"   # Trump Card 11 (Water & Fire)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_2> <bracketright> <bracketright> : "🃬"   # Trump Card 12 (Dance)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_3> <bracketright> <bracketright> : "🃭"   # Trump Card 13 (Shopping)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_4> <bracketright> <bracketright> : "🃮"   # Trump Card 14 (Open Air)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_5> <bracketright> <bracketright> : "🃯"   # Trump Card 15 (Visual Arts)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_6> <bracketright> <bracketright> : "🃰"   # Trump Card 16 (Spring)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_7> <bracketright> <bracketright> : "🃱"   # Trump Card 17 (Summer)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_8> <bracketright> <bracketright> : "🃲"   # Trump Card 18 (Autumn)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_1> <Arabic_9> <bracketright> <bracketright> : "🃳"   # Trump Card 19 (Winter)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_2> <Arabic_0> <bracketright> <bracketright> : "🃴"   # Trump Card 20 (The Game)
+<Multi_key> <U232C> <bracketleft> <bracketleft> <Arabic_2> <Arabic_1> <bracketright> <bracketright> : "🃵"   # Trump Card 21 (Collective)
+
+
+# Mahjong Tile Symbols
+#
+# [NOTE]: All symbols listed here are enclosed inside square brackets.
+#
+# [Main source]: https://en.wikipedia.org/wiki/Mahjong_Tiles_(Unicode_block)
+#
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <at> <bracketright>                : "🀢"   # Plum Blossom
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <at> <bracketright>                : "🀣"   # Orchid
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <at> <bracketright>                : "🀥"   # Chrysanthemum
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <at> <bracketright>                : "🀤"   # Bamboo
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <dollar> <bracketright>            : "🀙"   # One of Circles
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <dollar> <bracketright>            : "🀚"   # Two of Circles
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <dollar> <bracketright>            : "🀛"   # Three of Circles
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <dollar> <bracketright>            : "🀜"   # Four of Circles
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <dollar> <bracketright>            : "🀝"   # Five of Circles
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <dollar> <bracketright>            : "🀞"   # Six of Circles
+<Multi_key> <U232C> <bracketleft> <Arabic_7> <dollar> <bracketright>            : "🀟"   # Seven of Circles
+<Multi_key> <U232C> <bracketleft> <Arabic_8> <dollar> <bracketright>            : "🀠"   # Eight of Circles
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <dollar> <bracketright>            : "🀡"   # Nine of Circles
+<Multi_key> <U232C> <bracketleft> <at> <Arabic_1> <bracketright>                : "🀦"   # Spring
+<Multi_key> <U232C> <bracketleft> <at> <Arabic_2> <bracketright>                : "🀧"   # Summer
+<Multi_key> <U232C> <bracketleft> <at> <Arabic_3> <bracketright>                : "🀨"   # Autumn
+<Multi_key> <U232C> <bracketleft> <at> <Arabic_4> <bracketright>                : "🀩"   # Winter
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <Arabic_beh> <bracketright>        : "🀐"   # One of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_1> <U0685> <bracketright>             : "🀇"   # One of Characters
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <Arabic_beh> <bracketright>        : "🀑"   # Two of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_2> <U0685> <bracketright>             : "🀈"   # Two of Characters
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <Arabic_beh> <bracketright>        : "🀒"   # Three of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_3> <U0685> <bracketright>             : "🀉"   # Three of Characters
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <Arabic_beh> <bracketright>        : "🀓"   # Four of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_4> <U0685> <bracketright>             : "🀊"   # Four of Characters
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <Arabic_beh> <bracketright>        : "🀔"   # Five of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_5> <U0685> <bracketright>             : "🀋"   # Five of Characters
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <Arabic_beh> <bracketright>        : "🀕"   # Six of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_6> <U0685> <bracketright>             : "🀌"   # Six of Characters
+<Multi_key> <U232C> <bracketleft> <Arabic_7> <Arabic_beh> <bracketright>        : "🀖"   # Seven of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_7> <U0685> <bracketright>             : "🀍"   # Seven of Characters
+<Multi_key> <U232C> <bracketleft> <Arabic_8> <Arabic_beh> <bracketright>        : "🀗"   # Eight of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_8> <U0685> <bracketright>             : "🀎"   # Eight of Characters
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <Arabic_beh> <bracketright>        : "🀘"   # Nine of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_9> <U0685> <bracketright>             : "🀏"   # Nine of Characters
+<Multi_key> <U232C> <bracketleft> <at> <Arabic_meem> <bracketright>             : "🀫"   # Mahjong tile back
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_1> <bracketright>        : "🀐"   # One of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_2> <bracketright>        : "🀑"   # Two of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_3> <bracketright>        : "🀒"   # Three of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_4> <bracketright>        : "🀓"   # Four of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_5> <bracketright>        : "🀔"   # Five of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_6> <bracketright>        : "🀕"   # Six of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_7> <bracketright>        : "🀖"   # Seven of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_8> <bracketright>        : "🀗"   # Eight of Bamboos
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_9> <bracketright>        : "🀘"   # Nine of Bamboos
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_1> <bracketright>             : "🀇"   # One of Characters
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_2> <bracketright>             : "🀈"   # Two of Characters
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_3> <bracketright>             : "🀉"   # Three of Characters
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_4> <bracketright>             : "🀊"   # Four of Characters
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_5> <bracketright>             : "🀋"   # Five of Characters
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_6> <bracketright>             : "🀌"   # Six of Characters
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_7> <bracketright>             : "🀍"   # Seven of Characters
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_8> <bracketright>             : "🀎"   # Eight of Characters
+<Multi_key> <U232C> <bracketleft> <U0685> <Arabic_9> <bracketright>             : "🀏"   # Nine of Characters
+<Multi_key> <U232C> <bracketleft> <dollar> <Arabic_khah> <bracketright>         : "🀪"   # Mahjong Joker
+<Multi_key> <U232C> <bracketleft> <Arabic_shadda> <asciitilde> <bracketright>   : "🀀"   # East Wind
+<Multi_key> <U232C> <bracketleft> <Arabic_shadda> <dead_tilde> <bracketright>   : "🀀"   # East Wind
+<Multi_key> <U232C> <bracketleft> <Arabic_gaf> <at> <bracketright>              : "🀅"   # Green Dragon
+<Multi_key> <U232C> <bracketleft> <Arabic_khah> <dollar> <bracketright>         : "🀪"   # Mahjong Joker
+<Multi_key> <U232C> <bracketleft> <Arabic_meem> <at> <bracketright>             : "🀫"   # Mahjong tile back
+<Multi_key> <U232C> <bracketleft> <Arabic_ra> <at> <bracketright>               : "🀄"   # Red Dragon
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <asciitilde> <bracketright>     : "🀃"   # North Wind
+<Multi_key> <U232C> <bracketleft> <Arabic_noon> <dead_tilde> <bracketright>     : "🀃"   # North Wind
+<Multi_key> <U232C> <bracketleft> <Arabic_seen> <asciitilde> <bracketright>     : "🀁"   # South Wind
+<Multi_key> <U232C> <bracketleft> <Arabic_seen> <dead_tilde> <bracketright>     : "🀁"   # South Wind
+<Multi_key> <U232C> <bracketleft> <Arabic_waw> <asciitilde> <bracketright>      : "🀂"   # West Wind
+<Multi_key> <U232C> <bracketleft> <Arabic_waw> <dead_tilde> <bracketright>      : "🀂"   # West Wind
+<Multi_key> <U232C> <bracketleft> <Arabic_waw> <at> <bracketright>              : "🀆"   # White Dragon
+
+
+# Xiàngqí Piece Symbols
+#
+# [NOTE]: All symbols listed here are enclosed inside square brackets.
+#
+# [NOTE]: Each piece does also encode info about its color
+#         in the following regex-like notation:
+#           
+#         regexp = \[[ؠ-ي]*\*?\]
+#
+#         Where:
+#         - [ؠ-ي]          = The full Xiao'erjing name of the corresponding xiangqi piece.
+#         - \*              = Denotes a black xiangqi piece. Leaving this field blank will result in a red piece.
+#
+# [Main sources]:
+#   - https://en.wikipedia.org/wiki/Chess_symbols_in_Unicode
+#   - https://es.wikipedia.org/wiki/Xiangqi
+#   - https://en.wikipedia.org/wiki/Xiangqi
+#
+<Multi_key> <U232C> <bracketleft> <Arabic_beh> <Arabic_kasra> <Farsi_yeh> <Arabic_kasratan> <Arabic_hamza> <bracketright>                                       : "🩦"   # Red Soldier (Bīng [兵])
+<Multi_key> <U232C> <bracketleft> <Arabic_peh> <Arabic_fatha> <Arabic_waw> <Arabic_sukun> <bracketright>                                                        : "🩥"   # Red Cannon (Pào [炮])
+<Multi_key> <U232C> <bracketleft> <Arabic_peh> <Arabic_fatha> <Arabic_waw> <Arabic_sukun> <asterisk> <bracketright>                                             : "🩬"   # Black Cannon (Pào [砲])
+<Multi_key> <U232C> <bracketleft> <Arabic_theh> <Arabic_kasra> <Farsi_yeh> <Arabic_kasra> <Arabic_alef> <Arabic_noon> <Arabic_sukun> <bracketright>             : "🩢"   # Red Elephant (Xiàng [相])
+<Multi_key> <U232C> <bracketleft> <Arabic_theh> <Arabic_kasra> <Farsi_yeh> <Arabic_kasra> <Arabic_alef> <Arabic_noon> <Arabic_sukun> <asterisk> <bracketright>  : "🩩"   # Black Elephant (Xiàng [象])
+<Multi_key> <U232C> <bracketleft> <Arabic_zain> <Arabic_damma> <Arabic_waw> <bracketright>                                                                      : "🩭"   # Black Soldier (Zú [卒])
+<Multi_key> <U232C> <bracketleft> <Arabic_sheen> <Arabic_kasra> <bracketright>                                                                                  : "🩡"   # Red Advisor/Mandarin (Shì [仕])
+<Multi_key> <U232C> <bracketleft> <Arabic_sheen> <Arabic_kasra> <asterisk> <bracketright>                                                                       : "🩨"   # Black Advisor/Mandarin (Shì [士])
+<Multi_key> <U232C> <bracketleft> <Arabic_sheen> <Arabic_damma> <Arabic_waw> <Arabic_fatha> <Farsi_yeh> <Arabic_sukun> <bracketright>                           : "🩠"   # Red General (Shuài [帥/帅])
+<Multi_key> <U232C> <bracketleft> <Arabic_meem> <Arabic_fatha> <Arabic_alef> <bracketright>                                                                     : "🩣"   # Red Horse (Mǎ [傌/马])
+<Multi_key> <U232C> <bracketleft> <Arabic_meem> <Arabic_fatha> <Arabic_alef> <asterisk> <bracketright>                                                          : "🩪"   # Black Horse (Mǎ [馬/马])
+<Multi_key> <U232C> <bracketleft> <U0763> <Arabic_kasra> <Farsi_yeh> <Arabic_fatha> <Arabic_alef> <Arabic_noon> <Arabic_sukun> <bracketright>                   : "🩧"   # Black General (Jiàng [將/将])
+<Multi_key> <U232C> <bracketleft> <UFBB6> <Arabic_keheh> <Arabic_kasra> <Farsi_yeh> <Arabic_fatha> <Arabic_alef> <Arabic_noon> <Arabic_sukun> <bracketright>    : "🩧"   # Black General (Jiàng [將/将])
+<Multi_key> <U232C> <bracketleft> <U0763> <Arabic_kasra> <Farsi_yeh> <Arabic_damma> <Arabic_waw> <Arabic_kasra> <bracketright>                                  : "🩤"   # Red Chariot (Jū [俥/车])
+<Multi_key> <U232C> <bracketleft> <UFBB6> <Arabic_keheh> <Arabic_kasra> <Farsi_yeh> <Arabic_damma> <Arabic_waw> <Arabic_kasra> <bracketright>                   : "🩤"   # Red Chariot (Jū [俥/车])
+<Multi_key> <U232C> <bracketleft> <U0763> <Arabic_kasra> <Farsi_yeh> <Arabic_damma> <Arabic_waw> <Arabic_kasra> <asterisk> <bracketright>                       : "🩫"   # Black Chariot (Jū [車/车])
+<Multi_key> <U232C> <bracketleft> <UFBB6> <Arabic_keheh> <Arabic_kasra> <Farsi_yeh> <Arabic_damma> <Arabic_waw> <Arabic_kasra> <asterisk> <bracketright>        : "🩫"   # Black Chariot (Jū [車/车])
+
+##################
+# [END OF RULES] #
+##################
